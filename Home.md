@@ -10,11 +10,15 @@ This project provides custom LCD firmware for Qidi X-Max 3 and X-Plus 3 series 3
 - **Enhanced User Interface**: Provides a user-friendly display with intuitive controls and clear component naming.
 - **Comprehensive Functionality**: Supports temperature control, fan management, print monitoring, filament management, and more.
 - **Advanced Safety Features**: Includes an emergency stop button on every screen for immediate printer shutdown.
-- **Thumbnail Support**: Easily view print job thumbnails directly on the display - yes it works. yes :)
+- **Thumbnail Support*: Easily view print job thumbnails directly on the display - yes it works. yes :)
+- **Safety Mechanisms**: Features like "Prevent Cold Extrusion" and "Prevent Unhomed Move" ensure safe operation by disabling actions when temperatures are too low or homing hasn't been completed.
+
+
 
 ### Getting Started
 
-To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-Guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. For more detailed information on features and functionalities, visit the [Features and Functions](https://github.com/Phil1988/FreeDi/wiki/Features-and-functions) page.
+To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-Guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. <br />
+For more detailed information on features and functionalities, visit the [Features and Functions](https://github.com/Phil1988/FreeDi/wiki/Features-and-functions) page.
 
 ### Support and Contributions
 
