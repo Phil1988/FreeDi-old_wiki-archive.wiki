@@ -1,29 +1,34 @@
-This custom LCD firmware offers a unique and seamless experience for Qidi X-Max 3 and X-Plus 3 printers, working flawlessly with the official mainline Klipper firmware without requiring any modifications. It combines the best of my [FreeQIDI tutorial](https://github.com/Phil1988/FreeQIDI) to create a clean and up-to-date Armbian-Klipper system with a functional and aesthetically pleasing user interface (UI), designed for daily use.
+### Features and Functions
+
+This custom LCD firmware offers a unique and seamless experience for Qidi X-Max 3 and X-Plus 3 printers, working flawlessly with the official mainline Klipper firmware without requiring any modifications. 
+It matches perfectly with my [FreeQIDI tutorial](https://github.com/Phil1988/FreeQIDI) to create a clean and up-to-date Armbian-Klipper system with a functional and aesthetically pleasing user interface (UI), designed for daily use.
 
 #### Key Features:
 
 1. **Seamless Integration with Klipper**  
    This firmware operates directly with the mainline Klipper firmware, ensuring compatibility and ease of use without needing additional modifications or tweaks.
 
-2. **Support for All Stock Components**  
-   Enjoy a full-featured Klipper experience on your 3D printer without extra costs. The firmware supports all stock components, including other mainboards and additional parts.
+2. **Advanced Safety Features**  
+   - **Emergency Stop**: An emergency stop button is present on every screen, allowing for immediate shutdown of the printer in case of emergencies.
+   - **Prevent Cold Extrusion**: Extrusion and retraction buttons are disabled if the extruder temperature is below 180°C, preventing accidental damage and clogging.
+   - **Prevent Unhomed Move**: Printer movements are restricted until a homing sequence is completed, ensuring safe and precise operation.
 
 3. **Low Latency Display**  
    The display boasts a low response time, ensuring quick input recognition. Any delays are typically due to necessary operations like heating or blocking macros, ensuring optimal performance.
 
-4. **Unified Design with Home Screen**  
+4. **Thumbnail Support**  
+   Easily view print job thumbnails directly on the display - yes, it works. Yes :)
+
+5. **Unified Design with Home Screen**  
    A streamlined home screen features all essential settings for daily use, providing quick access to commonly used functions.
 
-5. **Safety First with Emergency Stop**  
-   An emergency stop button is present on every screen, allowing for an immediate halt to the printer in case of emergencies.
-
-6. **Thumbnail Support**  
-   Thumbnail images of print jobs are supported. If you can view them in Mainsail or Fluidd, you’ll see them on this display as well.
-
-7. **Intuitive Naming for Components**  
+6. **Intuitive Naming for Components**  
    All components have clear, understandable names, improving usability:
    - Chamber heater is labeled "Chamber" instead of "Hot".
    - Fans are named for their function, e.g., "Partfan", "Filterfan", and "Sidefan", instead of generic names like "fan0", "fan2", or "fan3".
+
+7. **Support for All Stock Components**  
+   Enjoy a full-featured Klipper experience on your 3D printer without extra costs. The firmware supports all stock components, including other mainboards and additional parts.
 
 #### Functionalities Accessible from the Display:
 
@@ -63,15 +68,12 @@ This custom LCD firmware offers a unique and seamless experience for Qidi X-Max 
    - Adjust Z-height (babystepping) during printing  
    - Pause, resume, or stop a print job  
 
-9. **Emergency Stop**  
-   - An emergency stop switch is accessible on every page for immediate action.
+9. **Calibration and Tuning**  
+   - Calibrate Z-offset for optimal print quality  
+   - Receive error messages and notifications, such as when the connection to Klippy is lost  
+   - Access options to reconnect, restart, or shut down from a dedicated menu  
 
-10. **Calibration and Tuning**  
-    - Calibrate Z-offset for optimal print quality  
-    - Receive error messages and notifications, such as when the connection to Klippy is lost  
-    - Access options to reconnect, restart, or shut down from a dedicated menu  
-
-11. **Advanced Features**  
+10. **Advanced Features**  
     - Perform input shaping for vibration compensation  
     - Execute bed meshing for optimal first-layer adhesion  
     - Manage Wi-Fi network settings  
@@ -79,10 +81,12 @@ This custom LCD firmware offers a unique and seamless experience for Qidi X-Max 
     - Automated input shaping with the ability to save values and restart  
     - Automated bed meshing with saving mesh data and system restart  
 
-12. **Display and System Settings**  
+11. **Display and System Settings**  
     - Adjust screen brightness and dimmed brightness  
     - Set screen saver options and delay timings  
     - Enable or disable the buzzer sound  
     - Choose the specific printer model for accurate configuration  
+
+---
 
 This firmware provides a comprehensive and user-friendly interface, tailored for both novice and experienced users, to get the most out of their Qidi X-Max 3 and X-Plus 3 3D printers with Klipper.
