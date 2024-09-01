@@ -17,7 +17,7 @@ This project provides custom LCD firmware for Qidi X-Max 3 and X-Plus 3 series 3
 
 ### Getting Started
 
-To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-Guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. <br />
+To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. <br />
 For more detailed information on features and functionalities, visit the [Features and Functions](https://github.com/Phil1988/FreeDi/wiki/Features-and-functions) page.
 
 ### Support and Contributions
