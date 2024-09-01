@@ -1,1 +1,27 @@
-Welcome to the FreeDi wiki!
+# Welcome to the FreeDi Wiki - a firmware to support stock X3 series displays to run with mainline klipper
+
+## Overview
+
+This project provides custom LCD firmware for Qidi X-Max 3 and X-Plus 3 series 3D printers, enabling seamless integration with the official mainline Klipper firmware. Designed to enhance your printing experience, this firmware offers a clean, intuitive user interface (UI) tailored for everyday use, combined with powerful functionality and flexibility - at least this is what I tell myself ;)
+
+### Key Highlights
+
+- **Seamless Compatibility**: Works directly with the official Klipper firmware, no modifications required.
+- **Enhanced User Interface**: Provides a user-friendly display with intuitive controls and clear component naming.
+- **Comprehensive Functionality**: Supports temperature control, fan management, print monitoring, filament management, and more.
+- **Advanced Safety Features**: Includes an emergency stop button on every screen for immediate printer shutdown.
+- **Thumbnail Support**: Easily view print job thumbnails directly on the display - yes it works. yes :)
+
+### Getting Started
+
+To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-Guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. For more detailed information on features and functionalities, visit the [Features and Functions](https://github.com/Phil1988/FreeDi/wiki/Features-and-functions) page.
+
+### Support and Contributions
+
+If you encounter any issues or have suggestions for improvements, please visit the [Issues](https://github.com/Phil1988/FreeDi/issues) page to report a problem or start a discussion.
+
+---
+
+Thank you for choosing this firmware to enhance your 3D printing experience!
+If you like what I did here, I would be happy if you consider a tip
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B4V3TJ6)
