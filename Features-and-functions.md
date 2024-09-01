@@ -89,4 +89,4 @@ It matches perfectly with my [FreeQIDI tutorial](https://github.com/Phil1988/Fre
 
 ---
 
-This firmware provides a comprehensive and user-friendly interface, tailored for both novice and experienced users, to get the most out of their Qidi X-Max 3 and X-Plus 3 3D printers with Klipper.
+This firmware provides a comprehensive and user-friendly interface, tailored for both novice and experienced users, to get the most out of their X-Max 3 and X-Plus 3 3D printers.
