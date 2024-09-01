@@ -1,4 +1,4 @@
-### Features and Functions
+### Features
 
 This custom LCD firmware offers a unique and seamless experience for Qidi X-Max 3 and X-Plus 3 printers, working flawlessly with the official mainline Klipper firmware without requiring any modifications. 
 It matches perfectly with my [FreeQIDI tutorial](https://github.com/Phil1988/FreeQIDI) to create a clean and up-to-date Armbian-Klipper system with a functional and aesthetically pleasing user interface (UI), designed for daily use.
