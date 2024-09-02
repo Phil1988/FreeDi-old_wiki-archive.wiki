@@ -1,6 +1,6 @@
 On each release, I will provide 2 firmware files and they are named like:
-* X3SeriesLCDfirmware.tft
-* X3SeriesLCDfirmware_legacy.tft
+* X3seriesLCD_firmware_v1.00.tft
+* X3seriesLCD_firmware_v1.00_legacy.tft
 <br/>
 Difference being the transmission speeds.<br/>
 While the stock mainboard and screen are capable of transmitting at a high baud rate, there are some users that changed the mainboard (which may not).<br/>
