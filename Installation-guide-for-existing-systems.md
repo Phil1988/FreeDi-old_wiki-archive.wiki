@@ -1,5 +1,10 @@
 This is a step by step guide how to enable the stock screen.
 
+## #0: Get prepared
+You will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).
+Get the right tft file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) ([see also](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
+
+
 ## #1: Flash the display with my X3SeriesLCD firmware
 1. Turn the printer off.
 2. Insert the sd card into the screens sd slot (only the *.tft file on it - formated as FAT)
@@ -25,7 +30,7 @@ Make sure you have these sections (or rename existing) and they are correctly co
 ```
 
 You will need to setup 3 macros:
-1. Macro for renaming the fans
+First macro is to renam the fans and mandatory:
 ```
 [gcode_macro M106]
 gcode:
@@ -74,7 +79,7 @@ gcode:
     {% endif %}
 ```
 
-2. Macro is for the "unload filament" functionality
+2nd Macro is for the "unload filament" functionality
 Its not mandatory, but handy to use from the UI:
 ```
 [gcode_macro UNLOAD_FILAMENT]
@@ -91,7 +96,7 @@ gcode:
   M117 Unload Complete!
 ```
 
-3. Macro is for the "load filament" functionality
+3rd Macro is for the "load filament" functionality
 Its not mandatory, but handy to use from the UI:
 ```
 [gcode_macro LOAD_FILAMENT]
@@ -114,7 +119,7 @@ gcode:
 
 ## #3 Installing the program:
 
-Connect to your printer via terminal (eg. putty) to get the files.
+Connect to your printer via terminal (eg. PuTTY) to get the files.
 Run the commands below one by one in your terminal:
 ```
 git clone https://github.com/Phil1988/FreeDi
@@ -122,11 +127,9 @@ mv FreeDi/X3seriesLCD .
 rm -rf FreeDi
 cd X3seriesLCD
 ```
-Upload them to /home/mks/X3seriesLCD (eg. via WinSCP) - you might need to create that folder
 
-
-There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow etc.
-I wrote an install script so you dont have to do all the work.
+There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow, dtbo, change the armbianEnv.txt, installing wifi, etc.. <br />
+I wrote an install script so you dont have to do all the work.<br />
 
 
 Open your favorite terminal (e.g., PuTTY) and run the following commands one by one:
@@ -139,7 +142,7 @@ chmod +x install.sh
 Please check the terminal output and feedback if you receive any errors or problems (screenshots might help).
 
 ## #4 Start the program:
-Make sure you are stll at
+Make sure you are still at
 ```
 cd ~/X3seriesLCD
 ```
