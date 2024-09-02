@@ -113,22 +113,30 @@ gcode:
 
 
 ## #3 Installing the program:
-Download the archive
-Unpack the archive
+
+Connect to your printer via terminal (eg. putty) to get the files.
+Run the commands below one by one in your terminal:
+```
+git clone https://github.com/Phil1988/FreeDi
+mv FreeDi/X3seriesLCD .
+rm -rf FreeDi
+cd X3seriesLCD
+```
 Upload them to /home/mks/X3seriesLCD (eg. via WinSCP) - you might need to create that folder
 
 
 There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow etc.
 I wrote an install script so you dont have to do all the work.
 
-Open your favorite terminal (I use putty) and do (line after line):
+
+Open your favorite terminal (e.g., PuTTY) and run the following commands one by one:
 ```
 cd ~/X3seriesLCD
 chmod +x install.sh
 ./install.sh
 ```
 
-Please check the terminal output and feedback if you receive any errors or problems.
+Please check the terminal output and feedback if you receive any errors or problems (screenshots might help).
 
 ## #4 Start the program:
 Make sure you are stll at
