@@ -1,1 +1,148 @@
-content
+This is a step by step guide how to enable the stock screen.
+
+## #1: Flash the display with my X3SeriesLCD firmware
+1. Turn the printer off.
+2. Insert the sd card into the screens sd slot (only the *.tft file on it - formated as FAT)
+3. Turn the printer on.
+4. The screen will tell you that its flashing - wait patiently untill "updated successed" (not a typo) is visible
+5. Turn off the printer
+6. Remove the sd card
+
+## #2: Prepare your printer configuration:
+We need to change your printer.cfg a bit, so that the screen software can find the right parameters from the moonraker API.
+I recommend backing up your klipper config.
+Make sure you have these sections (or rename existing) and they are correctly configured in ypir printer.cfg (or the included files):
+
+```
+[extruder]  -   (obvious... shouldnt need to change)
+[heater_bed]  -   (obvious... shouldnt need to change)
+[heater_generic chamber]
+[output_pin partfan]
+[output_pin sidefan]
+[output_pin filterfan]
+[output_pin caselight]
+[filament_switch_sensor filament]
+```
+
+You will need to setup 3 macros:
+1. Macro for renaming the fans
+```
+[gcode_macro M106]
+gcode:
+    {% if params.P is defined %}
+      {% if params.S is defined %}
+        {% if (params.P|int) == 0 %}
+          SET_PIN PIN=partfan VALUE={params.S|int}
+        {% elif (params.P|int) == 2 %}
+          SET_PIN PIN=sidefan VALUE={params.S|int}
+        {% elif (params.P|int) == 3 %}
+          SET_PIN PIN=filterfan VALUE={params.S|int}
+        {% else %}
+          SET_PIN PIN=fan{params.P|int} VALUE={params.S|int}
+        {% endif %}
+      {% else %}
+        {% if (params.P|int) == 0 %}
+          SET_PIN PIN=partfan VALUE=255
+        {% elif (params.P|int) == 2 %}
+          SET_PIN PIN=sidefan VALUE=255
+        {% elif (params.P|int) == 3 %}
+          SET_PIN PIN=filterfan VALUE=255
+        {% else %}
+          SET_PIN PIN=fan{params.P|int} VALUE=255
+        {% endif %}
+      {% endif %}
+    {% endif %} 
+
+    {% if params.T is defined %}
+      {% if (params.T|int) == -2 %}
+        {% if params.S is defined %}
+          SET_PIN PIN=filterfan VALUE={params.S|int}
+        {% else %}
+          SET_PIN PIN=filterfan VALUE=255
+        {% endif %}
+      {% endif %}
+    {% endif %}
+
+    {% if params.P is undefined %}
+      {% if params.T is undefined %}
+        {% if params.S is defined %}
+          SET_PIN PIN=partfan VALUE={params.S|int}
+        {% else %}
+          SET_PIN PIN=partfan VALUE=255
+        {% endif %}
+      {% endif %}
+    {% endif %}
+```
+
+2. Macro is for the "unload filament" functionality
+Its not mandatory, but handy to use from the UI:
+```
+[gcode_macro UNLOAD_FILAMENT]
+description: Unloads filament from toolhead
+gcode:
+  {% set EXTRUDER_TEMP = params.TEMP|default(215)|int %}
+  M109 S{EXTRUDER_TEMP}       ; heat up the hotend
+  M83                         ; set extruder to relative mode
+  G1 E5 F150                 ; extrude a small amount to elimate soften the filament
+  G1 E-8 F1800                ; quickly retract a small amount to elimate stringing
+  G4 P200                     ; pause for a short amount of time
+  G1 E-50 F300                ; retract slowly the rest of the way
+  M400                        ; wait for moves to finish
+  M117 Unload Complete!
+```
+
+3. Macro is for the "load filament" functionality
+Its not mandatory, but handy to use from the UI:
+```
+[gcode_macro LOAD_FILAMENT]
+description: Loads filament to toolhead
+gcode:
+  {% set EXTRUDER_TEMP = params.TEMP|default(215)|int %}
+  M109 S{EXTRUDER_TEMP}       ; heat up the hotend
+  M83                         ; set extruder to relative mode
+  G1 E5 F120                  ; feed filament
+  G1 E5 F300                 ; feed filament
+  G1 E40 F600                ; feed filament
+  G1 E15 F300                 ; feed filament
+  G1 E15 F120                 ; feed filament
+  G4 P200                     ; pause for a short amount of time
+  G1 E10 F90                  ; feed filament
+  M400                        ; wait for moves to finish
+  M117 Load Complete!
+```
+
+
+## #3 Installing the program:
+Download the archive
+Unpack the archive
+Upload them to /home/mks/X3seriesLCD (eg. via WinSCP) - you might need to create that folder
+
+
+There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow etc.
+I wrote an install script so you dont have to do all the work.
+
+Open your favorite terminal (I use putty) and do (line after line):
+```
+cd ~/X3seriesLCD
+chmod +x install.sh
+./install.sh
+```
+
+Please check the terminal output and feedback if you receive any errors or problems.
+
+## #4 Start the program:
+Make sure you are stll at
+```
+cd ~/X3seriesLCD
+```
+
+Fire it up 🧙‍♂️ 🚀 :
+```
+python3 main.py
+```
+
+If everything works, your screen will show the "home"-page.
+If not. Bye! ;) 
+(open a detailed issue please)
+
+
