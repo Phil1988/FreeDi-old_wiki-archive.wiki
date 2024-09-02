@@ -2,7 +2,7 @@ This is a step by step guide how to enable the stock screen.
 
 ## #0: Get prepared
 You will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).
-Get the right tft file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) ([see also](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
+Get the right tft file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) (see also [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))
 
 
 ## #1: Flash the display with my X3SeriesLCD firmware
