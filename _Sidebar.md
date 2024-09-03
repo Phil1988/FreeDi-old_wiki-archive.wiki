@@ -6,5 +6,5 @@
   * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
-* [Manual](https://github.com/Phil1988/FreeDi/wiki/Boot-Screen)
+* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
