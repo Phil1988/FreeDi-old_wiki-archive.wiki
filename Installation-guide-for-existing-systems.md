@@ -120,7 +120,24 @@ gcode:
 ## #3 Installing the program:
 
 Connect to your printer via terminal (eg. PuTTY) to get the files.
+
+Option A (recommended):
 Run the commands below one by one in your terminal:
+```
+mkdir tmpInstall
+cd tmpInstall
+git init --initial-branch=main
+git remote add origin https://github.com/Phil1988/FreeDi.git
+git sparse-checkout init --cone
+git sparse-checkout set X3seriesLCD
+git pull origin main
+cd ..
+mkdir X3seriesLCD
+mv -v tmpInstall/X3seriesLCD/* X3seriesLCD
+rm -rf tmpInstall
+```
+Option B:
+Alternatively, you can use the following approach, though it is not recommended as it downloads the entire repository (including large image files) and then deletes unnecessary files afterward. This method works but is slower and uses more disk space during the download and installation process:
 ```
 git clone https://github.com/Phil1988/FreeDi
 mv FreeDi/X3seriesLCD .
@@ -128,11 +145,12 @@ rm -rf FreeDi
 cd X3seriesLCD
 ```
 
+
 There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow, dtbo, change the armbianEnv.txt, installing wifi, etc.. <br />
 I wrote an install script so you dont have to do all the work.<br />
 
 
-Open your favorite terminal (e.g., PuTTY) and run the following commands one by one:
+Use your favorite terminal (e.g., PuTTY) and run the following commands one by one:
 ```
 cd ~/X3seriesLCD
 chmod +x install.sh
