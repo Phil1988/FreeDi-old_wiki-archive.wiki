@@ -1,3 +1,4 @@
+## Are there any bugs?
 **Yes, there are some bugs in the software.**<br/>
 I expect that.<br/>
 Despite spending countless hours testing the firmware to find and fix bugs,<br/>
@@ -25,5 +26,13 @@ After that you can reboot the system and it should autostart again or simply sta
 ```
 sudo systemctl start X3seriesLCD.service
 ```
+
+
+## Known bugs:
+* If you homed your printer and restart klipper, the buttons on the screen dont turn back to gray.
+* You cant connect to a WiFi with hidden SSID.
+* You cant connect to an open/unprotected WiFi.
+* API Key doesnt work, so using Fluidd might not be possible.
+* Re-entering the "Network" menue might show a incorrect wifi list until you refresh it.
 
 
