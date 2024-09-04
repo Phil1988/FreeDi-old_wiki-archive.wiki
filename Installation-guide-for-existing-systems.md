@@ -126,13 +126,13 @@ Run the commands below one by one in your terminal:
 ```
 cd ~/
 mkdir tmpInstall
-cd tmpInstall
+cd ~/tmpInstall
 git init --initial-branch=main
 git remote add origin https://github.com/Phil1988/FreeDi.git
 git sparse-checkout init --cone
 git sparse-checkout set X3seriesLCD
 git pull origin main
-cd ..
+cd ~/
 mkdir X3seriesLCD
 mv -v tmpInstall/X3seriesLCD/* X3seriesLCD
 rm -rf tmpInstall
