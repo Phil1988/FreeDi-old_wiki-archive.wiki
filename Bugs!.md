@@ -1,8 +1,9 @@
 ## Are there any bugs?
 **Yes, there are some bugs in the software.**<br/>
 I expect that.<br/>
+<br/>
 Despite spending countless hours testing the firmware to find and fix bugs,<br/>
-my time is limited, and it's impossible to check every possible combination :)<br/>
+my time is limited, and it's impossible to check every possible case :)<br/>
 <br/>
 If you come across any bugs, please open an issue and report them in as much detail as possible.<br/>
 The more information you provide, the easier it will be for me to locate and fix the issue.<br/>
@@ -11,7 +12,7 @@ At a minimum, please include the current LCD firmware version you're using and a
 It would also be helpful if you could check the terminal output and provide a screenshot of the error when it occurs.<br/>
 <br/>
 To gather this information, connect to your printer via a terminal application (e.g., PuTTY).<br/>
- Then, run the following commands one by one in your terminal:
+Then, run the following commands one by one in your terminal:
 ```
 cd ~/X3seriesLCD
 python3 main.py -debug
