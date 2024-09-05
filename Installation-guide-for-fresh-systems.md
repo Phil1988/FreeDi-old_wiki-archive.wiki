@@ -1,4 +1,4 @@
-### You are lucky! <br/>
+# You are lucky! <br/>
 Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
 Boot it.<br/>
 Done.<br/>
@@ -7,7 +7,7 @@ If your toolhead board and mainboard mcu is already on Klipper v0.12.0-289 there
 
 If not, then follow the next parts.
 
-### Whats in the box?
+# Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
 * Armbian-unofficial_24.2.0-trunk_Mkspi_bookworm_current_6.6.17
 Installed is:
@@ -15,6 +15,7 @@ Installed is:
 * Klipper v0.12.0-289
 * Moonraker v0.9.2-6
 * and everything you need for input shaping, wifi and of course the touch screen functionality.
+* no crowsnest, klippain-shaketune or other things. Simply a pure basis for everyone.
 <br/>
 This makes it: <br/>
 
