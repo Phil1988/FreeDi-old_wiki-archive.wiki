@@ -3,7 +3,7 @@ If you dont know, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to 
 
 ## #0: Get prepared
 You will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).<br/>
-Get the right screen firmware file (*.tft) file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) (see also [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))
+Get the right screen firmware (*.tft) file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) (see also [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))
 
 
 ## #1: Flash the display with my X3SeriesLCD firmware
