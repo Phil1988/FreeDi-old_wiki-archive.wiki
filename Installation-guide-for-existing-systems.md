@@ -1,4 +1,5 @@
-This is a step by step guide how to enable the stock screen.
+This is a step by step guide how to enable the stock screen if you are already on mainline Klipper.<br/>
+If you dont know, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/>
 
 ## #0: Get prepared
 You will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).<br/>
