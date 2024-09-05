@@ -147,9 +147,17 @@ mv FreeDi/X3seriesLCD .
 rm -rf FreeDi
 ```
 ## #4 Installing the program:
-There are several things to do like installing python3-pip, pyserial, python3-requests, Pillow, dtbo, change the armbianEnv.txt, installing wifi, etc.. <br />
+There are several things to do like:
+* installing python3-pip
+* installing pyserial
+* installing python3-requests
+* installing Pillow
+* installing dtbo
+* change the armbianEnv.txt
+* installing wifi
+* etc.. 
+
 I wrote an install script so you dont have to do all the work.<br />
-<br/>
 Use your favorite terminal (e.g., PuTTY) and run the following commands one by one:
 
 ```
