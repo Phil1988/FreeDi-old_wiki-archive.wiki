@@ -7,5 +7,5 @@
   * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
-+ [How to report bugs?](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+* [How to report bugs?](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
