@@ -5,7 +5,7 @@ Done.<br/>
 <br/>
 If your toolhead board and mainboard mcu is already on Klipper v0.12.0-289 there is nothing more to do.
 
-If not, then follow the next parts.
+If its not on Klipper v0.12.0-289, then follow the next parts.
 
 # Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
@@ -15,12 +15,10 @@ Installed is:
 * Klipper v0.12.0-289
 * Moonraker v0.9.2-6
 * and everything you need for input shaping, wifi and of course the touch screen functionality.
-* no crowsnest, klippain-shaketune or other things. Simply a pure basis for everyone.
-<br/>
+* no crowsnest, klippain-shaketune or other things. Simply a pure basis for everyone
+
 This makes it: <br/>
-
 ![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
-
 
 If your mainboard MCU and the toolhead is NOT on Klipper v0.12.0-289, you need to flash them.<br/>
 These can be done by 2 ways:
