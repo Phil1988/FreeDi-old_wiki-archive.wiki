@@ -26,7 +26,7 @@ These can be done by 2 ways:
 
 # The easy one
 <details>
-  <summary>Yes plase, make it easy for me!</summary>
+  <summary>Yes plase, go easy on me!</summary>
   
 Just take my pre compiled files and flash them.<br/>
 You can find them in the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares).<br/>
