@@ -176,7 +176,7 @@ cd ~/X3seriesLCD
 
 Fire it up 🧙‍♂️ 🚀 :
 ```
-python3 main.py
+python3 start.py
 ```
 
 If everything works, your screen will show the "home"-page.
