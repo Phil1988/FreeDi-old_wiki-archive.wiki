@@ -179,8 +179,8 @@ Fire it up 🧙‍♂️ 🚀 :
 python3 start.py
 ```
 
-If everything works, your screen will show the "home"-page.
-If not. Bye! ;) 
-(open a detailed issue please)
+If everything works, your screen will show the "home"-page.<br/>
+If not. Bye! ;)<br/>
+(open a detailed issue report please)
 
 
