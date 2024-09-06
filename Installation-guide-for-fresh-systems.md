@@ -1,3 +1,10 @@
+I created an image with a fresh and pure system for y'all.<br/>
+Unfortunetly its 7.28GB (~5.6GB when flahed, so 2.3GB free disk space).
+This exceeds the maximum file size here on github, so I cant share it with you.
+**If you have an idea, how I can make it availible for you, reach out to me.**
+
+# This is the prepaired section for when its accessible for you:
+
 # You are lucky! <br/>
 Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
 Boot it.<br/>
