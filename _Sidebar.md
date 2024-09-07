@@ -9,4 +9,5 @@
 * [Config section](https://github.com/Phil1988/FreeDi/wiki/Config-section)
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+* [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
