@@ -10,6 +10,6 @@ I hope you find it easy to navigate, and that the video provides all the guidanc
 
 Feel free to watch the video to get a hands-on understanding of how everything works. <br />
 Your feedback is always welcome, as it helps me continue improving the user experience. <br />
-Happy navigating ;)
+Happy navigating!
 
 [![YouTube Video of the X3seriesLCD](http://img.youtube.com/vi/NMOs5d9WcXU/0.jpg)](https://youtu.be/NMOs5d9WcXU "X3SeriesLCD")
