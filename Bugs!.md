@@ -15,7 +15,7 @@ To gather this information, connect to your printer via a terminal application (
 Then, run the following commands one by one in your terminal:
 ```
 cd ~/X3seriesLCD
-python3 main.py -debug
+python3 start.py -debug
 ```
 Optional: 
 If the screen software autostarts as boot (if you took my image / run the install.py script / set it up on your own),
