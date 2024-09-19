@@ -12,13 +12,11 @@ At a minimum, please include the current LCD firmware version you're using and a
 It would also be helpful if you could check the terminal output and provide a screenshot of the error when it occurs.<br/>
 <br/>
 To gather this information, connect to your printer via a terminal application (e.g., PuTTY).<br/>
-Then, run the following commands one by one in your terminal:
-```
-cd ~/X3seriesLCD
-python3 start.py -debug
-```
-Optional: 
-If the screen software autostarts as boot (if you took my image / run the install.py script / set it up on your own),
+
+<details>
+  <summary>Optional: If the screen software autostarts as boot</summary>
+
+ If you took my image / run the install.py script / set it up on your own to let the screen software autostart <br>
 you will need to stop the service first by running:
 ```
 sudo systemctl stop X3seriesLCD.service
@@ -27,6 +25,17 @@ After that you can reboot the system and it should autostart again or simply sta
 ```
 sudo systemctl start X3seriesLCD.service
 ```
+</details>
+
+
+
+
+
+Then, run the following commands one by one in your terminal:
+```
+cd ~/X3seriesLCD && python3 start.py -debug
+```
+
 
 
 ## Known bugs:
