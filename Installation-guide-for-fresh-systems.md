@@ -1,10 +1,3 @@
-I created an image with a fresh and pure system for y'all.<br/>
-Unfortunetly its 7.28GB (~5.6GB when flahed, so 2.3GB free disk space).
-This exceeds the maximum file size here on github, so I cant share it with you.
-**If you have an idea, how I can make it availible for you, reach out to me.**
-
-# This is the prepaired section for when its accessible for you:
-
 # You are lucky! <br/>
 Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
 Boot it.<br/>
@@ -12,7 +5,11 @@ Done.<br/>
 <br/>
 If your toolhead board and mainboard mcu is already on Klipper v0.12.0-289 there is nothing more to do.
 
-If its not on Klipper v0.12.0-289, then follow the next parts.
+You can find the full image at the releases section.
+First release is here:
+[https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
+
+If its not on Klipper v0.12.0-289, then follow the next sections.
 
 # Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
