@@ -19,5 +19,5 @@ I will also provide a collection for addons like:
 Currently there is a "basic" config availible for the X-Max 3.
 You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_section)
 
-I will configs for other printers with addons in the future.
+I will add configs for other printers and for addons in the future.
 
