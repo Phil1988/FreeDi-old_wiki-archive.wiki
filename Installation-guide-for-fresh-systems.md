@@ -45,11 +45,21 @@ Make sure you get the version matching your klipper.<br/>
 
 ## Flashing the THR toolhead:<br/>
 
+
+1. SSH to your printer (eg. via putty) and run the command 
+`ls /dev/serial/by-id/*`
+Note the device ID which will be printed like:
+![image](https://github.com/user-attachments/assets/812de1cf-eec4-444e-b009-eb58c3d10a97)
+
+2. Connect to your printer via your favorite browser and replace the ID in the [mcu MKS_THR] section of the printer.cfg with the one you got before:
+![image](https://github.com/user-attachments/assets/8d7d9c47-9518-4ab0-b9b7-e03b3edfaa87)
+
+
 ### Put your Toolhead into "RP2 Boot" mode.
-1. Remove the back cover of the tool head.<br/>
-2. Press and hold the „boot“ button.<br/>
-3. Press and release the „reset“ button.<br/>
-4. Release the „boot“ button.<br/>
+3. Remove the back cover of the tool head.<br/>
+4. Press and hold the „boot“ button.<br/>
+5. Press and release the „reset“ button.<br/>
+6. Release the „boot“ button.<br/>
 <br/>
 
 
@@ -79,16 +89,16 @@ This means it NOT in boot mode:<br/>
 if thats the case, go back to step 1.<br/><br/>
 
 ### Flashing the firmware to the toolhead.<br/>
-5. Find the file Toolhead_RP2040.uf2 from the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares) matching your Klipper version.<br/>
-6. Download it.<br/>
-7. Use your favourite program to copy this file to the ~/X3seriesLCD folder of your printer (eg. WinSCP).<br/>
-8. Flash the toolhead by run:<br/>
+7. Find the file Toolhead_RP2040.uf2 from the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares) matching your Klipper version.<br/>
+8. Download it.<br/>
+9. Use your favourite program to copy this file to the ~/X3seriesLCD folder of your printer (eg. WinSCP).<br/>
+10. Flash the toolhead by run:<br/>
 
 ````
 sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
 ````
-9. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
-10. Wait a few seconds and turn the printer on.<br/>
+11. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
+12. Wait a few seconds and turn the printer on.<br/>
 <br/>
 </details>
 
