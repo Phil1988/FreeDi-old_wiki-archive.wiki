@@ -1,15 +1,7 @@
 # You are lucky! <br/>
-Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
-Boot it.<br/>
-Done.<br/>
-<br/>
-If your toolhead board and mainboard mcu is already on Klipper v0.12.0-289 there is nothing more to do.
 
-You can find the full image at the releases section.
-First release is here:
-[https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
-
-If its not on Klipper v0.12.0-289, then follow the next sections.
+I have prepared a full image ready to go for you.<br>
+Its a fresh and clean system to make it as simple for you as I can.
 
 # Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
@@ -24,12 +16,40 @@ Installed is:
 This makes it: <br/>
 ![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
 
-If your mainboard MCU and the toolhead is NOT on Klipper v0.12.0-289, you need to flash them.<br/>
-These can be done by 2 ways:
 
-# The easy one
+Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
+Boot it.<br/>
+Done.<br/>
+<br/>
+You can find the full image at the releases section.<br>
+
+First release is here:
+[https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
+
+# Creating the "perfect match" with your hardware
+
+Depending on your hardware setup and liking there are 3 possible ways to make it work with your printer.
+
+## #1 Your mainboard MCU and the toolhead are on Klipper v0.12.0-289 already?
 <details>
-  <summary>Yes plase, go easy on me!</summary>
+  <summary>Yes, its on Klipper v0.12.0-289</summary>
+
+The only thing left to do for us is to find unique ID of your toolhead and insert it to your printer.cfg.
+
+1. SSH to your printer (eg. via putty) and run the command 
+`ls /dev/serial/by-id/*`
+Note the device ID which will be printed like:
+![image](https://github.com/user-attachments/assets/812de1cf-eec4-444e-b009-eb58c3d10a97)
+
+2. Connect to your printer via your favorite browser and replace the ID in the [mcu MKS_THR] section of the printer.cfg with the one you got before:
+![image](https://github.com/user-attachments/assets/8d7d9c47-9518-4ab0-b9b7-e03b3edfaa87)
+
+</details>
+
+
+## #2 Your mainboard MCU and the toolhead are NOT on Klipper v0.12.0-289 and you want it the easy way?
+<details>
+  <summary>Yes please, go easy on me!</summary>
   
 Just take my pre compiled files and flash them.<br/>
 You can find them in the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares).<br/>
@@ -102,9 +122,9 @@ sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
 <br/>
 </details>
 
-# Compile it on your own
+## #3 You are a hardliner and want to compile it on your own?
 <details>
-  <summary>I want it the hard way!</summary>
+  <summary>Yessir, I want it the hard way!</summary>
   
 ## Compiling the toolhead firmware
 Run:
