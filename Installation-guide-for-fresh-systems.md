@@ -17,9 +17,10 @@ This makes it: <br/>
 ![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
 
 
-Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive.<br/>
-Boot it.<br/>
-Done.<br/>
+## Flashing the image:
+1. Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive (eg. by using balenaEtcher or a similar tool).<br/>
+2. Boot it.<br/>
+3. Done.<br/>
 <br/>
 You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
 
