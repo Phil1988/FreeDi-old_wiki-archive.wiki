@@ -47,7 +47,7 @@ Note the device ID which will be printed like:
 </details>
 
 
-## #2 Your mainboard MCU and the toolhead are NOT on Klipper v0.12.0-289 and you want it the easy way?
+## #2 Your mainboard MCU and the toolhead are NOT on Klipper v0.12.0-289 <br>- and you want it the easy way?
 <details>
   <summary>Yes please, go easy on me!</summary>
   
