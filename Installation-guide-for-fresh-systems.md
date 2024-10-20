@@ -21,24 +21,21 @@ This makes it: <br/>
 1. Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive (eg. by using balenaEtcher or a similar tool).<br/>
 2. Boot it.<br/>
 3. Done.<br/>
-<br/>
-You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
 
+You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
 The initial release can be found here:
 [https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
 
+
 # Creating the "perfect match" with your hardware
-
-Depending on your hardware setup and liking there are 3 possible ways to make it work with your printer.<br>
-Use a browser to open the Mainsail UI of your printer (by entering the printers IP address).
+Use a browser to open the Mainsail UI of your printer (by entering the printers IP address).<br>
 Go to the MACHINE section:<br>
-
 ![image](https://github.com/user-attachments/assets/52c259ee-a369-45b1-b959-2c339ed4745f)
 
 On the right side you will find your current Klipper versions for the MCU, the toolhead (MKS_THR) and also the host:<br>
 ![image](https://github.com/user-attachments/assets/8fb2f9c6-b697-4734-b5c3-af91033a9f89)
 <br>
-Depending on the versions, choose one of the following guides:<br>
+Depending on hardware setup and liking, choose one of the following guides:<br>
 
 ## #1 Your mainboard MCU and the toolhead are on Klipper v0.12.0-289 already?
 <details>
