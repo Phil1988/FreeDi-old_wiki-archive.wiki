@@ -21,9 +21,9 @@ Simply download the image file for your needs and flash it to your EMMC card or 
 Boot it.<br/>
 Done.<br/>
 <br/>
-You can find the full image at the releases section.<br>
+You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
 
-First release is here:
+The initial release can be found here:
 [https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
 
 # Creating the "perfect match" with your hardware
