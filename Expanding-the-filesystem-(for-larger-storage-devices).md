@@ -7,46 +7,53 @@ This can be done in different ways:
 <details>
   <summary>#1 using fdisk</summary>
 Using fdisk to Resize the Partition
-First, use fdisk to delete the existing partition and recreate it to use the full size of the disk without formatting:
+First, use fdisk to delete the existing partition and recreate it to use the full size of the disk without formatting:<br>
+
 `fdisk /dev/mmcblk1  # Use fdisk to resize the partition`
 
-After resizing the partition, use resize2fs to resize the filesystem:
+After resizing the partition, use resize2fs to resize the filesystem:<br>
 `resize2fs /dev/mmcblk1p2  # Resize the filesystem`
+
 </details>
 
 <details>
   <summary>#2 using parted</summary>
 
 You can use parted as an alternative to fdisk for resizing the partition:
-Resize the second partition on the device /dev/mmcblk1 to use 100% of the available space:
+Resize the second partition on the device /dev/mmcblk1 to use 100% of the available space:<br>
 `parted /dev/mmcblk1 resizepart 2 100%`
 
-Then resizing the filesystem on the second partition /dev/mmcblk1p2 to use the newly expanded partition space:
+Then resizing the filesystem on the second partition /dev/mmcblk1p2 to use the newly expanded partition space:<br>
 `resize2fs /dev/mmcblk1p2`
-
 </details>
 
 
 <details>
   <summary>#3 using growpart </summary>
 
-
-Download the growpart utility
+Download the growpart utility:<br>
 `wget https://raw.githubusercontent.com/canonical/cloud-utils/main/bin/growpart -P /usr/local/bin/`
 
-Make the growpart script executable:
+Make the growpart script executable:<br>
 `chmod +x /usr/local/bin/growpart`
 
-Resize the partition to use the full available space:
+Resize the partition to use the full available space:<br>
 `growpart /dev/mmcblk1 2`
 
-Resize the filesystem to match the partition:
+Resize the filesystem to match the partition:<br>
 `resize2fs /dev/mmcblk1p2`
 
+</details>
 
+<details>
+  <summary>#4 using armbian-resize-filesystem </summary>
 
-wget https://raw.githubusercontent.com/canonical/cloud-utils/main/bin/growpart -P /usr/local/bin/
-chmod +x /usr/local/bin/growpart
-growpart /dev/mmcblk1 2
-resize2fs /dev/mmcblk1p2
+Enable the automatic resizing of the filesystem on boot:<br>
+`sudo systemctl enable armbian-resize-filesystem`
+
+And restart the system to apply changes:<br>
+`sudo reboot`
+
+Please allow some time for the system to boot, as the resizing process occurs during this phase.
+
 </details>
