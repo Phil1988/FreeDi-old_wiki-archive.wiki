@@ -52,7 +52,7 @@ Note the device ID which will be printed like:
   <summary>Yes please, go easy on me!</summary>
   
 Just take my pre compiled files and flash them.<br/>
-You can find them in the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares).<br/>
+You can find them in the [releases section](https://github.com/Phil1988/FreeDi/releases).<br/>
 Make sure you get the version matching your klipper.<br/>
 <br/>
 ## Flashing the Mainboard MCU:
