@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Phil1988/FreeDi/wiki)
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
+* [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
 * [Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
