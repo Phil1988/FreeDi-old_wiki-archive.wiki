@@ -43,8 +43,8 @@ Depending on hardware setup and liking, choose one of the following guides:<br>
 
 The only thing left to do for us is to find unique ID of your toolhead and insert it to your printer.cfg.
 
-1. SSH to your printer (eg. via putty) and run the command 
-`ls /dev/serial/by-id/*`
+1. SSH to your printer (eg. via putty) and run the command:<br>
+`ls /dev/serial/by-id/*`<br>
 Note the device ID which will be printed like:
 ![image](https://github.com/user-attachments/assets/812de1cf-eec4-444e-b009-eb58c3d10a97)
 
@@ -62,6 +62,8 @@ Just take my pre compiled files and flash them.<br/>
 You can find them in the [releases section](https://github.com/Phil1988/FreeDi/releases).<br/>
 Make sure you get the version matching your klipper.<br/>
 <br/>
+
+
 ## Flashing the Mainboard MCU:
 1. Format a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).
 2. Copy the „X_4.bin“ file to this SD-card.
@@ -71,7 +73,6 @@ Make sure you get the version matching your klipper.<br/>
 6. Turn the printer on. The mainboard STM32F402 MCU will now be flashed (which takes about 10sec, but make sure to not turn it down before 1min… just in case).
 
 ## Flashing the THR toolhead:<br/>
-
 
 1. SSH to your printer (eg. via putty) and run the command 
 `ls /dev/serial/by-id/*`
@@ -127,6 +128,10 @@ sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
 11. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
 12. Wait a few seconds and turn the printer on.<br/>
 <br/>
+As the final step, you need to flash the display.<br>
+## Flashing the display:
+https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
+
 </details>
 
 ## #3 You are a hardliner and want to compile it on your own?
@@ -181,5 +186,8 @@ This will generate a **„klipper.bin“** file in the /home/mks/klipper/out/ fo
 Use your favourite program to get this file onto your computer (I am using WinSCP).<br/>
 Rename it to „X_4.bin“ and flash it like in the easy section.<br/>
 
-
+<br/>
+As the final step, you need to flash the display.<br>
+## Flashing the display:
+https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
 </details>
