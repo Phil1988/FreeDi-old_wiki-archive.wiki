@@ -1,7 +1,6 @@
 **Wiki**
 
 * [Home](https://github.com/Phil1988/FreeDi/wiki)
-* [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
 * [Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
@@ -11,5 +10,6 @@
 * [Config section](https://github.com/Phil1988/FreeDi/wiki/Config-section)
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+* [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
