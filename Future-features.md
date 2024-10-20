@@ -3,6 +3,7 @@ Publishing this GitHub repository and writing the Wiki also took a lot of time.<
 <br>
 Therefore, I can’t make any promises.<br>
 However, if there is significant interest and many people start using it, I may consider adding these features:
-* An additional menu when the print is paused, allowing for movement and extrusion (helpful when changing filament, etc.)
+<br>
+* ~~An additional menu when the print is paused, allowing for movement and extrusion (helpful when changing filament, etc.)~~ (done)
 * Adjustable presets for the "Main" screen
 * Automated firmware updates directly from the screen (pulling the latest screen firmware without needing an SD card)
