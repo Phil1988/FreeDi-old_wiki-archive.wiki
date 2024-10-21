@@ -7,8 +7,8 @@ To flash the firmware:
 3. Turn the printer off.
 4. Insert the sd card into the screens sd slot.<br>
 It is located on the backside of the screen.<br>
+Its a bit hidden at the first sight. You can see it "from the inside" of your print volume.<br>
 Make sure there is only the *.tft file on the sd card.<br>
-Its a bit hidden at the first sight. You can see it "from the inside" of your print volume.
 5. Turn the printer on.
 6. The screen will tell you that its flashing - wait patiently untill "updated successed" (not a typo) is visible
 7. Turn off the printer
