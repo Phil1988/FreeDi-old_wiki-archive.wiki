@@ -5,6 +5,7 @@
 * [Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+  * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
 * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))
 * [Config section](https://github.com/Phil1988/FreeDi/wiki/Config-section)
