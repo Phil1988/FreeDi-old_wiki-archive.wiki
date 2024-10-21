@@ -1,18 +1,24 @@
 This is a step by step guide how to enable the stock screen if you are already on mainline Klipper with a recent armbian system.<br/>
 If you dont know, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/>
 
-## #0: Get prepared
-You will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).<br/>
-Get the right screen firmware (*.tft) file from [here](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares) (see also [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))
-
 
 ## #1: Flash the display with my X3SeriesLCD firmware
-1. Turn the printer off.
-2. Insert the sd card into the screens sd slot (only the *.tft file on it - formated as FAT)
-3. Turn the printer on.
-4. The screen will tell you that its flashing - wait patiently untill "updated successed" (not a typo) is visible
-5. Turn off the printer
-6. Remove the sd card
+
+To flash the display firmware you will need a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).<br/>
+
+1. Take the [matching](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display) firmware from the [screen_firmwares directory](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares)<br>
+([unsure which one to use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))<br>
+2. Copy the screen firmware (*.tft) file to the sd card.<br>
+3. Make sure there is only the *.tft file on the sd card.<br>
+4. Switch off the printer.<br>
+5. Insert the sd card into the screens sd slot.<br>
+It is located on the backside of the screen and a bit hidden at the first sight.<br>
+You can see it "from the inside" of your print volume.<br>
+6. Turn the printer on.<br>
+7. The screen will tell you that its flashing - wait patiently untill "updated successed" is visible. (not a typo)<br>
+8. Switch off the printer.<br>
+9. Remove the sd card.<br>
+</details>
 
 ## #2: Prepare your printer configuration:
 We need to change your printer.cfg a bit, so that the screen software can find the right parameters from the moonraker API.
@@ -117,6 +123,8 @@ gcode:
   M117 Load Complete!
 ```
 
+At this point, klipper/mainsail should not give you any errors in the WebUI.<br>
+If you see any, fix them please ;) <br>
 
 ## #3 Download the program:
 
@@ -166,7 +174,9 @@ chmod +x install.sh
 ./install.sh
 ```
 
-Please check the terminal output and feedback if you receive any errors or problems (screenshots might help).
+Please check the terminal output and feedback if you receive any errors or problems (screenshots will help me helping you).<br>
+The install script setup an autostart entry for the X3seriesLCD software for your printer. <br>
+The screen should work after the next boot, but if you want to manually start it, you can simply...
 
 ## #5 Start the program:
 Make sure you are still at
