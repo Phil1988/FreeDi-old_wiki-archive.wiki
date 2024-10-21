@@ -1,3 +1,13 @@
+# Who's this guide for?<br/>
+
+This guide is for users who:
+* Have a stock printer with stock software or
+* Dont have an open armbian system with mainline klipper or
+* Want to start with a fresh system to make it from scratch
+
+If you followed my guide for an open armbian system with mainline klipper ([FreeQIDI](https://github.com/Phil1988/FreeQIDI)) already, <br>
+and you just want to add the screen functionality, please head over to my [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems).
+
 # You are lucky! <br/>
 
 I have prepared a full image ready to go for you.<br>
