@@ -1,3 +1,5 @@
+Please make sure to read the [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display) chapter.<br>
+<br>
 On each release, I will provide 2 firmware files and they are named like:
 * X3seriesLCD_firmware_v1.00.tft
 * X3seriesLCD_firmware_v1.00_legacy.tft
