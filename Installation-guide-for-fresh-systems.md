@@ -129,7 +129,9 @@ sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
 12. Wait a few seconds and turn the printer on.<br/>
 <br/>
 As the final step, you need to flash the display.<br>
+
 ## Flashing the display:
+Please head over to the next chapter:<br>
 https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
 
 </details>
