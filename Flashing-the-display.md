@@ -5,7 +5,9 @@ To flash the firmware:
 ([unsure which one to use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F))
 2. Copy the *.tft file to the sd card.
 3. Turn the printer off.
-4. Insert the sd card into the screens sd slot (only the *.tft file on it - formated as FAT).<br>
+4. Insert the sd card into the screens sd slot.<br>
+It is located on the backside of the screen.<br>
+Make sure there is only the *.tft file on the sd card.<br>
 Its a bit hidden at the first sight. You can see it "from the inside" of your print volume.
 5. Turn the printer on.
 6. The screen will tell you that its flashing - wait patiently untill "updated successed" (not a typo) is visible
