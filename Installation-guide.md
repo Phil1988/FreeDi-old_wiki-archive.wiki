@@ -1,9 +1,30 @@
-The installation process depends on if you do have a running system and want to keep it <br/>
-or if you want to start with a fresh system.<br/>
-A fresh system includes either wiping the EMMC (EMMC reader needed) or a USB flash drive to use this as the boot device.<br/>
-<br/>
+Writing this guide is pretty difficult because this printer is used by a wide variety of users.<br>
+Some are already **tinkerers, makers or even hackers**, while others bought this as their **first 3D printer** and dont even know what klipper is.<br>
+
+I try to cover it all what might make it (sometimes too) long for some - sorry for that :)<br>
+
+There are several ways to use this software and you can choose what you like.<br>
+**First, you need an operating system (OS) that has no background software blocking the serial port.**<br>
+The official Qidi operating system is not usable in this case.<br>
+It includes some background software like xindi etc. that does block the serial port.<br>
+For more information have also a look at [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
+
+### Choose your way
+There are 2 possibilities of the current state of your system:<br>
+**Way B (Beginner): You do have a complete stock system.**<br>
+**Way A (Advanced): You have already installed a clean OS** (eg. by following [my guide](https://github.com/Phil1988/FreeQIDI) in the past)
+
+I have an installation guide for both ways and you can navigate via the navigation window in the right in this wiki.<br>
+
+But first, check out<br>
+[The Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
+
+Then<br>
+[Create a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)<br>
+(you wonder [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)? )
+
+After this, you can head over to my step by step guides.<br>
 Choose what you prefer:
-* [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-* [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
-* [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
+* Way B: [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
+* Way A: [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
 
