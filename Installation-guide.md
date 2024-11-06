@@ -11,20 +11,20 @@ For more information have also a look at [Interaction between software and the d
 
 ### Choose your way
 There are 2 possibilities of the current state of your system:<br>
-**Way B (Beginner): You do have a complete stock system.**<br>
-**Way A (Advanced): You have already installed a clean OS** (eg. by following [my guide](https://github.com/Phil1988/FreeQIDI) in the past)
+**Way B (Beginner): You do have a complete stock system or you want to start over from scratch (recommended).**<br>
+**Way A (Advanced): You have already installed a clean OS** (eg. by following [my guide](https://github.com/Phil1988/FreeQIDI) in the past) **and you only want to use my screen software + firmware **
 
-I have an installation guide for both ways and you can navigate via the navigation window in the right in this wiki.<br>
+I have installation guides for either way. You can navigate via the navigation window in the right in this wiki.<br>
 
-But first, check out<br>
+1. But first, check out<br>
 [The Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
 
-Then<br>
+2. Then<br>
 [Create a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)<br>
 (you wonder [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)? )
 
-After this, you can head over to my step by step guides.<br>
+3. After this, you can head over to my step by step guides.<br>
 Choose what you prefer:
-* Way B: [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-* Way A: [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+   * **Way B**: [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+   * **Way A**: [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
 
