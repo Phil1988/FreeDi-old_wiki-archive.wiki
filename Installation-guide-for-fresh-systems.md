@@ -29,12 +29,12 @@ On a 8GB EMMC.
 
 
 # Flashing the operating system (OS) image:
-1. Simply download the image file for your needs and flash it to your EMMC card or an USB flash drive (eg. by using balenaEtcher or a similar tool).<br/>
+1. Simply download the image file for your needs.<br/>
 You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
-The initial release can be found here:
-[https://github.com/Phil1988/FreeDi/releases/tag/v1.00](https://github.com/Phil1988/FreeDi/releases/tag/v1.00)
-2. Insert the EMMC/USB drive to your printer and start it.<br/>
-3. Done.<br/>
+Search for a *.rar file, download it and unpack it (you will get an *.img file).<br>
+2. Flash the *.img file to your EMMC card or an USB flash drive (eg. by using Win32DiskImager, balenaEtcher or a similar tool).
+3. Insert the EMMC/USB drive to your printer and start it.<br/>
+4. Done.<br/>
 
 The whole operating system with [all the software](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems#whats-in-the-box) is now on your printer.<br>
 As the firmware if your screen can currently only communicate with the stock operating system, you will see this now on your screen:<br>
