@@ -12,7 +12,7 @@ For more information have also a look at [Interaction between software and the d
 ### Choose your way
 There are 2 possibilities of the current state of your system:<br>
 **Way B (Beginner): You do have a complete stock system or you want to start over from scratch (recommended).**<br>
-**Way A (Advanced): You have already installed a clean OS** (eg. by following [my FreeQIDI guide](https://github.com/Phil1988/FreeQIDI) in the past) **and you only want to use my screen software + firmware **
+**Way A (Advanced): You have already installed a clean OS** (eg. by following my [FreeQIDI guide](https://github.com/Phil1988/FreeQIDI) in the past) **and you only want to use my screen software + firmware **
 
 I have installation guides for either way. You can navigate via the navigation window in the right in this wiki.<br>
 
