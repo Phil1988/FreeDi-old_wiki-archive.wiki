@@ -13,7 +13,7 @@ For instance:<br>
 - Later batches saw updates to the toolhead or stepper drivers.
 - There are different mainboards labeled as "X-4 V1.0" and "X-6 V1.0".
 - Even the mainboards labeled "X-6 V1.0" vary between units.
-- And definetly more that I dont know yet or they might change in teh future.
+- And definetly more that I dont know yet or they might change in the future.
 
 ## Example Differences
 
