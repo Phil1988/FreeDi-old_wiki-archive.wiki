@@ -22,7 +22,7 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
 
 <table>
   <tr>
-    <td>User's Mainboard (hypdal) - label</td>
+    <td>User's Mainboard (hypdal) - labeled "X-6 V1.0"</td>
     <td>User's Mainboard (hypdal) - FAN2</td>
   </tr>
   <tr>
@@ -30,8 +30,8 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
     <td><img src="https://github.com/user-attachments/assets/332e6c45-1245-4425-8b89-7e3d3f1d454d" alt="Fan2 controllable" width="300"/></td>
   </tr>
   <tr>
-    <td>My Mainboard - label</td>
-    <td>My Mainboard - "Always On" Fan</td>
+    <td>My Mainboard - labeled "X-6 V1.0"</td>
+    <td>My Mainboard - "Always On" Fan at this spot</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/968618d5-bccc-44e4-9031-ac14d640b2a1" alt="X-6 V1.0 My Mainboard" width="300"/></td>
