@@ -13,7 +13,7 @@ Replace these files on your printer:
 - lcd.cpython-311-aarch64-linux-gnu.so
 
 
-### B: Updating the Screen
+### B: Updating the screen
 1. Copy the latest *.tft file to a microSD card
 2. Turn off your printer.
 3. Insert the microSD card into your screens sd card slot.
