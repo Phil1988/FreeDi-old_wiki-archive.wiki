@@ -6,7 +6,7 @@ The update process depents on weather there are:<br>
 
 ### A: Updating the software
 1. Use your favorite SFTP Client (eg. WinSCP) and connect to your printer
-2. Go to ~/X3seriesLCD (from root its /home/mks/X3seriesLCD/ )
+2. Go to ~/X3seriesLCD (from root its /home/mks/X3seriesLCD/)<br>
 Replace these files on your printer:
 - main.cpython-311-aarch64-linux-gnu.so
 - printer.cpython-311-aarch64-linux-gnu.so
