@@ -36,7 +36,6 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ![image](https://github.com/user-attachments/assets/e7214313-a47c-49e1-9447-05c6b37a744a)
 4. Use an EMMC card reader and insert to your PC.
 5. Open a Imager software like Win32DiskImager and backup the entire EMMC by creating an *.img file:
-![image](https://github.com/user-attachments/assets/229be735-5789-4641-acad-e847c7ea891a)
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
 
