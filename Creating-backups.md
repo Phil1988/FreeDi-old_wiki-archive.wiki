@@ -4,8 +4,8 @@ However a full image backup never hurts and will help if you want to revert back
 
 ## Basic backup:
 
-Use your favorite browser to access your printer.
-For the stock printer use the port 10088:  http//YourPrintersIPaddess:10088
+Use your favorite browser to access your printer.<br>
+For the stock printer use the port 10088: http//YourPrintersIPaddess:10088<br>
 For non stock printers no port (default 80): http//YourPrintersIPaddess
 
 
@@ -15,8 +15,6 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 2. Right-Click on each file in the list [2]
 3. Klick download to save each file [3]<br>
 4. Save it somewhere, where you can find it later ;)
-
-
 
 
 ### On Mainsail
