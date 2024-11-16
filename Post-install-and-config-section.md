@@ -93,6 +93,16 @@ fan_speed: 1.0
 off_below: 0
 ```
 
+### Steppers
+The X-3 series was shipped with different mainboards and steppers/drivers.<br>
+Please check if the `run_current` in the printer.cfg is matching for your machine.
+![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
+
+![image](https://github.com/user-attachments/assets/0aafc875-60fb-4105-b4b5-097998acb7da)
+
+Do it by comparing the value with the one from the [backup](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important) that you did previously.
+
+
 ### Probes
 My standard configuration is
 ```
