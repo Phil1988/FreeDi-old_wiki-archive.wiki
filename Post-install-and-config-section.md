@@ -1,3 +1,6 @@
+If you reached this page, I suppose you installed everything successfully.<br>
+Now you need to do some checks before using the printer.<br>
+
 In this section I will provide printer configs for the basic functions.<br/>
 These are clean and optimized configs and will work with stock X3 series printers.<br/>
 
@@ -14,7 +17,6 @@ I will also provide a collection for addons like:
 * Adding Klippain Shake&Tune
 * Different probes (euclid, BDsensor, cartographer)
 * And more
-
 
 Currently there is a "basic" config availible and installed in the image for the X-Max 3.<br>
 You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_section)
@@ -75,6 +77,20 @@ homing_retract_dist: 8.0
 second_homing_speed: 8
 homing_positive_dir:false
 step_pulse_duration:0.000002
+```
+
+### Fans
+Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
+If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345)):
+```
+[heater_fan borad_fan]
+pin:PC4
+max_power: 1.0
+kick_start_time: 0.5
+heater: extruder
+heater_temp: 50.0
+fan_speed: 1.0
+off_below: 0
 ```
 
 ### Probes
