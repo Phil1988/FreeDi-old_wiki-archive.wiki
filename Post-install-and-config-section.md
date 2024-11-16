@@ -1,0 +1,236 @@
+In this section I will provide printer configs for the basic functions.<br/>
+These are clean and optimized configs and will work with stock X3 series printers.<br/>
+
+Improvements over the stock config:
+* It's clean. No more garbage sections.
+* Components are clearly named.
+* Dangerous parts have been rewritten (homing one axis will not enable you to run into the print head or against the bottom)
+* Many optimizations like, faster bed meshing, better print start/end/cancel macros, etc
+* Shrinked down config without multiple includes for a clear structure
+
+I will also provide a collection for addons like:
+* A camera
+* Telegram bot
+* Adding Klippain Shake&Tune
+* Different probes (euclid, BDsensor, cartographer)
+* And more
+
+
+Currently there is a "basic" config availible and installed in the image for the X-Max 3.<br>
+You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_section)
+
+I will add configs for other printers here time after time...
+
+### X-Plus3 users
+Please change your x, y and z max positions:
+```
+#####################################################################
+# Drives
+#####################################################################
+[stepper_x]
+step_pin:PB4
+dir_pin:PB3
+enable_pin:!PB5
+microsteps:16
+rotation_distance: 39.98
+full_steps_per_rotation:200  #set to 400 for 0.9 degree stepper
+endstop_pin:tmc2209_stepper_x:virtual_endstop
+position_min: -11
+position_endstop:-11
+position_max:280
+homing_speed:40
+homing_retract_dist:0
+homing_positive_dir:False
+step_pulse_duration:0.000002
+
+[stepper_y]
+step_pin:PC14
+dir_pin:PC13
+enable_pin:!PC15
+microsteps: 16
+rotation_distance: 39.98
+full_steps_per_rotation:200  #set to 400 for 0.9 degree stepper
+endstop_pin:tmc2209_stepper_y:virtual_endstop
+position_min: -24  
+position_endstop: -24
+position_max: 280
+homing_speed:40
+homing_retract_dist:0
+homing_positive_dir:False
+step_pulse_duration:0.000002
+
+[stepper_z]
+step_pin:PC10
+dir_pin:PA15
+enable_pin: !PC11
+microsteps: 16
+rotation_distance: 8
+full_steps_per_rotation: 200
+endstop_pin:probe:z_virtual_endstop#!PC3 #for Z-max; endstop have'!' is NO
+#position_endstop:15
+position_max:280
+position_min: -2
+homing_speed: 10
+homing_retract_dist: 8.0
+second_homing_speed: 8
+homing_positive_dir:false
+step_pulse_duration:0.000002
+```
+
+### Probes
+My standard configuration is
+```
+#####################################################################
+# Probe
+#####################################################################
+[probe]
+pin: ^!MKS_THR:gpio21
+x_offset: 28
+y_offset: 4.4
+z_offset: 1.549
+speed: 5
+samples: 2
+samples_result: average
+sample_retract_dist: 0.7
+samples_tolerance: 0.08
+samples_tolerance_retries:3
+```
+
+Deopending on your (different) hardware you can use these pre configures:<br>
+**BLtouch**<br>
+If you have bltouch
+```
+#####################################################################
+# Probe
+#####################################################################
+[bltouch]
+sensor_pin:^MKS_THR:gpio21
+control_pin:MKS_THR:gpio11
+stow_on_each_sample: False
+x_offset: 28
+y_offset: 4.4
+speed: 5
+
+```
+**Cartographer**<br>
+If you have changed the stock probe to a [cartographer](https://github.com/cartographer-project/cartographer)
+```
+#####################################################################
+# Probe
+#####################################################################
+[scanner]
+serial: /dev/serial/by-id/usb-Cartographer_614e_06800F001943565039363120-if00
+speed: 2.0
+lift_speed: 5.0
+backlash_comp: 0.02
+x_offset: 0.
+y_offset: 21.1
+trigger_distance: 2.0
+trigger_dive_threshold: 1.5
+trigger_hysteresis: 0.006
+cal_nozzle_z: 0.1
+cal_floor: 0.1
+cal_ceil:5.
+cal_speed: 1.0
+cal_move_speed: 10.
+default_model_name: default
+mesh_main_direction: x
+mesh_cluster_size: 1
+mesh_runs: 2
+detect_threshold_z: 2000 # This needs tuning
+calibration_method: tap
+z_offset = -0.300
+sensor: cartographer
+probe_speed: 2.0
+tap_location: 162.5,162.5 # set to center of bed
+```
+
+
+**BDsensor**<br>
+If you have changed the stock probe to a [Bed_Distance_sensor](https://github.com/markniu/Bed_Distance_sensor).<br>
+The BDsensor requires unfiltered sensor inputs to work, but the tool head THR-42 has all filtered inputs.<br>
+To be done.<br>
+**If you have a working config, please share it with us :)**<br>
+```
+#####################################################################
+# Probe
+#####################################################################
+```
+
+**Euclid probe**<br>
+If you have changed the stock probe to an [Euclid probe](https://euclidprobe.github.io/).<br>
+The BDsensor requires unfiltered sensor inputs to work, but the tool head THR-42 has all filtered inputs.<br>
+To be done.<br>
+**If you have a working config, please share it with us :)**<br>
+```
+#####################################################################
+# Probe
+#####################################################################
+```
+
+
+### Webcam
+First you need to install crowsnest.<br>
+SSH into your printer via putty or similar.<br>
+Then use [kiauh](https://github.com/dw-0/kiauh) (installed on my images already):
+```
+./kiauh/kiauh.sh
+```
+![image](https://github.com/user-attachments/assets/bb71a4ab-8b01-4da4-a1be-67d4fd42c479)
+I use the stable instead the v6 alpha -> 2 (No)
+
+![image](https://github.com/user-attachments/assets/10c632f8-39f6-40ac-9864-e325ffc0bc2c)
+Choose Install -> 1
+
+![image](https://github.com/user-attachments/assets/22f7906a-d529-4b75-bd17-5deea067466b)
+Install crowsnest -> 14
+
+After the installation is finished, reboot the system and head to your config section to find the new created crowsnest.cfg.
+![image](https://github.com/user-attachments/assets/c0f06593-f750-47e0-b8f4-e85c1ffc10ee)
+
+The config section is different for each webcam and unique for the camera you use ([see](https://crowsnest.mainsail.xyz/configuration/cam-section)).<br>
+A good guide can be found at [obico.io](https://www.obico.io/blog/klipper-camera-mainsail/#device)
+You may also ask for help on the mainsail discord channel for your unique camera and ID. <br>
+Its nothing that can be covered on a generic guide :)<br>
+
+Here some references that might work for you:<br>
+**Qidi camera**
+```
+#Sunplus Webcam
+[cam QIDICAM]
+mode: ustreamer                         # ustreamer - Provides mjpg and snapshots. (All devices)
+                                        # camera-streamer - Provides webrtc, mjpg and snapshots. (rpi + Raspi OS based only)
+enable_rtsp: false                      # If camera-streamer is used, this enables also usage of an rtsp server
+rtsp_port: 8554                         # Set different ports for each device!
+port: 8080                              # HTTP/MJPG Stream/Snapshot Port
+device: /dev/video3                     # See Log for available devices
+resolution: 1920x1080                   # widthxheight format
+max_fps: 8                              # If Hardware Supports this it will be forced, otherwise ignored/coerced.
+```
+
+**Sunplus camera** [see](https://www.printables.com/model/724634-qidi-x-max-3-x-plus-3-camera-mount)
+```
+#Sunplus Webcam
+[cam Sunplus]
+mode: ustreamer                         # ustreamer - Provides mjpg and snapshots. (All devices)
+                                        # camera-streamer - Provides webrtc, mjpg and snapshots. (rpi + Raspi OS based only)
+enable_rtsp: false                      # If camera-streamer is used, this enables also usage of an rtsp server
+rtsp_port: 8554                         # Set different ports for each device!
+port: 8080                              # HTTP/MJPG Stream/Snapshot Port
+device: /dev/video3                     # See Log for available devices
+resolution: 800x600
+max_fps: 8                              # If Hardware Supports this it will be forced, otherwise ignored/coerced.
+```
+**Logitech C270 webcam**
+```
+#Logitech C270
+[cam Logitech ]
+mode: ustreamer                         # ustreamer - Provides mjpg and snapshots. (All devices)
+                                        # camera-streamer - Provides webrtc, mjpg and snapshots. (rpi + Raspi OS based only)
+enable_rtsp: false                      # If camera-streamer is used, this enables also usage of an rtsp server
+rtsp_port: 8554                         # Set different ports for each device!
+port: 8080                              # HTTP/MJPG Stream/Snapshot Port
+device: /dev/video3                     # See Log for available devices
+resolution: 800x600
+max_fps: 8                              # If Hardware Supports this it will be forced, otherwise ignored/coerced.
+```
