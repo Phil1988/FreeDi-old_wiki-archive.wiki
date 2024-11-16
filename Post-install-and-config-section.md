@@ -92,6 +92,9 @@ heater_temp: 50.0
 fan_speed: 1.0
 off_below: 0
 ```
+![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
+![image](https://github.com/user-attachments/assets/349219f4-d521-4f6a-80a5-10e00317a622)
+
 
 ### Steppers
 The X-3 series was shipped with different mainboards and steppers/drivers.<br>
