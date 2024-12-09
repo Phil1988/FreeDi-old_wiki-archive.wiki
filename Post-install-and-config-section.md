@@ -188,7 +188,6 @@ To be done.<br>
 
 **Euclid probe**<br>
 If you have changed the stock probe to an [Euclid probe](https://euclidprobe.github.io/).<br>
-The BDsensor requires unfiltered sensor inputs to work, but the tool head THR-42 has all filtered inputs.<br>
 To be done.<br>
 **If you have a working config, please share it with us :)**<br>
 ```
