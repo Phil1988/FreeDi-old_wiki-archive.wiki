@@ -1,8 +1,9 @@
-# Welcome to the FreeDi Wiki - a firmware to support Qidi X3 series, Q1 Pro and Plus 4 printers
+# Welcome to the FreeDi Wiki - a firmware to support Qidi X3 series printers
 
 ## Overview
 
-This project provides custom LCD firmware for Qidi X-Max 3 and X-Plus 3 series 3D printers, enabling seamless integration with the official mainline Klipper firmware. Designed to enhance your printing experience, this firmware offers a clean, intuitive user interface (UI) tailored for everyday use, combined with powerful functionality and flexibility - at least this is what I tell myself ;)
+This project provides custom LCD firmware for Qidi X3 series 3D printers (X-Max 3, X-Plus 3 and X-Smart 3), enabling seamless integration with the official mainline Klipper firmware. <br>
+It is designed to enhance your printing experience and offers a clean, intuitive user interface (UI) tailored for everyday use, combined with powerful functionality and flexibility - at least this is what I tell myself ;)
 
 ### Key Highlights
 
