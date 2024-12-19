@@ -26,6 +26,16 @@ This section provides the necessary hardware, software, and information to conve
 
    - **Optional:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB).
 
+### 3. Wired connection
+
+Unfortunately your printer needs to have a (wired) ethernet connection during the frist installation process.
+After flashing the OS, the wifi dongle loses your wifi login data and you will not be able to connect to it wirelessly.
+You can connect to the wifi via my display firmware, but only if klipper doesnt throw any errors - and this is the problem:
+My prebuilt image can't know your unique hardware IDs and klipper will throw errors.
+When the installation / first configuration ist completed, you can use wifi only with no issues.
+With the latest firmware (>=v1.20) there are even Moonraker update mangager based OTA updates availible :)
+
+
 ---
 
 ## Software Requirements
