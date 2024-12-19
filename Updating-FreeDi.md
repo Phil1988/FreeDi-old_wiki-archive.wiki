@@ -1,20 +1,22 @@
 The update process has changed.
 
 ### You are at least on firmware v1.20:
-If you are at least on firmware v1.20 you can update with just one click.
+If you are at least on firmware v1.20 you can update with just one click.<br>
 Simply go to the Machine tab and klick on "UPDATE":
 ![image](https://github.com/user-attachments/assets/fd421f75-29d3-4968-bf5b-04f3600abee8)
 
-The new release will be downloaded and the FreeDi service will be restarted.
-If your screen firmware needs to be updated, it will automatically send the firmware to the screen and update it.
-This needs ~4min to finish.
+The new release will be downloaded and the FreeDi service will be restarted.<br>
+If your screen firmware needs to be updated, it will automatically send the firmware to the screen and update it.<br>
+This needs ~4min to finish.<br>
 After this a reboot of the system is recommended but not mandatory.
 
-### You are on a firmware lower then 1.20 and you want to update to v1.20 or newer:
+### You are on a firmware lower than 1.20 and you want to update to v1.20 or newer:
 <details>
   <summary>Click here for the guide</summary>
+<br>
 
-First, open your printer.cfg:
+1. First, open your printer.cfg:
+
 ![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 
 Insert this section to it:
@@ -37,7 +39,9 @@ channel: stable
 ```
 ![image](https://github.com/user-attachments/assets/21e58ee1-60cc-4695-aec4-7198ac81c45e)
 
-SSH to your printer (eg. via putty) and run these commands to create and activate the right virtual environment and install packages:
+**Dont forget to modify it according to your machine ;)**
+
+2. SSH to your printer (eg. via putty) and run these commands to create and activate the right virtual environment and install packages:
 ```
 python3 -m venv ~/klippy-env
 source ~/klippy-env/bin/activate
@@ -46,14 +50,14 @@ sudo apt install libatlas-base-dev libopenblas-dev
 deactivate
 ```
 
-Lets get rid of the old X3seriesLCD service - it was nice but but bye!
-This project supports more then only the X3 series now:
+3. Lets get rid of the old X3seriesLCD service - it was nice, but bye!<br>
+   This project supports more then only the X3 series now:
 ```
 sudo systemctl stop X3seriesLCD.service
 sudo systemctl disable X3seriesLCD.service
 ```
 
-Everything is setup now, so lets download and install FreeDi:
+4. Everything is setup now, so lets download and install FreeDi:
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
 cd FreeDi/
@@ -61,15 +65,17 @@ chmod +x install.sh
 ./install.sh
 ```
 
-This will update the screen firmware as well as soon as the FreeDi service started.
-This will take ~4min to complete.
+5. This will update the screen firmware as well as soon as the FreeDi service started.<br>
+   This will take ~4min to complete.
 
 </details>
 
 
-### You are on a firmware lower then 1.20 and you want to update to a firmware lower than v1.20:
+### You are on a firmware lower than 1.20 and you want to update to a firmware lower than v1.20:
 <details>
   <summary>Click here for the guide</summary>
+<br>
+<br>
 The update process depents on weather there are:<br>
 **A: Only changes at the software (on your operating system)**<br>
 **B: Only changes at the screen firmware**<br>
