@@ -46,6 +46,13 @@ sudo apt install libatlas-base-dev libopenblas-dev
 deactivate
 ```
 
+Lets get rid of the old X3seriesLCD service - it was nice but but bye!
+This project supports more then only the X3 series now:
+```
+sudo systemctl stop X3seriesLCD.service
+sudo systemctl disable X3seriesLCD.service
+```
+
 Everything is setup now, so lets download and install FreeDi:
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
