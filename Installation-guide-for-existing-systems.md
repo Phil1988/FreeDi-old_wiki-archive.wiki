@@ -1,3 +1,7 @@
+This is not yet released. Use the old guide meanwhile.
+<details>
+  <summary>Dont do it!</summary>
+
 This is a step by step guide how to enable the stock screen if you are already on **mainline Klipper** with a recent armbian system.<br/>
 If you dont know, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/>
 If you have a stock Qidi operating system, please head over to the [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(latest)).
@@ -137,4 +141,5 @@ If everything works, your screen will show the "home"-page.<br/>
 If not. Bye! ;)<br/>
 (open a detailed issue report please)
 
+</details>
 
