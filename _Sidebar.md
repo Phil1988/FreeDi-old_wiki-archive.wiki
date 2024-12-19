@@ -16,7 +16,6 @@
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
   * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
-* [Updating FreeDi for firmwares <= 1.03](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi-(for-firmwares--=1.03))
 * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
