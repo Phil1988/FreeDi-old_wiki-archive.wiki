@@ -1,3 +1,8 @@
+This is not yet released. Use the old guide meanwhile.
+<details>
+  <summary>Dont do it!</summary>
+
+
 # Who's this guide for?<br/>
 
 This guide is for users who:
@@ -234,4 +239,7 @@ As the final step, you need to flash the display.<br>
 ## Flashing the display:
 Please head over to the next chapter:<br>
 https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
+</details>
+
+
 </details>
