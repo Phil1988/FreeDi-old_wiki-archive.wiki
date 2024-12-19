@@ -2,8 +2,8 @@
 
 ## Overview
 
-This project provides custom LCD firmware for Qidi X3 series 3D printers (X-Max 3, X-Plus 3 and X-Smart 3), enabling seamless integration with the official mainline Klipper firmware. <br>
-It is designed to enhance your printing experience and offers a clean, intuitive user interface (UI) tailored for everyday use, combined with powerful functionality and flexibility - at least this is what I tell myself ;)
+This project provides a custom LCD firmware for **Qidi X3 series** 3D printers (**X-Max 3**, **X-Plus 3** and **X-Smart 3**) and enables seamless integration with the official mainline Klipper firmware. <br>
+It is designed to enhance your printing experience and offers a clean and intuitive user interface (UI) tailored for everyday use, combined with powerful functionality and flexibility - at least this is what I tell myself ;)
 
 ### Key Highlights
 
