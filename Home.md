@@ -1,4 +1,4 @@
-# Welcome to the FreeDi Wiki - a firmware to support stock X3 series displays to run with mainline klipper
+# Welcome to the FreeDi Wiki - a firmware to support Qidi X3 series, Q1 Pro and Plus 4 printers
 
 ## Overview
 
