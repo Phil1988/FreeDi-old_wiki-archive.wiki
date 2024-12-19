@@ -7,6 +7,7 @@ It is designed to enhance your printing experience and offers a clean and intuit
 
 ### Key Highlights
 
+- **Easily Up To Date**: It includes mechanisms for OTA updates with only one click.
 - **Seamless Compatibility**: Works directly with the official Klipper firmware, no modifications required.
 - **Enhanced User Interface**: Provides a user-friendly display with intuitive controls and clear component naming.
 - **Comprehensive Functionality**: Supports temperature control, fan management, print monitoring, filament management, and more.
