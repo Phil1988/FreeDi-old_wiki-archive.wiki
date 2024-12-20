@@ -53,7 +53,6 @@ You will get a error message, because klipper doesnt know this section (yet):
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
 cd ~/FreeDi/
-chmod +x update.sh
 ./update.sh
 ```
    This will update the screen firmware as well as soon as the FreeDi service started.<br>
