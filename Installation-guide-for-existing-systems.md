@@ -118,15 +118,11 @@ If you see any, fix them please ;) <br>
 Connect to your printer via terminal (eg. PuTTY) to get the files.
 Run the commands below one by one in your terminal:
 
-### Download this project:<br/>
+### Download this project and install FreeDi:<br/>
 ```
-git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
-cd FreeDi/
+git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi && cd FreeDi && ./install.sh
 ```
-Install FreeDi:
-```
-./install.sh
-```
+
 This will install everything for you.
 It will also start a firmware update automatically for your screen.
 
