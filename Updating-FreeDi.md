@@ -49,31 +49,14 @@ You will get a error message, because klipper doesnt know this section (yet):
 ![image](https://github.com/user-attachments/assets/edd86458-ead7-4d53-b070-75d258afae69)
 
 
-2. SSH to your printer (eg. via putty) and run these commands to create and activate the right virtual environment and install packages:
-```
-python3 -m venv ~/klippy-env
-source ~/klippy-env/bin/activate
-pip install numpy matplotlib
-sudo apt install libatlas-base-dev libopenblas-dev
-deactivate
-```
-
-3. Lets get rid of the old X3seriesLCD service - it was nice, but bye!<br>
-   This project supports more then only the X3 series now:
-```
-sudo systemctl stop X3seriesLCD.service
-sudo systemctl disable X3seriesLCD.service
-```
-
-4. Everything is setup now, so lets download and install FreeDi:
+2. SSH to your printer (eg. via putty) and run these commands to download and install FreeDi:
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
-cd FreeDi/
-chmod +x install.sh
-./install.sh
+cd ~/FreeDi/
+chmod +x update.sh
+./update.sh
 ```
-
-5. This will update the screen firmware as well as soon as the FreeDi service started.<br>
+   This will update the screen firmware as well as soon as the FreeDi service started.<br>
    This will take ~4min to complete.
 
 </details>
