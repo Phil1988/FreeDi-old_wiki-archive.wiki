@@ -5,7 +5,7 @@ To use the whole space availibe you have to expand the file system.<br>
 This can be done in different ways:
 
 <details>
-  <summary>#1 using armbian-resize-filesystem </summary>
+  <summary>#1 using armbian-resize-filesystem (recommended) </summary>
 
 Enable the automatic resizing of the filesystem on boot:<br>
 `sudo systemctl enable armbian-resize-filesystem`
