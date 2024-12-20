@@ -5,7 +5,20 @@ To use the whole space availibe you have to expand the file system.<br>
 This can be done in different ways:
 
 <details>
-  <summary>#1 using fdisk</summary>
+  <summary>#1 using armbian-resize-filesystem </summary>
+
+Enable the automatic resizing of the filesystem on boot:<br>
+`sudo systemctl enable armbian-resize-filesystem`
+
+And restart the system to apply changes:<br>
+`sudo reboot`
+
+Please allow some time for the system to boot, as the resizing process occurs during this phase.
+
+</details>
+
+<details>
+  <summary>#2 using fdisk</summary>
 Using fdisk to Resize the Partition
 First, use fdisk to delete the existing partition and recreate it to use the full size of the disk without formatting:<br>
 
@@ -17,7 +30,7 @@ After resizing the partition, use resize2fs to resize the filesystem:<br>
 </details>
 
 <details>
-  <summary>#2 using parted</summary>
+  <summary>#3 using parted</summary>
 
 You can use parted as an alternative to fdisk for resizing the partition:
 Resize the second partition on the device /dev/mmcblk1 to use 100% of the available space:<br>
@@ -29,7 +42,7 @@ Then resizing the filesystem on the second partition /dev/mmcblk1p2 to use the n
 
 
 <details>
-  <summary>#3 using growpart </summary>
+  <summary>#4 using growpart </summary>
 
 Download the growpart utility:<br>
 `wget https://raw.githubusercontent.com/canonical/cloud-utils/main/bin/growpart -P /usr/local/bin/`
@@ -45,15 +58,3 @@ Resize the filesystem to match the partition:<br>
 
 </details>
 
-<details>
-  <summary>#4 using armbian-resize-filesystem </summary>
-
-Enable the automatic resizing of the filesystem on boot:<br>
-`sudo systemctl enable armbian-resize-filesystem`
-
-And restart the system to apply changes:<br>
-`sudo reboot`
-
-Please allow some time for the system to boot, as the resizing process occurs during this phase.
-
-</details>
