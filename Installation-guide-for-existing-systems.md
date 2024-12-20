@@ -122,7 +122,6 @@ Run the commands below one by one in your terminal:
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
 cd FreeDi/
-chmod +x install.sh
 ```
 Install FreeDi:
 ```
