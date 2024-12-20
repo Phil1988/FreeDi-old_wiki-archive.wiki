@@ -118,7 +118,7 @@ If you see any, fix them please ;) <br>
 Connect to your printer via terminal (eg. PuTTY) to get the files.
 Run the commands below one by one in your terminal:
 
-### Download this project and set permissions:<br/>
+### Download this project:<br/>
 ```
 git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
 cd FreeDi/
