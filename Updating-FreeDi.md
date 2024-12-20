@@ -41,6 +41,14 @@ channel: stable
 
 **Dont forget to modify it according to your machine ;)**
 
+Then click "SAVE & RESTART":
+![image](https://github.com/user-attachments/assets/e10c2277-d1cd-4f70-bba3-ba8917cd660f)
+
+
+You will get a error message, because klipper doesnt know this section (yet):
+![image](https://github.com/user-attachments/assets/edd86458-ead7-4d53-b070-75d258afae69)
+
+
 2. SSH to your printer (eg. via putty) and run these commands to create and activate the right virtual environment and install packages:
 ```
 python3 -m venv ~/klippy-env
