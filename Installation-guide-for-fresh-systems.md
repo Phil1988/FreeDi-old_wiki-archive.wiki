@@ -46,11 +46,11 @@ The whole operating system with [all the software](https://github.com/Phil1988/F
 
 # Flashing the display:
 
-Your display will be automatically flashed with my tft firmware.
-This normally takes ~4min (which is a lot faster then the official 30-40min updates from Qidi).
-When finished, it will get stuck on the boot screen and show an error, that klipper isnt working properly.
-Thats totally normal, as we haven't flashed the MCU and the toolhead and inserted their unique ID to the printer.cfg.
-We will do this now :)
+Your display will be automatically flashed with my tft firmware.<br>
+This normally takes ~4min (which is a lot faster then the official 30-40min updates from Qidi).<br>
+When finished, it will get stuck on the boot screen and show an error, that klipper isnt working properly.<br>
+Thats totally normal, as we haven't flashed the MCU and the toolhead and inserted their unique ID to the printer.cfg.<br>
+We will do this now :)<br>
 
 # Creating the "perfect match" with your hardware
 Your operating system and screen are now set up.<br> 
