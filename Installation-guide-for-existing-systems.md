@@ -120,7 +120,7 @@ Run the commands below one by one in your terminal:
 
 ### Download this project and install FreeDi:<br/>
 ```
-git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi && cd FreeDi && ./install.sh
+git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./install.sh
 ```
 
 This will install everything for you.
