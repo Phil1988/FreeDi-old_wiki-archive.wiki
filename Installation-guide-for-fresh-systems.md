@@ -174,12 +174,6 @@ sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
 11. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
 12. Wait a few seconds and turn the printer on.<br/>
 <br/>
-As the final step, you need to flash the display.<br>
-
-## Flashing the display:
-Please head over to the next chapter:<br>
-https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
-
 </details>
 
 ## #3 You are a hardliner and want to compile it on your own?
@@ -233,12 +227,7 @@ make -j4
 This will generate a **„klipper.bin“** file in the /home/mks/klipper/out/ folder.<br/>
 Use your favourite program to get this file onto your computer (I am using WinSCP).<br/>
 Rename it to „X_4.bin“ and flash it like in the easy section.<br/>
-<br/>
-As the final step, you need to flash the display.<br>
 
-## Flashing the display:
-Please head over to the next chapter:<br>
-https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display
 </details>
 
 
