@@ -51,7 +51,7 @@ You will get a error message, because klipper doesnt know this section (yet):
 
 2. SSH to your printer (eg. via putty) and run these commands to download and install FreeDi:
 ```
-git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi FreeDi
+git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi ~/FreeDi
 cd ~/FreeDi/
 ./update.sh
 ```
