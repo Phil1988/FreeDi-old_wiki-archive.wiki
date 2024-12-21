@@ -1,4 +1,4 @@
-# Welcome to the FreeDi Wiki - a firmware to support Qidi X3 series printers
+# Welcome to the FreeDi Wiki - a firmware to support Qidi X3 series printers and more
 
 ## Overview
 
