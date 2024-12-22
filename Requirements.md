@@ -6,12 +6,9 @@ This section provides the necessary hardware, software, and information to conve
 
 ## Hardware Requirements
 
-### 1. MicroSD Card
-   - **Format:** FAT32
-   - **Storage:** Minimum 16MB; maximum 32GB.
-   - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
 
-### 2. Storage for the Operating System (OS) and Software
+
+### 1. Storage for the Operating System (OS) and Software
    You have several options:
 
    - **Option A:** Use the original EMMC flash with a Makerbase MKS EMMC Adapter 1.0  
@@ -26,7 +23,7 @@ This section provides the necessary hardware, software, and information to conve
 
    - **Optional:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB).
 
-### 3. Wired connection
+### 2. Wired connection
 
 Unfortunately your printer needs to have a (wired) ethernet connection during the frist installation process.
 After flashing the OS, the wifi dongle loses your wifi login data and you will not be able to connect to it wirelessly.
@@ -35,6 +32,11 @@ My prebuilt image can't know your unique hardware IDs and klipper will throw err
 When the installation / first configuration ist completed, you can use wifi only with no issues.
 With the latest firmware (>=v1.20) there are even Moonraker update mangager based OTA updates availible :)
 
+
+### Optional (only if you want to install old versions before v1.20): MicroSD Card
+   - **Format:** FAT32
+   - **Storage:** Minimum 16MB; maximum 32GB.
+   - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
 
 ---
 
