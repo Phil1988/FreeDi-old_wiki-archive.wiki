@@ -83,14 +83,23 @@ step_pulse_duration:0.000002
 Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
 If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345)):
 ```
-[heater_fan borad_fan]
-pin:PC4
-max_power: 1.0
+[temperature_fan MCU_fan]
+sensor_type: temperature_host #This is what the MKS's Temperature sensor is known as.
+pin: PC4                      #Set this to your fan pin
+max_temp: 80.0                #Set below 85C, MCU can be damaged at 85C
+target_temp: 45.0             #Set this to your preferred running temperature
+min_temp: 0
+shutdown_speed: 0.0
 kick_start_time: 0.5
-heater: extruder
-heater_temp: 50.0
-fan_speed: 1.0
-off_below: 0
+off_below: 0.19
+max_speed: 1.0
+min_speed: 0.0
+control: pid
+pid_Kp: 2.0
+pid_Ki: 5.0
+pid_Kd: 0.5
+pid_deriv_time: 2.0
+
 ```
 ![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 ![image](https://github.com/user-attachments/assets/349219f4-d521-4f6a-80a5-10e00317a622)
