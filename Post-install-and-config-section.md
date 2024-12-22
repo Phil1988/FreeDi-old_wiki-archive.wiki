@@ -4,6 +4,10 @@ Now you need to do some checks before using the printer.<br>
 In this section I will provide printer configs for the basic functions.<br/>
 These are clean and optimized configs and will work with stock X3 series printers.<br/>
 
+If you find any mistakes/errors or if you want to add/improve something:<br/>
+Please share it with us (open a ticket here on github or reach out to me via discord). <br>
+I am very willing to add and improve it further so everyone can benefit from it
+
 Improvements over the stock config:
 * It's clean. No more garbage sections.
 * Components are clearly named.
@@ -23,63 +27,33 @@ You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_secti
 
 I will add configs for other printers here time after time...
 
-### X-Plus3 users
-Please change your x, y and z max positions:
-```
-#####################################################################
-# Drives
-#####################################################################
-[stepper_x]
-step_pin:PB4
-dir_pin:PB3
-enable_pin:!PB5
-microsteps:16
-rotation_distance: 39.98
-full_steps_per_rotation:200  #set to 400 for 0.9 degree stepper
-endstop_pin:tmc2209_stepper_x:virtual_endstop
-position_min: -11
-position_endstop:-11
-position_max:280
-homing_speed:40
-homing_retract_dist:0
-homing_positive_dir:False
-step_pulse_duration:0.000002
+### Improving thumbnail quality
+This is not a must, but if you change it, you will experience better thumbnail quality because no resize has to be done.<br>
 
-[stepper_y]
-step_pin:PC14
-dir_pin:PC13
-enable_pin:!PC15
-microsteps: 16
-rotation_distance: 39.98
-full_steps_per_rotation:200  #set to 400 for 0.9 degree stepper
-endstop_pin:tmc2209_stepper_y:virtual_endstop
-position_min: -24  
-position_endstop: -24
-position_max: 280
-homing_speed:40
-homing_retract_dist:0
-homing_positive_dir:False
-step_pulse_duration:0.000002
+**For X-Plus 3 and X-Max 3 users:**
+Use 300x300px and 96x96px thumbnails:
+`300x300/PNG, 96x96/PNG`
 
-[stepper_z]
-step_pin:PC10
-dir_pin:PA15
-enable_pin: !PC11
-microsteps: 16
-rotation_distance: 8
-full_steps_per_rotation: 200
-endstop_pin:probe:z_virtual_endstop#!PC3 #for Z-max; endstop have'!' is NO
-#position_endstop:15
-position_max:280
-position_min: -2
-homing_speed: 10
-homing_retract_dist: 8.0
-second_homing_speed: 8
-homing_positive_dir:false
-step_pulse_duration:0.000002
-```
+For Orca Slicer:
+![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
+
+For Qidi Slicer:
+![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
+
+
+**For X-Smart 3 users:**
+Use 150x150px and 48x48px thumbnails:
+`150x150/PNG, 48x48/PNG`
+
+For Orca Slicer:
+![image](https://github.com/user-attachments/assets/63cbf766-2f1c-43a4-94d2-5e573a58a876)
+
+For Qidi Slicer:
+![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
+
 
 ### Fans
+The X-3 series was shipped with different mainboards.
 Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
 If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345) and jellypowered):
 ```
