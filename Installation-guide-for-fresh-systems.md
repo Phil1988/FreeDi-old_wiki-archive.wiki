@@ -1,7 +1,4 @@
 This is not yet released. Use the old guide meanwhile.
-<details>
-  <summary>Dont do it!</summary>
-
 
 # Who's this guide for?<br/>
 
@@ -227,8 +224,5 @@ make -j4
 This will generate a **„klipper.bin“** file in the /home/mks/klipper/out/ folder.<br/>
 Use your favourite program to get this file onto your computer (I am using WinSCP).<br/>
 Rename it to „X_4.bin“ and flash it like in the easy section.<br/>
-
-</details>
-
 
 </details>
