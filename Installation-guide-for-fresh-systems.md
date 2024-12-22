@@ -1,5 +1,3 @@
-This is not yet released. Use the old guide meanwhile.
-
 # Who's this guide for?<br/>
 
 This guide is for users who:
