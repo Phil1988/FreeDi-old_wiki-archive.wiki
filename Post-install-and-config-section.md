@@ -81,7 +81,7 @@ step_pulse_duration:0.000002
 
 ### Fans
 Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
-If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345)):
+If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345) and jellypowered):
 ```
 [temperature_fan MCU_fan]
 sensor_type: temperature_host #This is what the MKS's Temperature sensor is known as.
