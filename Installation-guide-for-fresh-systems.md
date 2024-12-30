@@ -47,6 +47,15 @@ When finished, it will get stuck on the boot screen and show an error, that klip
 Thats totally normal, as we haven't flashed the MCU and the toolhead and inserted their unique ID to the printer.cfg.<br>
 We will do this now :)<br>
 
+# Adjust the printer configuration to your specific hardware
+
+As you have [read](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important), Qidi bought several different hardware revisions of their printers.
+Open the printer.cfg and compare it to your backup version. 
+It might be missing some entries (e.g. it may not include the controllable board fan if your printer support that - mistyped in the Qidi config as borad_fan) or it has different values for the run_current for your steppers.
+
+Please make sure to not overlook the [post Install and Config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) where I try to collect and share the different sections.
+Take your time here.
+
 # Creating the "perfect match" with your hardware
 Your operating system and screen are now set up.<br> 
 Next, we need to ensure that the subsystems (mainboard MCU and toolhead) are running the same Klipper version and adjust the configuration to match your specific hardware.<br>
