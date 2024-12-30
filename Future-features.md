@@ -5,5 +5,5 @@ Therefore, I can’t make any promises.<br>
 However, if there is significant interest and many people start using it, I may consider adding these features:
 <br>
 * ~~An additional menu when the print is paused, allowing for movement and extrusion (helpful when changing filament, etc.)~~ (done)
+* ~~Automated firmware updates directly via serial (pushin the latest screen firmware without needing an SD card)~~ (done)
 * Adjustable presets for the "Main" screen
-* Automated firmware updates directly from the screen (pulling the latest screen firmware without needing an SD card)
