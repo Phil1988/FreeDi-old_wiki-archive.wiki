@@ -50,7 +50,7 @@ We will do this now :)<br>
 # Adjust the printer configuration to your specific hardware
 
 As you have [read](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important), Qidi bought several different hardware revisions of their printers.<br>
-Open the printer.cfg and compare it to your backup version. <br>
+Open the printer.cfg and compare it to your [backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups) version. <br>
 It might be missing some entries (e.g. it may not include the controllable board fan if your printer support that - mistyped in the Qidi config as borad_fan) or it has different values for the run_current for your steppers.<br>
 <br>
 Please make sure to not overlook the [post Install and Config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) where I try to collect and share the different sections.<br>
