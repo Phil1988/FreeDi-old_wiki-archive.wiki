@@ -78,6 +78,10 @@ pid_deriv_time: 2.0
 ![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 ![image](https://github.com/user-attachments/assets/349219f4-d521-4f6a-80a5-10e00317a622)
 
+Your board might have that on another pin and need to have other settings. <br>
+To be on the safe side, compare it with the section "[heater_fan borad_fan]" from your backup cfg (If existent. If not, then your printer doesnt have it).
+
+Another missing entry might be the "[heater_fan hotend_fan2]" section, which is the 2nd controllable cold end fan for your toolhead.
 
 ### Steppers
 The X-3 series was shipped with different mainboards and steppers/drivers.<br>
