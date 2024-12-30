@@ -160,11 +160,11 @@ if thats the case, go back to step 1.<br/><br/>
 ### Flashing the firmware to the toolhead.<br/>
 7. Find the file Toolhead_RP2040.uf2 from the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares) matching your Klipper version.<br/>
 8. Download it.<br/>
-9. Use your favourite program to copy this file to the ~/X3seriesLCD folder of your printer (eg. WinSCP).<br/>
+9. Use your favourite program to copy this file to the ~/FreeDi folder of your printer (eg. WinSCP).<br/>
 10. Flash the toolhead by run:<br/>
 
 ````
-sudo cp ~/X3seriesLCD/Toolhead_RP2040.uf2 /dev/sda1
+sudo cp ~/FreeDi/Toolhead_RP2040.uf2 /dev/sda1
 ````
 11. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
 12. Wait a few seconds and turn the printer on.<br/>
