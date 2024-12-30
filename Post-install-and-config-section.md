@@ -30,28 +30,32 @@ I will add configs for other printers here time after time...
 ### Improving thumbnail quality
 <details>
   <summary>Show the thumbnail section</summary>
+
 <br>
 This is not a must, but if you change it, you will experience better thumbnail quality because no resize has to be done.<br>
+<br>
 
 **For X-Plus 3 and X-Max 3 users:**
-Use 300x300px and 96x96px thumbnails:
-`300x300/PNG, 96x96/PNG`
-
-For Orca Slicer:
+<br>
+Use 300x300px and 96x96px thumbnails:<br>
+`300x300/PNG, 96x96/PNG`<br>
+<br>
+For Orca Slicer:<br>
 ![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
-
-For Qidi Slicer:
+<br>
+For Qidi Slicer:<br>
 ![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
 
 
 **For X-Smart 3 users:**
-Use 150x150px and 48x48px thumbnails:
-`150x150/PNG, 48x48/PNG`
-
-For Orca Slicer:
+<br>
+Use 150x150px and 48x48px thumbnails:<br>
+`150x150/PNG, 48x48/PNG`<br>
+<br>
+For Orca Slicer:<br>
 ![image](https://github.com/user-attachments/assets/63cbf766-2f1c-43a4-94d2-5e573a58a876)
-
-For Qidi Slicer:
+<br>
+For Qidi Slicer:<br>
 ![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
 
 </details>
@@ -59,10 +63,13 @@ For Qidi Slicer:
 ### Fans
 <details>
   <summary>Open the fan section</summary>
+
 <br>
-The X-3 series was shipped with different mainboards.
+The X-3 series was shipped with different mainboards.<br>
 Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
-If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345) and jellypowered):
+
+If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345)and jellypowered):
+
 ```
 [temperature_fan MCU_fan]
 sensor_type: temperature_host #This is what the MKS's Temperature sensor is known as.
@@ -80,26 +87,28 @@ pid_Kp: 2.0
 pid_Ki: 5.0
 pid_Kd: 0.5
 pid_deriv_time: 2.0
-
 ```
+
 ![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 ![image](https://github.com/user-attachments/assets/349219f4-d521-4f6a-80a5-10e00317a622)
 
 Your board might have that on another pin and need to have other settings. <br>
-To be on the safe side, compare it with the section "[heater_fan borad_fan]" from your backup cfg (If existent. If not, then your printer doesnt have it).
-
-Another missing entry might be the "[heater_fan hotend_fan2]" section, which is the 2nd controllable cold end fan for your toolhead.
+To be on the safe side, compare it with the section `[heater_fan borad_fan]` from your backup cfg (If existent. If not, then your printer doesnt have it).<br>
+<br>
+Another missing entry might be the `[heater_fan hotend_fan2]` section, which is the 2nd controllable cold end fan for your toolhead.
 
 </details>
 
 ### Steppers
 <details>
   <summary>Open the stepper section</summary>
+
 <br>
 The X-3 series was shipped with different mainboards and steppers/drivers.<br>
-Please check if the `run_current` in the printer.cfg is matching for your machine.
-![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 
+Please check if the`run_current` in the printer.cfg is matching for your machine.
+
+![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
 ![image](https://github.com/user-attachments/assets/0aafc875-60fb-4105-b4b5-097998acb7da)
 
 Do it by comparing the value with the one from the [backup](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important) that you did previously.
@@ -111,6 +120,7 @@ Do it by comparing the value with the one from the [backup](https://github.com/P
   <summary>Open the probe section</summary>
 <br>
 The standard configuration for the inductive probe is
+
 ```
 #####################################################################
 # Probe
@@ -129,6 +139,7 @@ samples_tolerance_retries:3
 ```
 
 Deopending on your (different) hardware you can use these pre configures:<br>
+
 **BLtouch**<br>
 If you have bltouch
 ```
@@ -204,27 +215,36 @@ To be done.<br>
 ### Webcam
 <details>
   <summary>Open the webcam section</summary>
+
 <br>
 First you need to install crowsnest.<br>
 SSH into your printer via putty or similar.<br>
+
 Then use [kiauh](https://github.com/dw-0/kiauh) (installed on my images already):
+
 ```
 ./kiauh/kiauh.sh
 ```
+
 ![image](https://github.com/user-attachments/assets/bb71a4ab-8b01-4da4-a1be-67d4fd42c479)
+
 I use the stable instead the v6 alpha -> 2 (No)
 
 ![image](https://github.com/user-attachments/assets/10c632f8-39f6-40ac-9864-e325ffc0bc2c)
+
 Choose Install -> 1
 
 ![image](https://github.com/user-attachments/assets/22f7906a-d529-4b75-bd17-5deea067466b)
+
 Install crowsnest -> 14
 
 After the installation is finished, reboot the system and head to your config section to find the new created crowsnest.cfg.
+
 ![image](https://github.com/user-attachments/assets/c0f06593-f750-47e0-b8f4-e85c1ffc10ee)
 
-The config section is different for each webcam and unique for the camera you use ([see](https://crowsnest.mainsail.xyz/configuration/cam-section)).<br>
-A good guide can be found at [obico.io](https://www.obico.io/blog/klipper-camera-mainsail/#device)
+The config section is different for each webcam and unique for the camera you use ([see](https://crowsnest.mainsail.xyz/configuration/cam-section)).
+<br>
+A good guide can be found at [obico.io](https://www.obico.io/blog/klipper-camera-mainsail/#device).<br>
 You may also ask for help on the mainsail discord channel for your unique camera and ID. <br>
 Its nothing that can be covered on a generic guide :)<br>
 
