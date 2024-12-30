@@ -28,6 +28,9 @@ You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_secti
 I will add configs for other printers here time after time...
 
 ### Improving thumbnail quality
+<details>
+  <summary>Show the thumbnail section</summary>
+<br>
 This is not a must, but if you change it, you will experience better thumbnail quality because no resize has to be done.<br>
 
 **For X-Plus 3 and X-Max 3 users:**
@@ -51,8 +54,12 @@ For Orca Slicer:
 For Qidi Slicer:
 ![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
 
+</details>
 
 ### Fans
+<details>
+  <summary>Open the fan section</summary>
+<br>
 The X-3 series was shipped with different mainboards.
 Please check if the fan on the back of your printer (the one cooling the mainboard) is running.<br>
 If not, please add this to the fan section of your printer.cfg (thanks to [jhook-met](https://github.com/Phil1988/FreeDi/issues/8#issuecomment-2422702345) and jellypowered):
@@ -83,7 +90,12 @@ To be on the safe side, compare it with the section "[heater_fan borad_fan]" fro
 
 Another missing entry might be the "[heater_fan hotend_fan2]" section, which is the 2nd controllable cold end fan for your toolhead.
 
+</details>
+
 ### Steppers
+<details>
+  <summary>Open the stepper section</summary>
+<br>
 The X-3 series was shipped with different mainboards and steppers/drivers.<br>
 Please check if the `run_current` in the printer.cfg is matching for your machine.
 ![image](https://github.com/user-attachments/assets/815a8201-a710-4032-9ac6-56f10d3509b5)
@@ -92,9 +104,13 @@ Please check if the `run_current` in the printer.cfg is matching for your machin
 
 Do it by comparing the value with the one from the [backup](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important) that you did previously.
 
+</details>
 
 ### Probes
-My standard configuration is
+<details>
+  <summary>Open the probe section</summary>
+<br>
+The standard configuration for the inductive probe is
 ```
 #####################################################################
 # Probe
@@ -183,8 +199,12 @@ To be done.<br>
 #####################################################################
 ```
 
+</details>
 
 ### Webcam
+<details>
+  <summary>Open the webcam section</summary>
+<br>
 First you need to install crowsnest.<br>
 SSH into your printer via putty or similar.<br>
 Then use [kiauh](https://github.com/dw-0/kiauh) (installed on my images already):
@@ -249,3 +269,4 @@ device: /dev/video3                     # See Log for available devices
 resolution: 800x600
 max_fps: 8                              # If Hardware Supports this it will be forced, otherwise ignored/coerced.
 ```
+</details>
