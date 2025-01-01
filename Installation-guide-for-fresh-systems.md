@@ -47,15 +47,6 @@ When finished, it will get stuck on the boot screen and show an error, that klip
 Thats totally normal, as we haven't flashed the MCU and the toolhead and inserted their unique ID to the printer.cfg.<br>
 We will do this now :)<br>
 
-# Adjust the printer configuration to your specific hardware
-
-As you have [read](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important), Qidi bought several different hardware revisions of their printers.<br>
-Open the printer.cfg and compare it to your [backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups) version. <br>
-It might be missing some entries (e.g. it may not include the controllable board fan if your printer support that - mistyped in the Qidi config as borad_fan) or it has different values for the run_current for your steppers.<br>
-<br>
-Please make sure to not overlook the [post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) where I try to collect and share the different sections.<br>
-Take your time here.<br>
-
 # Creating the "perfect match" with your hardware
 Your operating system and screen are now set up.<br> 
 Next, we need to ensure that the subsystems (mainboard MCU and toolhead) are running the same Klipper version and adjust the configuration to match your specific hardware.<br>
@@ -65,6 +56,7 @@ Don't use the modified port (10088) that you might know from the stock machine. 
 Then go to the "MACHINE" section:<br>
 ![image](https://github.com/user-attachments/assets/52c259ee-a369-45b1-b959-2c339ed4745f)
 
+
 On the right side you will find your current Klipper versions for the MCU, the toolhead (MKS_THR) and also the host:<br>
 ![image](https://github.com/user-attachments/assets/9c06bb24-65bb-4696-80a1-1fc8a62d9206)
 
@@ -73,11 +65,20 @@ You will also see a hint, that your printer cant find the toolhead (MKS_THR):<br
 <br>
 Dont worry, that is completely OK!<br>
 It simply says it cant find your toolhead by the default ID I set as placeholder.<br>
+We will fix this in soon, but before we do that, please...<br>
+
+### Adjust the printer configuration to your specific hardware
+
+As you have [read](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important), Qidi bought several different hardware revisions of their printers.<br>
+Open the printer.cfg and compare it to your [backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups) version. <br>
+It might be missing some entries (e.g. it may not include the controllable board fan if your printer support that - mistyped in the Qidi config as borad_fan) or it has different values for the run_current for your steppers.<br>
+<br>
+Please make sure to not overlook the [post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) where I try to collect and share the different sections.<br>
+Take your time here.<br>
+<br>
+<br>
 In the next steps, we will adjust your printer config to match the unique ID of your toolhead.<br>
 <br>
-
-
-
 Depending on hardware setup and liking, choose one of the following guides:<br>
 
 ## #1 Your mainboard MCU and the toolhead are on Klipper v0.12.0-289 already?
@@ -233,3 +234,4 @@ Use your favourite program to get this file onto your computer (I am using WinSC
 Rename it to „X_4.bin“ and flash it like in the easy section.<br/>
 
 </details>
+
