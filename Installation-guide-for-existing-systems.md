@@ -4,9 +4,9 @@ If you have a stock Qidi operating system or dont know what I am even talking ab
 [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(latest)).
 
 ## #1: Prepare your printer configuration:
-We need to change your printer.cfg a bit, so that the screen software can find the right parameters from the moonraker API.
-I recommend backing up your klipper config.
-Make sure you have these sections (or rename existing) and they are correctly configured in ypir printer.cfg (or the included files):
+We need to change your printer.cfg a bit, so that the screen software can find the right parameters from the moonraker API.<br>
+I recommend backing up your klipper config.<br>
+Make sure you have these sections (or rename existing) and they are correctly configured in your printer.cfg (or the included files):
 
 ```
 [extruder]              -   (obvious... shouldnt need to change)
@@ -17,6 +17,29 @@ Make sure you have these sections (or rename existing) and they are correctly co
 [output_pin filterfan]
 [output_pin caselight]
 [filament_switch_sensor filament]
+```
+I want to make this clear: **The naming must match**.<br>
+A common issue is that the filament sensor is still named "fila" instead of the new naming "filament".<br>
+
+Next, add this section to your printer.cfg and adjust the settings according to your setup:
+```
+[freedi]
+# Printer model. Currently supported: x-smart3, x-plus3, x-max3, q1-pro, plus4
+printer_model: x-max3
+# Baud rate for serial communication. Stock mainboard with standard firmware: 921600 | Legacy firmware: 115200
+baudrate: 921600
+# Serial port for the LCD. Stock: /dev/ttyS1 | USB<->TTL adapter: /dev/ttyUSB0 | BTT Manta M5P: /dev/ttyS0
+serial_port: /dev/ttyS1
+# URL of the printer service
+url: 127.0.0.1
+# Port of the printer service
+port: 80
+# API key for the printer
+api_key: XXXXXX
+# Path to the Klippy socket file
+klippy_socket: /home/mks/printer_data/comms/klippy.sock
+# Specify if you want to use the stable or beta channel. Caution: beta firmwares have more potential to have bugs.
+channel: stable
 ```
 
 You will need to setup 3 macros:
