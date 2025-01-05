@@ -12,29 +12,47 @@ At a minimum, please include the current LCD firmware version you're using and a
 It would also be helpful if you could check the terminal output and provide a screenshot of the error when it occurs.<br/>
 <br/>
 To gather this information, connect to your printer via a terminal application (e.g., PuTTY).<br/>
+<br/>
+**For firmwares v1.20 and later:**
+top the service first by running:
+```
+sudo systemctl stop FreeDi.service
+```
+Then, run the following commands one by one in your terminal:
+```
+cd ~/FreeDi/FreeDiLCD && ~/klippy-env/bin/python3 start.py -debug
+```
+This will output debug messages which will help me helping you :)
 
-<details>
-  <summary>Optional: If the screen software autostarts as boot</summary>
+After that you can reboot the system and it should autostart again or simply start it manually by running:
+```
+sudo systemctl start FreeDi.service
+```
+<br/><br/>
 
- If you took my image / run the install.py script / set it up on your own to let the screen software autostart <br>
-you will need to stop the service first by running:
+**For firmwares up to v1.03:**
+
+top the service first by running:
 ```
 sudo systemctl stop X3seriesLCD.service
 ```
-After that you can reboot the system and it should autostart again or simply start it manually by running:
-```
-sudo systemctl start X3seriesLCD.service
-```
-</details>
-
-
-
-
-
 Then, run the following commands one by one in your terminal:
 ```
 cd ~/X3seriesLCD && python3 start.py -debug
 ```
+This will output debug messages which will help me helping you :)
+
+
+After that you can reboot the system and it should autostart again or simply start it manually by running:
+```
+sudo systemctl start X3seriesLCD.service
+```
+
+
+
+
+
+
 
 
 
