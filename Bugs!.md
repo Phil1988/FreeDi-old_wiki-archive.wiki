@@ -60,7 +60,6 @@ sudo systemctl start X3seriesLCD.service
 * If you homed your printer and restart klipper, the buttons on the screen dont turn back to gray.
 * You cant connect to a WiFi with hidden SSID.
 * You cant connect to an open/unprotected WiFi.
-* API Key doesnt work, so using Fluidd might not be possible.
 * Re-entering the "Network" menue might show a incorrect wifi list until you refresh it.
 
 
