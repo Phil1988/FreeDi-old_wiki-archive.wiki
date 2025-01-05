@@ -96,6 +96,21 @@ Your board might have that on another pin and need to have other settings. <br>
 To be on the safe side, compare it with the section `[heater_fan borad_fan]` from your backup cfg (If existent. If not, then your printer doesnt have it).<br>
 <br>
 Another missing entry might be the `[heater_fan hotend_fan2]` section, which is the 2nd controllable cold end fan for your toolhead.
+Which can be included with something like this:
+
+```
+# Toolhead cooling fan
+#tool head board fan
+[heater_fan hotend_fan2]
+pin:MKS_THR:gpio20
+max_power: 1.0
+kick_start_time: 0.5
+heater: extruder
+heater_temp: 50.0
+fan_speed: 1.0
+off_below: 0
+```
+
 
 </details>
 
