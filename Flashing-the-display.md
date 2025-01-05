@@ -1,5 +1,5 @@
 This is only necessary if you manually want to flash the display or you are on a firmware up to v1.03.<br>
-Later versions have an auto update mechanism for the screen firmware included.
+**Later versions have an auto update mechanism for the screen firmware included and manual flashing has no benefit.**
 
 
 To flash the display firmware, you will need a FAT32 formatted sd card.<br>
