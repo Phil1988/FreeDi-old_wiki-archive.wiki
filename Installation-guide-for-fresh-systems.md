@@ -58,9 +58,9 @@ If everything is working correctly, you will find a box on the right side.
 This will show your current Klipper versions for the MCU, the toolhead (MKS_THR) and also the host:<br>
 ![image](https://github.com/user-attachments/assets/9c06bb24-65bb-4696-80a1-1fc8a62d9206)
 
-Dont worry if you cant see it yet.
-This is normal if your config is not completely correct.
-You can fix itby following this guide :)
+Dont worry if you cant see it yet.<br>
+This is normal if your config is not completely correct.<br>
+You can fix it by following this guide :)<br>
 
 
 You may also see a hint, that your printer cant find the toolhead (MKS_THR):<br>
