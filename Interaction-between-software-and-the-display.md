@@ -7,7 +7,7 @@ Always ensure that the **firmware on the display** and the **X3seriesLCD softwar
 
 ## And here is why:<br>
 The **Klipper** firmware is installed on the Armbian operating system.<br>
-My custom software, called **X3seriesLCD**, runs on this system and communicates with Klipper via the official Moonraker API.<br>
+My custom software, called **FreeDiLCD** (X3seriesLCD before v1.20), runs on this system and communicates with Klipper via the official Moonraker API.<br>
 Through this connection, it receives real-time information about the printer's status, subsystems (e.g., the print head), and various components (like the nozzle temperature, fan speed, etc.).<br>
 It can also control these components, such as adjusting temperatures etc..
 <br>
