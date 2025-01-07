@@ -1,8 +1,8 @@
-In this section, I will explain how the X3seriesLCD software on the mainboard interacts with the display.<br>
+In this section, I will explain how the FreeDiLCD software on the mainboard interacts with the display.<br>
 Understanding this relationship is crucial for avoiding errors and issues.<br>
 
 **Key Point:**  
-Always ensure that the **firmware on the display** and the **X3seriesLCD software** are on the same version to maintain compatibility.
+Always ensure that the **firmware on the display** and the **FreeDiLCD software** are on the same version to maintain compatibility.
 <br>
 
 ## And here is why:<br>
@@ -21,15 +21,15 @@ Unlike HDMI, where visual signals are transmitted to the display, only informati
 The display processes this information and presents it through a user interface on its screen.<br>
 For this reason, the display's firmware had to be rewritten from scratch.<br>
 <br>
-Once you understand the relationship between the X3seriesLCD software (on the mainboard with Klipper) and the display firmware, it becomes clear why new functions in the software may not be supported by the display.<br>
+Once you understand the relationship between the FreeDiLCD software (on the mainboard with Klipper) and the display firmware, it becomes clear why new functions in the software may not be supported by the display.<br>
 This happens because those functions did not exist previously, and the software is now sending unknown information to the display.<br>
 The display simply doesnt know how to handle it.<br>
 <br>
-It is therefore important that the software version of **X3seriesLCD** always matches the firmware of the display to ensure smooth communication between the two.<br>
+It is therefore important that the software version of **FreeDiLCD ** always matches the firmware of the display to ensure smooth communication between the two.<br>
 <br>
-I always publish new **X3seriesLCD** software at the [X3seriesLCD directory](https://github.com/Phil1988/FreeDi/tree/main/X3seriesLCD).<br> 
-Older versions can be found in the [old_X3seriesLCD_software directory](https://github.com/Phil1988/FreeDi/tree/main/old_X3seriesLCD_software).<br>
+I always publish new **FreeDiLCD ** software at the [FreeDiLCD directory](https://github.com/Phil1988/FreeDi/tree/master/FreeDiLCD).<br> 
+Older versions can be found in the [old_X3seriesLCD_software directory](https://github.com/Phil1988/FreeDi/tree/master/old_X3seriesLCD_software).<br>
 <br>
-For the screen, you can find the firmware in the [screen_firmwares directory](https://github.com/Phil1988/FreeDi/tree/main/screen_firmwares).<br>
+For the screen, you can find the firmware in the [screen_firmwares directory](https://github.com/Phil1988/FreeDi/tree/master/screen_firmwares).<br>
 
 
