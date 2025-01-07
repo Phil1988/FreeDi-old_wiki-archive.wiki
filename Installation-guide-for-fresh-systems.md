@@ -27,8 +27,6 @@ This makes it: <br/>
 ![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
 On a 8GB EMMC.
 
-
-
 # Flashing the operating system (OS) image:
 1. Simply download the image file for your needs.<br/>
 You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
@@ -56,11 +54,16 @@ Don't use the modified port (10088) that you might know from the stock machine. 
 Then go to the "MACHINE" section:<br>
 ![image](https://github.com/user-attachments/assets/52c259ee-a369-45b1-b959-2c339ed4745f)
 
-
-On the right side you will find your current Klipper versions for the MCU, the toolhead (MKS_THR) and also the host:<br>
+If everything is working correctly, you will find a box on the right side.
+This will show your current Klipper versions for the MCU, the toolhead (MKS_THR) and also the host:<br>
 ![image](https://github.com/user-attachments/assets/9c06bb24-65bb-4696-80a1-1fc8a62d9206)
 
-You will also see a hint, that your printer cant find the toolhead (MKS_THR):<br>
+Dont worry if you cant see it yet.
+This is normal if your config is not completely correct.
+You can fix itby following this guide :)
+
+
+You may also see a hint, that your printer cant find the toolhead (MKS_THR):<br>
 ![image](https://github.com/user-attachments/assets/95cd08c0-0ed1-43ae-9b1a-a91b01af4855)
 <br>
 Dont worry, that is completely OK!<br>
@@ -75,7 +78,6 @@ It might be missing some entries (e.g. it may not include the controllable board
 <br>
 Please make sure to not overlook the [post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) where I try to collect and share the different sections.<br>
 Take your time here.<br>
-<br>
 <br>
 In the next steps, we will adjust your printer config to match the unique ID of your toolhead.<br>
 <br>
