@@ -310,6 +310,7 @@ max_fps: 8                              # If Hardware Supports this it will be f
 <details>
   <summary>Show the auto-generated section</summary>
 
+<br>
 In your backup printer.cfg you will fing this section at the end:<br>
 
 ```
