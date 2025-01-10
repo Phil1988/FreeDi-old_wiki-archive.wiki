@@ -95,6 +95,7 @@ Note the device ID which will be printed like:<br>
 ![image](https://github.com/user-attachments/assets/812de1cf-eec4-444e-b009-eb58c3d10a97)
 
 2. Connect to your printer via your favorite browser and replace the ID in the [mcu MKS_THR] section of the printer.cfg with the one you got before:<br>
+
 ![image](https://github.com/user-attachments/assets/8d7d9c47-9518-4ab0-b9b7-e03b3edfaa87)
 <br>
 You are done :)<br>
