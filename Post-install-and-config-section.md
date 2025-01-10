@@ -22,10 +22,10 @@ I will also provide a collection for addons like:
 * Different probes (euclid, BDsensor, cartographer)
 * And more
 
-Currently there is a "basic" config availible and installed in the image for the X-Max 3.<br>
-You can find it [here](https://github.com/Phil1988/FreeDi/tree/main/config_section)
+You will find "generic" config files availible at the [config sectio](https://github.com/Phil1988/FreeDi/tree/main/config_section).<br>
+These beeing included in the full image releases already.<br>
 
-I will add configs for different printers/components here time after time...
+The following sections are meant to help you adjusting the config for your printer.<br>
 
 ### Improving thumbnail quality
 <details>
@@ -304,4 +304,22 @@ device: /dev/video3                     # See Log for available devices
 resolution: 800x600
 max_fps: 8                              # If Hardware Supports this it will be forced, otherwise ignored/coerced.
 ```
+</details>
+
+### Auto-generated section on the end of the printer.cfg
+<details>
+  <summary>Show the auto-generated section</summary>
+
+In your backup printer.cfg you will fing this section at the end:<br>
+
+```
+#*# <---------------------- SAVE_CONFIG ---------------------->
+#*# DO NOT EDIT THIS BLOCK OR BELOW. The contents are auto-generated.
+#*#
+```
+This is an auto-generated section that klipper insert when you eg. do a probe calibration, mesh the bed, do input shaping, etc..<br>
+The `#*#` is a marker for the parser to notice.<br>
+Please dont transfer this section (at all) to your new printer config.<br>
+It will be auto-generated with the right values when you do the mentioned calibrations.<br>
+
 </details>
