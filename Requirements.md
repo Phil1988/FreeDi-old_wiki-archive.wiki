@@ -11,10 +11,10 @@ This section provides the necessary hardware, software, and information to conve
 ### 1. Storage for the Operating System (OS) and Software
    You have several options:
 
-   - **Option A (recommended):** Use the original EMMC flash with a Makerbase MKS EMMC Adapter 1.0  
+   - **Option A:** Use the original EMMC flash with a Makerbase MKS EMMC Adapter 1.0  
      ![image](https://github.com/user-attachments/assets/1229d4c9-ee60-4561-b6e2-46c95ee71b79) ![image](https://github.com/user-attachments/assets/2a131112-c075-4fc6-af86-2ed1f4403d98)
 
-   - **Option B (recommended):** Use the original EMMC flash with a Makerbase MKS EMMC-ADAPTER V2 USB 3.0 Reader  
+   - **Option B:** Use the original EMMC flash with a Makerbase MKS EMMC-ADAPTER V2 USB 3.0 Reader  
      ![image](https://github.com/user-attachments/assets/4f3be103-775f-4581-8315-b00d71ca52a1)
 
    - **Option C:** Use a standard USB flash drive.
