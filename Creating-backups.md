@@ -51,11 +51,13 @@ For further instructions, proceed to the next step:
 </div>
 
 
+[https://github.com/Phil1988/FreeDi/issues?q=port]: # 'Link with example title1.'
+[https://github.com/settings/profile]: # 'Link with example title2.'
 
-[<kbd> <br> Title1 <br> </kbd>][Link1][<kbd> <br> Title2 <br> </kbd>][Link2]
+<div align="center">
 
+[<kbd> <br> Title1 <br> </kbd>][https://github.com/Phil1988/FreeDi/issues?q=port][<kbd> <br> Title2 <br> </kbd>][https://github.com/settings/profile]
+</div>
 
-[Link1]: # 'Link with example title1.'
-[Link2]: # 'Link with example title2.'
 
 
