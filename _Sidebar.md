@@ -9,9 +9,6 @@
   * For Firmwares >= 1.20
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
     * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-  * For Firmwares <= 1.03
-    * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
-    * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems-(for-firmwares-up-to-v1.03))
   * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
   * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)
@@ -22,3 +19,7 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
+* Archived Firmware Instructions
+  * For Firmwares <= 1.03
+    * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
+    * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems-(for-firmwares-up-to-v1.03))
