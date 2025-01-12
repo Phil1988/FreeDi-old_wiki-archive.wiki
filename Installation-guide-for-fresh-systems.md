@@ -7,9 +7,7 @@ This guide is for users who:
 
 If you followed my guide for an open armbian system with mainline klipper ([FreeQIDI](https://github.com/Phil1988/FreeQIDI)) already, <br>
 and you just want to add the screen functionality, please head over to my [Installation guide for open systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems).
-
 <br>
-
 ### **Before we begin, a kind note:**  
 **If you arrived here via a direct link from any page or social media,**  
 **please be aware that this is just a part of the full guide.**  
