@@ -37,3 +37,25 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
 
+---
+
+For further instructions, proceed to the next step:
+
+
+
+<div align="center">
+
+| [Click here](https://github.com/) | [Or here](https://github.com/) | [Or here](https://github.com/) |
+|:---:|:---:|:---:|
+  
+</div>
+
+
+
+[<kbd> <br> Title1 <br> </kbd>][Link1][<kbd> <br> Title2 <br> </kbd>][Link2]
+
+
+[Link1]: # 'Link with example title1.'
+[Link2]: # 'Link with example title2.'
+
+
