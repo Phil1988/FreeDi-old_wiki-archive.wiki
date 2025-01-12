@@ -10,7 +10,7 @@ and you just want to add the screen functionality, please head over to my [Insta
 
 <br>
 
-**Before we begin, a kind note:**  
+### **Before we begin, a kind note:**  
 **If you arrived here via a direct link from any page or social media,**  
 **please be aware that this is just a part of the full guide.**  
 **I encourage you to check out the complete [guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide) and learn more about [FreeDi](https://github.com/Phil1988/FreeDi) :)**
