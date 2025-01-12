@@ -37,8 +37,6 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
 
----
 
-For further instructions, proceed to the next step:
 
 
