@@ -42,22 +42,3 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 For further instructions, proceed to the next step:
 
 
-
-<div align="center">
-
-| [Click here](https://github.com/) | [Or here](https://github.com/) | [Or here](https://github.com/) |
-|:---:|:---:|:---:|
-  
-</div>
-
-
-[https://github.com/Phil1988/FreeDi/issues?q=port]: # 'Link with example title1.'
-[https://github.com/settings/profile]: # 'Link with example title2.'
-
-<div align="center">
-
-[<kbd> <br> Title1 <br> </kbd>][https://github.com/Phil1988/FreeDi/issues?q=port][<kbd> <br> Title2 <br> </kbd>][https://github.com/settings/profile]
-</div>
-
-
-
