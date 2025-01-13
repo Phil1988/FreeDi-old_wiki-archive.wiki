@@ -2,7 +2,7 @@ Please make sure to read the [Interaction between software and the display](http
 <br>
 ### On firmwares v1.20 and newer:
 The screen firmwares support different printer models and transmission rates (baud rates).<br>
-They are only differen by the screen resolution and named like:
+They are only different by the screen resolution and named like:
 * x-plus_x-max3_stable_v1.20.tft
 * x-plus_x-max3_beta_v1.201.tft
 * x-smart_stable_v1.20.tft
