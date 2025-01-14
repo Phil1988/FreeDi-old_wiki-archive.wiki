@@ -146,11 +146,11 @@ Note the device ID which will be printed like:<br>
 ### Put your Toolhead into "RP2 Boot" mode.
 3. Remove the back cover of the tool head.<br/>
 4. Press and hold the „boot“ button.<br/>
-Here is an example image to help you locate the buttons:
+  Here is an example image to help you locate the buttons:
 
-![image](https://github.com/user-attachments/assets/54ba313f-4130-4fbf-a552-40561913d158)
+  ![image](https://github.com/user-attachments/assets/54ba313f-4130-4fbf-a552-40561913d158)<br>
+  It might look different for your toolhead, as different revisions have been installed in the machines.
 
-It might look different for your toolhead, as different revisions have been installed in the machines.
 5. Press and release the „reset“ button.<br/>
 6. Release the „boot“ button.<br/>
 <br/>
