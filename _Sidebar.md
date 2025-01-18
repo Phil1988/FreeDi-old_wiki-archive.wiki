@@ -23,7 +23,7 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
-* Archived Firmware Instructions
+* ## Archived Firmware Instructions
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
     * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems-(for-firmwares-up-to-v1.03))
