@@ -1,0 +1,84 @@
+# FreeDi: Unleash the True Potential of Your QIDI Printer
+Welcome to **FreeDi**, a project that brings cutting-edge software and unparalleled functionality to QIDI's X3 series printers.<br>
+Say goodbye to limitations and hello to seamless printing with the latest features and optimizations.<br>
+Together, let's unlock the full potential of your printer! 🎉
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/745a7b53-ab59-433f-a441-291efb53926c" alt="unlock">
+</p>
+
+---
+
+## 🚀 What Is FreeDi?
+
+**FreeDi** is a comprehensive upgrade package designed to enhance your printing experience. Here's what it offers:
+
+- **Custom Display Firmware**: Built from the ground up for maximum usability.
+- **Seamless Display Software**: Ensures fast and reliable communication between the printer and the stock display.
+- **OTA Updates**: Update your firmware in ~4 minutes—no more USB drives or 40-minute waits!
+- **Optimized Configuration and Macros**: Streamlined for better performance and usability.
+- **Latest Software Stack**:
+  - **Armbian OS Bookworm** (replacing Buster)
+  - **Klipper 0.12.0+** (latest, unmodified)
+  - **Moonraker v0.9.3+** (latest, unmodified)
+  - **Mainsail v2.13+** (latest, unmodified)
+  - **Python 3.12** (upgraded from 2.7)
+  - **KIAUH** integration
+  - **Latest LTS Linux Kernel** (6.6.x)
+
+---
+
+## 🖨️ Supported Printers
+
+### Currently Supported:
+- **X-Max 3**
+- **X-Plus 3**
+- **X-Smart 3**
+
+### Coming Soon:
+- **Q1 Pro** (Estimated Release: April 2025)
+
+### Potential Future Support:
+- **Plus 4** *(Looking for Klipper/Python experts—contact me if interested!)*
+
+---
+
+## ❤️ Support FreeDi
+
+If FreeDi has made your printing experience better, consider supporting this project:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B4V3TJ6)
+
+Your contributions help justify the time spent maintaining and improving this project.<br>
+You can also support FreeDi by sharing it with others, providing feedback or contributing to its development.
+
+---
+
+## ❓ Is FreeDi Right for You?
+
+### **Not for You If...**
+- You're satisfied with the stock system. FreeDi is here to enhance, not persuade.
+- You're facing hardware issues. FreeDi is software and can't do magic - even if it sometimes still feels magical for me ;)
+
+### **Perfect for You If...**
+- You want an **open, up-to-date system** with no compromises.
+- You need access to **advanced software features and plugins**:
+  - Additional features
+  - Tune and adjust your printer precisely using accurate software measurements (eg. Shake&Tune)
+- You're tired of stock software bugs causing:
+  - **Nozzle crashes** into the print bed.
+  - **Bed slamming** into the printer bottom.
+  - **Print head collisions** without emergency stop options.
+  - **Missing or poor-quality thumbnails** on-screen.
+  - Annoying "**SYSTEM STARTS ABNORMALLY**" errors.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a98c5b18-c3e9-48b0-a21b-7799c58e283e" alt="animated_menu"><img src="https://github.com/Phil1988/FreeDi/blob/master/animation.gif" alt="animated_menu">
+</p>
+
+---
+
+## 🛠️ Contribute to FreeDi
+
+FreeDi is a community-driven project. Share your ideas, report issues, and help spread the word so that every QIDI user knows about this project and can make an informed decision for themselves.
+
