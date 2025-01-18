@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Phil1988/FreeDi/wiki)
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
-* **[Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)**
+* ## **[Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)**
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
   * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
@@ -19,9 +19,6 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
-* # test1
-* ## test2
-* ### test3
 * Archived Firmware Instructions
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
