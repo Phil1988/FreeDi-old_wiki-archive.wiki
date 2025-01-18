@@ -9,7 +9,7 @@ A project aiming to use QIDIs X3 series printers with the stock display with lat
 FreeDi is a whole package, containing:
 
 - A **custom display firmware** built from scratch for maximum usability
-- My own **display software** to enable seamless and fast communication between the printer and the display
+- A **display software** to enable seamless and fast communication between the printer and the stock display
 - **OTA Updates** instead of updating with an USB thumb drive (takes ~4min for a full update instead of ~40min)
 - **Config and macro optimizations**
 - Based on the **latest OS and software versions**:
@@ -68,82 +68,12 @@ This also helps me to justify puting more time to maintain this project for the 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a98c5b18-c3e9-48b0-a21b-7799c58e283e" alt="animated_menue"><img src="https://github.com/Phil1988/FreeDi/blob/master/animation.gif" alt="animated_menue">
 </p>
-  
 
-
-
-Here's a list of improvements that unlocks the full functionality of the printer through my clean and updated Armbian-Klipper system:
-
-* **OTA Updates** instead of updating with an USB thumb drive (takes ~4min for a full update instead of ~40min)
-* **Pure Klipper** instead of a modified/hacked klipper and moonraker (not upgradable)
-* **Latest Klipper 0.12.0+** instead of 0.10.0
-* **Armbian Bookworm** instead of Buster  
-* **Python 3.12** instead of 2.7
-* And all the possibilities that come with the latest software versions (Fluidd, Moonraker, etc.)  
-* More available disk space 
-<br/>
-
-**But it is more than this.** <br/>
-Have you ever taken a look at the stock printer config and macros?<br/>
-Yes! It's a mess.<br/>
-It's full of unnecessary sections, not optimized, and the naming is confusing.<br/>
-
-**FreeDi has a clear structure**<br/>
-Everything has a clear naming.
-Macros have been optimized.
-And of course: No garbage any more!<br/>
-You will notice many things are now snappier and just works better/faster eg. adaptive bed meshing is now almost twice as fast.<br/>
-
-
-Qidi's X3 series printers are built with hardware that has great potential, but they run on outdated software.  
-**With the right software, these printers can work better, faster, and be more user-friendly for everyone.**  
-I believe that what I offer provides you with a better overall experience.<br>
-It ensures you aren't locked out of the latest features from Klipper, as well as all the great software that integrates with it <br/>
-(such as Moonraker, Mainsail/Fluidd, Crowsnest, Shaketune, and thousands of plugins).
-
-What started as a hobby project for my personal use has grown significantly. <br/>
-To meet the community's needs, I've spent hundreds of hours working on features I don't<br/>
-even personally need or use to give you the best control interface the stock printers can have.<br/>
-**I hope you like it!**<br/>
 
 ---
-## The Touchscreen Ecosystem
-The LCD software is called **FreeDiLCD** and created for those who want to use Qidi X3 series printers<br/>
-with mainline (vanilla) Klipper and **the stock LCD screen**.<br/>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/378c20ba-1330-44b9-b7c2-e433fe61a699" alt="menue_teaser">
-</p>
 
-If you want to see more, check out the [menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide) for a walk through the most important functions.<br/>
-<br/>
-
-## But, why creating this project?
-
-I am incredibly thankful and proud that my [FreeQIDI tutorial](https://github.com/Phil1988/FreeQIDI) has gained so much popularity.<br/>
-And I am very happy that this gave you so much benefit and you like your printers more since.<br/>
-
-But I also noticed while many were interested and wanted to get the benefits of a pure and recent system, my guide had a disadvantage that cannot be dismissed out of hand:<br/>
-No touch screen functionallty any more.<br/>
-You could get a new mainboard and attach an HDMI touchscreen, or use (Tiger-)VNC to turn a wireless screen into a monitor, but come on:  <br/>
-The printer already has a screen, and you paid for it... So let's get that thing working again! ;)<br/>
-
-Additionally my FreeQIDI tutorial was mainly followed by the more "techy people" and simple users have been somehow locked out.<br/>
-My goal is to give **every owner** of a X-3 series printer an improved user experience over the stock system.<br/>
-
-While I appreciate the effort of [CChen616](https://github.com/CChen616) to provide a system based on a recent [bookworm](https://github.com/whb0514/QIDI_Max3_Bookworm), it still has several drawbacks:
-* Limited updates: Modified Klipper and Moonraker files prevent easy updates from mainline sources.
-* Unreliable thumbnails: Thumbnails only work if configured correctly in your slicer software (and at least for me it never really worked on the stock printer)
-* Z-offset risks: Applying the Z-offset to an additional file has reportedly caused "nozzle into bed" accidents for some users.
-* Reduced disk space: The additional included software can decrease available disk space.
-* And is still not optimized at all. Sorry!
-
-So I started this project and its quite versataille.<br/>
-If you own a different printer with the same/similar LCD, you can start a feature request in the "issues" section.<br>
-Thats how X-Smart 3 support was done :)
-<br/>
-<br/>
 ## You cant wait, right?
-I dont make it any longer.<br/>
+
 Head over to the [Wiki](https://github.com/Phil1988/FreeDi/wiki) for the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide) to use it.<br/>
 But I invite you to read the other parts as well!
 <br/>
