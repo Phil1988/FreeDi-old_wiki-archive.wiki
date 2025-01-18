@@ -80,9 +80,11 @@ You can also support FreeDi by sharing it with others, providing feedback or con
 
 ## 🛠️ Contribute to FreeDi
 
-FreeDi is a community-driven project. Share your ideas, report issues, and help spread the word so that every QIDI user knows about this project and can make an informed decision for themselves.
+FreeDi is a project inspired and shaped by the community. Your ideas, feature requests, and suggestions play an essential role in its ongoing development. Help spread the word so that every QIDI user knows about this project and can make an informed decision for themselves.
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
 
 Before you start, please understand that this is a hobby project and using my firmware is at your own risk.  
 I have spent many hours testing and flashed the LCD more than 1,000 times to ensure it provides <br/>
@@ -93,9 +95,11 @@ Please do not contact Qidi support if you have any problems. By making these mod
 you will void your warranty in this regard.<br/>  
 If you ever want or need to revert to the stock system after flashing my firmware, don't worry – it's possible.<br/>  
 You can use a "recovery" image provided by Qidi and flash the official *.tft firmware back to the LCD.
-<br/>
-<br/>
-## Notice Regarding Guides, Contributions And Sharing
+
+
+---
+
+## 📢 Notice Regarding Guides, Contributions, and Sharing
 
 I kindly ask that you **do not copy or redistribute any parts of my guide and software** without explicit permission.<br/>
 In the past, sections of my work have been used without proper credit and claimed as their work.<br/>
