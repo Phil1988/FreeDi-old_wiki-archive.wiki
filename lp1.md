@@ -37,8 +37,7 @@ FreeDi is a whole package, containing:
 
 ---
 
-
-<br/>
+### Support and assistance
 If you appreciate my work and it has been beneficial to you,  <br/>
 I would be grateful if you consider supporting my efforts with a ko-fi:<br/>
 
@@ -46,10 +45,14 @@ I would be grateful if you consider supporting my efforts with a ko-fi:<br/>
 
 This also helps me to justify puting more time to maintain this project for the future :)
 
+But you can also help with contributing by share this project, share your thoughts and help improvind.
+I would really love to share this project (and need your help for this) so that every X3 user becomes aware of its existence and can make an informed decision for themselves.
+
+
 ---
 ## When is this not for you?
 
-- I dont want to convince anyone. If you are happy with your printer, stick with it. 
+- I dont want to convince anyone. If you're satisfied with the stock system, please to stick with it :)
 - If you are having hardware issues. FreeDi can't do magic - even if it sometimes still feels magical for me ;)
 
 
@@ -87,7 +90,7 @@ the best possible experience, but I can't test every possible scenario. If you e
 please report them here on GitHub.
 
 Please do not contact Qidi support if you have any problems. By making these modifications,<br/> 
-you will void your warranty in this regard.<br/>  
+you may void your warranty in this regard. (I am not sure, because Qidi really has a great after sale support).<br/>  
 If you ever want or need to revert to the stock system after flashing my firmware, don't worry – it's possible.<br/>  
 You can use a "recovery" image provided by Qidi and flash the official *.tft firmware back to the LCD.
 <br/>
