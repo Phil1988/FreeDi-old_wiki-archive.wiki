@@ -1,7 +1,6 @@
 # FreeDi
-A project that brings cutting-edge software and unparalleled functionality to QIDIs X3 series printers.<br>
-Say goodbye to limitations and hello to seamless printing with the latest features and optimizations.<br>
-Together, let's unlock the full potential of your printer! 🎉
+A project to improve QIDI's X3 series printers by unlocking the stock display with a custom firmware and cutting-edge software.  
+**Together, let's unlock the full potential of your printer!** 🎉
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/745a7b53-ab59-433f-a441-291efb53926c" alt="unlock">
