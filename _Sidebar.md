@@ -11,11 +11,15 @@
     * [B: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
-  * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)
+  
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
+* ## **First Steps (under construction)**
+* [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)
 * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))
-* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
+* ## **Issues? (under construction)**
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+* ## **Knowledge base (under construction)**
+* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
