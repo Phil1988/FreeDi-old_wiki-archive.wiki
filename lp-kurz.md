@@ -1,5 +1,5 @@
-# FreeDi: Unleash the True Potential of Your QIDI Printer
-Welcome to **FreeDi**, a project that brings cutting-edge software and unparalleled functionality to QIDI's X3 series printers.<br>
+# FreeDi
+A project that brings cutting-edge software and unparalleled functionality to QIDIs X3 series printers.<br>
 Say goodbye to limitations and hello to seamless printing with the latest features and optimizations.<br>
 Together, let's unlock the full potential of your printer! 🎉
 
