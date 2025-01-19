@@ -1,4 +1,4 @@
-Writing this guide is pretty difficult because these printers being used by a wide range of users.<br>
+Writing this guide is pretty difficult because these printers are being used by a wide range of users.<br>
 Some are already **tinkerers, makers or even hackers**, while others bought this as their **first 3D printer** and dont even know what klipper is.<br>
 
 I try to cover it all what might make it (sometimes too) long for some - sorry for that :)<br>
