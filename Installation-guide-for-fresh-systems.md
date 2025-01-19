@@ -175,7 +175,7 @@ Run lsblk and see if you can find a partition at 128MB size:
 lsblk
 ````
 This means it is in boot mode and the partition is "sda1":<br/>
-![tut5](https://github.com/user-attachments/assets/e47ee4df-06df-4950-8bc0-59f75cb93a15)<br/>
+![Image](https://github.com/user-attachments/assets/fdf21531-30a4-487f-9cc9-8c6b5d8eedbb)
 <br/>
 This means it NOT in boot mode:<br/>
 ![tut2 8](https://github.com/user-attachments/assets/20a19fd9-cfd4-40c9-8d9d-e7ee38d802a6)<br/>
