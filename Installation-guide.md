@@ -11,7 +11,7 @@ There are two options depending on the current state of your system:<br>
 **Way B (Beginner): You have a complete stock system or want to start fresh (recommended).**<br>
 **Way A (Advanced): You have already installed a clean OS** 
 
-**Note:** Way A is really intended for advanced users only who have already installed a clean OS and understood the process (e.g., following my [FreeQIDI guide](https://github.com/Phil1988/FreeQIDI)). **Way A** will only add my software and display firmware.
+**Note:** **Way A** is really intended for advanced users only who have already installed a clean OS and understood the process (e.g., following my [FreeQIDI guide](https://github.com/Phil1988/FreeQIDI)). **Way A** will only add my software and display firmware.
 
 I have installation guides for either way.<br>
 You can navigate through this wiki using the sidebar (or at the bottom if you're on mobile).
