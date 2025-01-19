@@ -29,5 +29,5 @@ If you encounter any issues or have suggestions for improvements, please visit t
 ---
 
 Thank you for choosing this firmware to enhance your 3D printing experience!
-If you like what I did here, I would be happy if you consider a tip
+If you like what I did here, I would be happy if you consider a tip<br>
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B4V3TJ6)
