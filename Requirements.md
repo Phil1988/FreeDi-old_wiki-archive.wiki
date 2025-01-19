@@ -30,7 +30,7 @@ After flashing the OS, the wifi dongle loses your wifi login data and you will n
 You can connect to the wifi via my display firmware, but only if klipper doesnt throw any errors - and this is the problem:
 My prebuilt image can't know your unique hardware IDs and klipper will throw errors.
 When the installation / first configuration ist completed, you can use wifi only with no issues.
-With the latest firmware (>=v1.20) there are even Moonraker update mangager based OTA updates availible :)
+With the latest firmware (>=v1.20) there are even Moonraker update mangager based OTA updates available :)
 
 
 ### Optional (only if you want to install old versions before v1.20): MicroSD Card
