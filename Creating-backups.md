@@ -32,11 +32,10 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 2. Open the cover on the backside to get access to the mainboard.
 3. Remove the two screws and detach the EMMC card:<br>
 ![image](https://github.com/user-attachments/assets/e7214313-a47c-49e1-9447-05c6b37a744a)
-4. Use an EMMC card reader and insert to your PC.
-5. Open a Imager software like Win32DiskImager and backup the entire EMMC by creating an *.img file:
+4. Use an EMMC card reader to connect it to your PC.
+5. Open an imager software like Win32DiskImager and backup the entire EMMC by creating an *.img file:
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
-
-
-
-
+## Next:
+[Way A: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)<br>
+[Way B: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
