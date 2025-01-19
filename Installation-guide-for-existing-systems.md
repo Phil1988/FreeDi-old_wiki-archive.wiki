@@ -43,7 +43,7 @@ channel: stable
 ```
 
 You will need to setup 3 macros:
-First macro is to rename the fans and mandatory:
+First (mandatory) macro is to rename the fans:
 ```
 [gcode_macro M106]
 gcode:
@@ -92,7 +92,7 @@ gcode:
     {% endif %}
 ```
 
-2nd Macro is for the "unload filament" functionality
+2nd Macro is for the "unload filament" functionality.<br>
 Its not mandatory, but handy to use these macros from the UI:
 ```
 [gcode_macro UNLOAD_FILAMENT]
@@ -109,7 +109,7 @@ gcode:
   M117 Unload Complete!
 ```
 
-3rd Macro is for the "load filament" functionality
+3rd Macro is for the "load filament" functionality.<br>
 Its not mandatory, but handy to use from the UI:
 ```
 [gcode_macro LOAD_FILAMENT]
@@ -135,7 +135,7 @@ If you see any, fix them please ;) <br>
 ## #3 Installing FreeDi:
 
 
-Connect to your printer via terminal (eg. PuTTY) to get the files.
+Connect to your printer via ssh (eg. PuTTY) to get the files.
 Run the commands below one by one in your terminal:
 
 ### Download this project and install FreeDi:<br/>
@@ -147,7 +147,7 @@ This will install everything for you.
 It will also start a firmware update automatically for your screen.
 
 Please check the terminal output and feedback if you receive any errors or problems (screenshots will help me helping you).<br>
-The install script setup an autostart entry for the X3seriesLCD software for your printer. <br>
+The install script will setup an autostart entry for the X3seriesLCD software for your printer. <br>
 The screen should work after the next boot, but if you want to manually start it, you can simply...
 
 ## #4 Enjoy it!
