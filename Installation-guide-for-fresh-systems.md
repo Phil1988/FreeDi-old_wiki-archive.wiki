@@ -169,11 +169,13 @@ This means it NOT in boot mode:<br/>
 ![tut6_not_in_bootloaderMode](https://github.com/user-attachments/assets/d9daf481-5251-4bc2-aa37-ff91c5910c0a)
 <br/>
 
-Run lsblk and see if you can find a partition at 128MB size:
+Run lsblk:
 
 ````
 lsblk
 ````
+
+See if you can find a partition at **128MB size**.
 This means it is in boot mode and the partition is "sda1":<br/>
 ![Image](https://github.com/user-attachments/assets/fdf21531-30a4-487f-9cc9-8c6b5d8eedbb)
 <br/>
@@ -190,8 +192,8 @@ if thats the case, go back to step 1.<br/><br/>
 ````
 sudo cp ~/FreeDi/Toolhead_RP2040.uf2 /dev/sda1
 ````
-11. Shut the system down (sudo shutdown) and shut it off (switch off).<br/>
-12. Wait a few seconds and turn the printer on.<br/>
+11. Shut the system down (sudo shutdown) **and shut it off** (switch off or cable disconnected).<br/>
+12. Wait a few seconds (at least ~10s) and turn the printer on.<br/>
 <br/>
 </details>
 
