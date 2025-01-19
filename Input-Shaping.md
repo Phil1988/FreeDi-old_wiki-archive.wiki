@@ -1,6 +1,5 @@
 Calibrating **Input Shaping** is **mandatory** to reduce vibrations and improve print quality, especially at higher speeds.
 
----
 
 ## Methods to Perform Input Shaping Calibration
 
