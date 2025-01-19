@@ -48,7 +48,7 @@ With the latest firmware (>=v1.20) there are even Moonraker update manager based
 - **Image Writing Tool**: Required to write images to USB/EMMC.
    - **Recommended:** [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) or [balenaEtcher](https://etcher.balena.io/).
 
-- **SFTP Client**: Handy or necessary depending on your setup.
+- **SFTP Client** (Optional): Handy or necessary depending on your setup.
    - **Recommendation:** [WinSCP](https://winscp.net/eng/download.php) for Windows users.
 
 ---
