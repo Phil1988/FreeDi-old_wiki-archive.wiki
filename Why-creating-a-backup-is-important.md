@@ -40,4 +40,4 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
 </table>
 
 ## Next:
-[Creating a backup]{https://github.com/Phil1988/FreeDi/wiki/Creating-backups}
+[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
