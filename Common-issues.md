@@ -1,4 +1,4 @@
-MKS_THT (Toolhead) not available:
+## MKS_THT (Toolhead) not available:
 ![image](https://github.com/user-attachments/assets/95cd08c0-0ed1-43ae-9b1a-a91b01af4855)
 
 If you installed it correctly and it worked for you on FreeDi, this issue can sometimes occur.
