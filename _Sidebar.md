@@ -14,8 +14,13 @@
   
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
 * ## **First Steps (under construction)**
-* [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)
-* [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))
+* [Bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-leveling) (recommended)
+* [Calibrate Z-Offset](https://github.com/Phil1988/FreeDi/wiki/Calibrate-Z%E2%80%90Offset) (mandatory)
+* [Input Shaping](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping) (mandatory)
+* [Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune) (recommended)
+* [Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)(recommended)
+* [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (recommended)
+* [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices)) (optional)
 * ## **Issues? (under construction)**
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 * ## **Knowledge base (under construction)**
