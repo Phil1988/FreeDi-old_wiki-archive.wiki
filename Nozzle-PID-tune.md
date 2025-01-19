@@ -3,7 +3,7 @@ PID tuning for the nozzle heater ensures that the extruder temperature is mainta
 
 ## Methods to Perform PID Tuning for the Nozzle Heater
 
-There are 2 ways to perform **NOZZLE_PID_TUNE**:
+There are 2 ways to perform nozzle PID tuning:
 
 ### 1. Using the Console in Mainsail  
 You can start the **PID tuning** process for the nozzle heater via the Console by entering the following command:
