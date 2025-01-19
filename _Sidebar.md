@@ -9,8 +9,6 @@
   * Choose one:
     * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
     * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-  * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
-  * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
 ## **First Steps (under construction)**
   * [Bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-leveling) (recommended)
   * [Calibrate Z-Offset](https://github.com/Phil1988/FreeDi/wiki/Calibrate-Z%E2%80%90Offset) (mandatory)
@@ -34,3 +32,5 @@
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
     * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems-(for-firmwares-up-to-v1.03))
+  * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
+  * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
