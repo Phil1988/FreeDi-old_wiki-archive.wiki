@@ -41,7 +41,7 @@ Search for a *.rar file, download it and unpack it (you will get an *.img file).
 3. Insert the EMMC/USB drive to your printer and start it.<br/>
 4. Done.<br/>
 
-The whole operating system with [all the software](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems#whats-in-the-box) is now on your printer.<br>
+The whole operating system with the required software is now on your printer.<br>
 
 # Flashing the display:
 
