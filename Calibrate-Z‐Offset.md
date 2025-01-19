@@ -9,7 +9,7 @@ There are 3 ways to calibrate the Z-offset:
 
 ### 1. Using the Display Menu  
 Follow these steps:
-- Go to the **"Gear Icon"** -> **Advanced** -> **Next Page** -> Click on **"Z-Offset"**.<br>
+- Go to **"Gear Icon"** -> **Advanced** -> **Next Page** -> Click on **"Z-Offset"**.<br>
 ![image](https://github.com/user-attachments/assets/4f887735-8a59-4ac5-98f9-0d7707df0673)
 
 - The printer will automatically start **PROBE_CALIBRATE** and show this screen:<br>
