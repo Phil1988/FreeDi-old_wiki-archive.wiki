@@ -27,17 +27,8 @@ Alternatively, you can initiate the **Input Shaping** calibration from the **Con
 INPUT_SHAPING_CALIBRATE
 ```
 
-### 3. Using a Macro
+### 3. Using a Macro in Mainsail 
 You can also start the Input Shaping calibration by using the "INPUT SHAPING CALIBRATE" macro in Mainsail. The process is the same as the previous method.<br>
 ![image](https://github.com/user-attachments/assets/366b46bd-ecb0-46cb-a658-2cd70ef28032)
 
 By following one of these methods, you can successfully calibrate Input Shaping for your printer, improving the overall print quality and reducing artifacts caused by vibrations.
-
-Kopieren
-Bearbeiten
-
-
-
-
-
-
