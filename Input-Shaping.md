@@ -7,7 +7,7 @@ There are 3 ways to calibrate **Input Shaping**:
 
 ### 1. Using the Display Menu  
 Follow these steps:
-- Go to the **"Gear Icon"** -> **Advanced** -> **Next Page** -> Click on **"Input Shaping"**.<br>
+- Go to **"Gear Icon"** -> **Advanced** -> **Next Page** -> Click on **"Input Shaping"**.<br>
 ![image](https://github.com/user-attachments/assets/8a2a00b4-7c8d-4d03-b4c7-3e8780649811)
 
 - The printer will home and perform the **Input Shaping** calibration.
