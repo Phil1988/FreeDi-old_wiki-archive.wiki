@@ -25,12 +25,12 @@ This section provides the necessary hardware, software, and information to conve
 
 ### 2. Wired connection
 
-Unfortunately your printer needs to have a (wired) ethernet connection during the frist installation process.
-After flashing the OS, the wifi dongle loses your wifi login data and you will not be able to connect to it wirelessly.
-You can connect to the wifi via my display firmware, but only if klipper doesnt throw any errors - and this is the problem:
-My prebuilt image can't know your unique hardware IDs and klipper will throw errors.
-When the installation / first configuration ist completed, you can use wifi only with no issues.
-With the latest firmware (>=v1.20) there are even Moonraker update mangager based OTA updates available :)
+Unfortunately your printer needs to have a (wired) ethernet connection during the first installation process.
+After flashing the OS, the WiFi dongle loses your WiFi login data and you will not be able to connect to it wirelessly.
+
+
+When the installation / first configuration is completed, you can use WiFi with no issues.
+With the latest firmware (>=v1.20) there are even Moonraker update manager based OTA updates available :)
 
 
 ### Optional (only if you want to install old versions before v1.20): MicroSD Card
