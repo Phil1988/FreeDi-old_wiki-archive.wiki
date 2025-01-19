@@ -59,3 +59,6 @@ With the latest firmware (>=v1.20) there are even Moonraker update manager based
 - **Default Login Credentials:**
    - **User:** `mks`
    - **Password:** `makerbase`
+
+## Next:
+[Why a backup is important!](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
