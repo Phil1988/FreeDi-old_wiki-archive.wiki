@@ -38,3 +38,6 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
     <td><img src="https://github.com/user-attachments/assets/3d91d49a-56ab-486f-bfc2-bc72a1e40a4c" alt="Always On Fan" width="300"/></td>
   </tr>
 </table>
+
+## Next:
+[Creating a backup]{https://github.com/Phil1988/FreeDi/wiki/Creating-backups}
