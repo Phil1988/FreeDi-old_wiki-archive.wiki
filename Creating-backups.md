@@ -13,7 +13,7 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ![image](https://github.com/user-attachments/assets/45cec16f-24d1-4a99-8ba5-0dae18e8f21f)
 1. Go to Config [1]
 2. Right-Click on each file in the list [2]
-3. Klick download to save each file [3]<br>
+3. Click download to save each file [3]<br>
 4. Save it somewhere, where you can find it later ;)
 
 
