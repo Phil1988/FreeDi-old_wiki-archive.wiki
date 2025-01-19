@@ -1,7 +1,8 @@
 **Wiki**
 
 ## [Home](https://github.com/Phil1988/FreeDi/wiki)
-## [Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
+## [Installation guide]
+  * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
   * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
