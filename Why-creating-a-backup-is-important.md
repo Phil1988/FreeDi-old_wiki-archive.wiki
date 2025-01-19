@@ -1,7 +1,7 @@
 There is a lot of hardware variation in the x3-series printers.<br>
-It is almost impossible for me or anyone else to give you a complete matching config for your unique hardware combination.<br>
+It is almost impossible to give a complete matching config for your unique hardware combination.<br>
 
-**This is why you need to make a backup of your exact system first, so you can always get the information needed for your system.<br>**
+**This is why you need to make a backup of your exact system first, so you can always get the necessary information for your system.<br>**
 
 Here is the background information:<br>
 Qidi has released multiple batches of "same but different" printers, resulting in variations that users may not expect. <br>
