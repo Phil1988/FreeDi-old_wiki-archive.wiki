@@ -4,7 +4,7 @@ It is almost impossible to give a complete matching config for your unique hardw
 **This is why you need to make a backup of your exact system first, so you can always get the necessary information for your system.<br>**
 
 Here is the background information:<br>
-Qidi has released multiple batches of "same but different" printers, resulting in variations that users may not expect. <br>
+Qidi has released multiple batches of "same but different" printers, resulting in variations that may not be immediately apparent. <br>
 They are continuously improving their printers, which is fantastic! <br>
 However, they do not assign new version numbers to printers with hardware updates.<br>
 For instance:<br>
