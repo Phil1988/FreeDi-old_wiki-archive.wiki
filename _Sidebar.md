@@ -1,7 +1,6 @@
 **Wiki**
 
 * [Home](https://github.com/Phil1988/FreeDi/wiki)
-* [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
 * ## **[Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)**
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
@@ -25,6 +24,7 @@
 * ## **Issues? (under construction)**
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 * ## **Knowledge base (under construction)**
+* [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
