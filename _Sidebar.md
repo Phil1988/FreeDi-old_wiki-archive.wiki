@@ -22,6 +22,7 @@
   * [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation) (optional)
   * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices)) (optional)
 * ## **Issues? (under construction)**
+* [Common issues](https://github.com/Phil1988/FreeDi/wiki/Common-issues)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 * ## **Knowledge base (under construction)**
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
