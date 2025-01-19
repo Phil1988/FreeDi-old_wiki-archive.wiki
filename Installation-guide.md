@@ -1,4 +1,4 @@
-## Inroduction
+## Introduction
 
 Writing this guide is pretty difficult because these printers are being used by a wide range of users.<br>
 Some are already **tinkerers, makers or even hackers**, while others bought this as their **first 3D printer** and dont even know what klipper is.<br>
