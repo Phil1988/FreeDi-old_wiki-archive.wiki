@@ -1,7 +1,7 @@
 **Wiki**
 
-* [Home](https://github.com/Phil1988/FreeDi/wiki)
-* ## **[Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)**
+## [Home](https://github.com/Phil1988/FreeDi/wiki)
+## [Installation guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
   * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
@@ -10,9 +10,7 @@
     * [B: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
-  
-* [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
-* ## **First Steps (under construction)**
+## **First Steps (under construction)**
   * [Bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-leveling) (recommended)
   * [Calibrate Z-Offset](https://github.com/Phil1988/FreeDi/wiki/Calibrate-Z%E2%80%90Offset) (mandatory)
   * [Input Shaping](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping) (mandatory)
@@ -21,16 +19,17 @@
   * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (recommended)
   * [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation) (optional)
   * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices)) (optional)
-* ## **Issues? (under construction)**
-  * [Common issues](https://github.com/Phil1988/FreeDi/wiki/Common-issues)
-  * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
-* ## **Knowledge base (under construction)**
-  * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
-  * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
-  * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
-  * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
-* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construcion)
-* ## Archived Firmware Instructions
+## Next steps
+* [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
+## **Issues? (under construction)**
+* [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+## **Knowledge base (under construction)**
+* [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
+* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
+* [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
+* [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
+* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
+## Archived Firmware Instructions
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
     * [Installation guide for existing systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems-(for-firmwares-up-to-v1.03))
