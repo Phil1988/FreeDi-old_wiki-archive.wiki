@@ -7,8 +7,8 @@
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
   * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
   * Choose one:
-    * [A: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
-    * [B: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
+    * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+    * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
   * [Flashing the display](https://github.com/Phil1988/FreeDi/wiki/Flashing-the-display)
   * [Which screen firmware should I use?](https://github.com/Phil1988/FreeDi/wiki/Which-screen-firmware-should-I-use%3F)
 ## **First Steps (under construction)**
