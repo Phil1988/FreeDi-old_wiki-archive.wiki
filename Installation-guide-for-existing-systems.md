@@ -1,5 +1,5 @@
 This is a step by step guide how to enable the stock screen if you already have an open armbian system.<br/>
-If you dont know, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/><br> 
+If you are interested, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/><br> 
 If you have a stock Qidi operating system or dont know what I am even talking about, please head over to the: <br> 
 [Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(latest)).
 
