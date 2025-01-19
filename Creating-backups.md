@@ -28,7 +28,7 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ***
 ## Full image backup
 
-1. Turn your printer off and switch it off.
+1. Shutdown the printer and turn off the power via the switch on the back (or pull the plug).
 2. Open the cover on the backside to get access to the mainboard.
 3. Remove the two screws and deattach the EMMC card:<br>
 ![image](https://github.com/user-attachments/assets/e7214313-a47c-49e1-9447-05c6b37a744a)
