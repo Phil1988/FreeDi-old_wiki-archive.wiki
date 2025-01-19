@@ -26,8 +26,6 @@ Here’s what this means:
     - `02:00` = 2 full turns.  
     - `02:15` = 2 full turns + 1/4 turn (15 minutes).  
 
-Adjust the indicated screw as described in the output.  
-
 For detailed information, see the [Klipper Bed Leveling Guide](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe).  
 
 
