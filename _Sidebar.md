@@ -25,11 +25,11 @@
   * [Common issues](https://github.com/Phil1988/FreeDi/wiki/Common-issues)
   * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 * ## **Knowledge base (under construction)**
-* [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
-* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
-* [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
-* [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
-* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)
+  * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
+  * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
+  * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
+  * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
+* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construcion)
 * ## Archived Firmware Instructions
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
