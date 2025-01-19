@@ -20,6 +20,7 @@
   * [Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune) (recommended)
   * [Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)(recommended)
   * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (recommended)
+  * [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation) (optional)
   * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices)) (optional)
 * ## **Issues? (under construction)**
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
