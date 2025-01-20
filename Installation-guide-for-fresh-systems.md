@@ -136,6 +136,8 @@ Save the X_4.bin somewhere on your computer. You will need it in the next step t
 4. Shut down your printer and wait at least 30sec.
 5. Put the microSD card into the SD card slot of the printers mainboard.
 6. Turn the printer on. The mainboard STM32F402 MCU will now be flashed (which takes about 10sec, but make sure to not turn it down before 1min… just in case).
+7. (Optional) Turn off the printer and remove the SD card if desired.<br> 
+  You can verify that the firmware was successfully flashed, if the file on the SD card has been renamed from **X_4.bin** to **X_4.CUR**.
 
 ## Flashing the THR toolhead:<br/>
 
