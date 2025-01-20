@@ -114,15 +114,20 @@ Happy printing!<br>
   <summary>Yes please, go easy on me!</summary>
 <br>
 To make it easy for you, I pre-compiled files for your subsystems.<br>
-Please download and flash them.<br>
 You can find them in the  
 
 [mainboard_and_toolhead_firmwares section](https://github.com/Phil1988/FreeDi/tree/main/mainboard_and_toolhead_firmwares).<br>
 Make sure you get the version matching your Klipper.<br>
 
-You will finde a Toolhead_RP2040.uf2 for the toolhead and a X_4.bin for the mainboard MCU:<br>
+You will see a Toolhead_RP2040.uf2 for the toolhead and a X_4.bin for the mainboard MCU:<br>
 ![image](https://github.com/user-attachments/assets/20176cb6-4e01-4af9-99d2-60b75683827a)
+<br>
+Please klick on the file names and download them as "raw file":<br>
+![image](https://github.com/user-attachments/assets/933b3dca-dfe6-4a3d-9aee-694e8a4dcdcb)
 <br/>
+Use a sftp client (eg. WinSCP) and uploaad the Toolhead_RP2040.uf2 to ~/FreeDi.<br>
+Save the X_4.bin somewhere on your computer. You will need it in the next step to flash the mcu.
+
 
 ## Flashing the Mainboard MCU:
 1. Format a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).
