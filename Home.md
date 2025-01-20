@@ -12,7 +12,7 @@ It is designed to enhance your printing experience and offers a clean and intuit
 - **Enhanced User Interface**: Provides a user-friendly display with intuitive controls and clear component naming.
 - **Comprehensive Functionality**: Supports temperature control, fan management, print monitoring, filament management, and more.
 - **Advanced Safety Features**: Includes an emergency stop button on every screen for immediate printer shutdown.
-- **Thumbnail Support*: Easily view print job thumbnails directly on the display - yes it works. yes :)
+- **Thumbnail Support**: Easily view print job thumbnails directly on the display - yes it works. yes :)
 - **Safety Mechanisms**: Features like "Prevent Cold Extrusion" and "Prevent Unhomed Move" ensure safe operation by disabling actions when temperatures are too low or homing hasn't been completed.
 
 
