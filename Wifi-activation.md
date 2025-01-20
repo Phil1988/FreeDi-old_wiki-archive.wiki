@@ -1,4 +1,4 @@
-After installing FreeDi, the Wi-Fi dongle is not enabled by default.😮
+After installing FreeDi, the Wi-Fi dongle may not be enabled by default.😮
 <br>
 This is because there are different wifi dongles used with this printer series, and Qidi likely pre-installs them. Since I do not have this option, the driver for the specific wifi dongle must be installed manually, followed by switching the device from "mass storage mode" to Wi-Fi operational mode using `usb_modeswitch`, along with other necessary adjustments.
 
