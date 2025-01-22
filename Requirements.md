@@ -33,7 +33,7 @@ When the installation / first configuration is completed, you can use WiFi with 
 With the latest firmware (>=v1.20) there are even Moonraker update manager based OTA updates available :)
 
 
-### MicroSD Card
+### 3. MicroSD Card
    - **Format:** FAT32
    - **Storage:** Minimum 16MB; maximum 32GB.
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
