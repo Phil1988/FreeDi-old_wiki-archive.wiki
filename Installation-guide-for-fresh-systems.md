@@ -116,7 +116,7 @@ Happy printing!<br>
 To make it easy for you, I pre-compiled files for your subsystems.<br>
 You can find them in the  
 
-[mainboard_and_toolhead_firmwares section](https://github.com/Phil1988/FreeDi/tree/main/mainboard_and_toolhead_firmwares).<br>
+[mainboard_and_toolhead_firmwares section](https://github.com/Phil1988/FreeDi/tree/master/mainboard_and_toolhead_firmwares/v0.12.0-289).<br>
 Make sure you get the version matching your Klipper.<br>
 
 You will see a Toolhead_RP2040.uf2 for the toolhead and a X_4.bin for the mainboard MCU:<br>
