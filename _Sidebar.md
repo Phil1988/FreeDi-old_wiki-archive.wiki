@@ -20,7 +20,7 @@
   * [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (recommended)
   * [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation) (optional)
   * [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices)) (optional)
-## Next steps
+## Next steps (under construction)
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
 * [Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)
 * [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
