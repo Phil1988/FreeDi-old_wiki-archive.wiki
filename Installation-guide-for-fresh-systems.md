@@ -182,7 +182,7 @@ This means it NOT in boot mode:<br/>
 if thats the case, go back to step 1.<br/><br/>
 
 ### Flashing the firmware to the toolhead.<br/>
-5. Find the file Toolhead_RP2040.uf2 from the [firmware section](https://github.com/Phil1988/FreeDi/tree/main/firmwares) matching your Klipper version.<br/>
+5. Find the file Toolhead_RP2040.uf2 from the [mainboard_and_toolhead_firmwares section](https://github.com/Phil1988/FreeDi/tree/master/mainboard_and_toolhead_firmwares/v0.12.0-289) matching your Klipper version.<br/>
 6. Download it.<br/>
 7. Use your favourite program to copy this file to the ~/FreeDi folder of your printer (eg. WinSCP).<br/>
 8. Flash the toolhead by run:<br/>
