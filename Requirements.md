@@ -18,6 +18,7 @@ This section provides the necessary hardware, software, and information to conve
      ![image](https://github.com/user-attachments/assets/4f3be103-775f-4581-8315-b00d71ca52a1)
 
    - **Option C:** Use a standard USB flash drive.
+<br> Attention! This is currently under review, as its not working for every user, see [FreeDi not booting from USB stick](https://github.com/Phil1988/FreeDi/issues/41)
 <br> While slower than an EMMC, it is a simpler option for getting your hands on this project because you might have a spare one already.
      <br>*Recommendation:* For long-term use, an EMMC flash drive is advised.
 
