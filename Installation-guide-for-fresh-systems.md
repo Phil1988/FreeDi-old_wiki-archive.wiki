@@ -192,7 +192,7 @@ sudo cp ~/FreeDi/Toolhead_RP2040.uf2 /dev/sda1
 ````
 9. Shut the system down (sudo shutdown) **and shut it off** (switch off or cable disconnected).<br/>
 10. Wait a few seconds (at least ~10s) and turn the printer on.<br/>
-
+<br>
 
 ### Enter the serial ID to your printer.cfg
 11. SSH to your printer (eg. via putty) and run the command <br>
