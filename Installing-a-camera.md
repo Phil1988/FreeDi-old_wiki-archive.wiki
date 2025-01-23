@@ -38,7 +38,7 @@ Now that crownsnest is installed, you'll need to configure it to use your camera
 
 1. Go to Mainsail and open the `crowsnest.conf` in your MACHINE section.
 
-2. Edit the configuration file by adding the camera settings. 
+2. Edit the configuration file by adding the camera settings.<br>
    Replace **device** with the correct path of your camera (e.g., /dev/v4l/by-id/usb-Sunplus_IT_Co_FHD_Camera-video-index0).<br>
    Adjust the **resolution** and **max_fps** values to match your camera's capabilities.<br>
    A little try&error will help finding the best resolution and aspect ratio for your taste.<br><br>
@@ -67,9 +67,9 @@ Now that crownsnest is installed, you'll need to configure it to use your camera
 
 3. Click **save and restart** on the top.
 
-## 4. Optional
+## 4. (Optional) Add the camera to mainsail
 
-If you setup everything correct and cant see the camera picture, oben the Mainsail settings<br>
+If you setup everything correct and cant see the camera picture, open the Mainsail settings<br>
 ![image](https://github.com/user-attachments/assets/360bd45c-f574-444f-8829-acece48df2f0)
 
 scroll down to WEBCAMS and click on ADD WEBCAM<br>
