@@ -39,6 +39,14 @@ With the latest firmware (>=v1.20) there are even Moonraker update manager based
    - **Storage:** Minimum 16MB; maximum 32GB.
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
 
+**Attention**: If your microSD cards has a hidden partition, you must format it entirely.<br>
+On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT SIZE ADJUSTMENT**" option to "**ON**":<br>
+<br>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/23cc6649-9aa4-42c8-8dba-78e7244d251d" alt="formatter"> <img src="https://github.com/user-attachments/assets/308cd169-7343-412c-a7b0-f4d7b41ef31a" alt="formatter">
+    </p>
+<br>
+
 ---
 
 ## Software Requirements
