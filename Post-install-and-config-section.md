@@ -27,6 +27,29 @@ These beeing included in the full image releases already.<br>
 
 The following sections are meant to help you adjusting the config for your printer.<br>
 
+### Slicer settings
+<details>
+  <summary>Show the slicer section</summary>
+<br>
+As FreeDi is using the default port 80 (not the custom Qidi port 10088), you may have to adjust your slicer connection.<br>
+<br>
+
+**For Orca Slicer:**
+1. Open the "Connection"
+2. Enter your **IP**, click **Test** and confim with **OK**.
+  ![image](https://github.com/user-attachments/assets/f6875314-8541-4353-add0-9519568f4251)
+
+<br>
+
+**For QIDI Slicer:**
+1. Go to **Printer Settings**.
+2. Change the Host Type to **"Klipper (via Moonraker)**
+3. Enter your **IP**, click **Test** and confim with **OK**.
+  ![image](https://github.com/user-attachments/assets/f3881e12-36a6-4dfe-a155-1e55cb45b1cc)
+
+</details>
+
+
 ### Improving thumbnail quality
 <details>
   <summary>Show the thumbnail section</summary>
@@ -40,22 +63,25 @@ This is not a must, but if you change it, you will experience better thumbnail q
 Use 300x300px and 96x96px thumbnails:<br>
 `300x300/PNG, 96x96/PNG`<br>
 <br>
-For Orca Slicer:<br>
+**For Orca Slicer**:<br>
 ![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
 <br>
-For Qidi Slicer:<br>
+<br>
+**For Qidi Slicer**:<br>
 ![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
-
+<br>
+<br>
 
 **For X-Smart 3 users:**
 <br>
 Use 150x150px and 48x48px thumbnails:<br>
 `150x150/PNG, 48x48/PNG`<br>
 <br>
-For Orca Slicer:<br>
+**For Orca Slicer**:<br>
 ![image](https://github.com/user-attachments/assets/63cbf766-2f1c-43a4-94d2-5e573a58a876)
 <br>
-For Qidi Slicer:<br>
+<br>
+**For Qidi Slicer**:<br>
 ![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
 
 </details>
