@@ -1,8 +1,6 @@
 **Wiki**
 
 ## [Home](https://github.com/Phil1988/FreeDi/wiki)
-## Video guide
-  * [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
 ## Installation guide
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
