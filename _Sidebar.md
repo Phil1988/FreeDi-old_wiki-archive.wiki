@@ -24,7 +24,8 @@
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
 * [Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)
 * [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
-## **Issues? (under construction)**
+## **Issues? Need help? (under construction)**
+* [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 ## **Knowledge base (under construction)**
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
