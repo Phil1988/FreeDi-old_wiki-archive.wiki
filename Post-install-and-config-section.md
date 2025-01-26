@@ -332,6 +332,132 @@ max_fps: 8                              # If Hardware Supports this it will be f
 ```
 </details>
 
+
+### BTT filament sensor V2
+<details>
+  <summary>Show the BTT filament sensor V2 section</summary>
+
+<br>
+
+Thanks **@dixie265** for this instruction (modified slightly by me):
+
+
+Open your **printer.cfg** and comment out the following under `Filament runout sensor`
+
+```
+########################################
+# Filament runout sensor
+########################################
+# [filament_switch_sensor filament]
+# pause_on_runout: True
+# runout_gcode:
+           # PAUSE
+           # SET_FILAMENT_SENSOR SENSOR=filament ENABLE=1
+# event_delay: 3.0
+# pause_delay: 0.5
+# switch_pin: !PC1
+```
+
+Then add the following below:
+```
+#######################################################
+#BTT SFS 2.0 Smart Filament Sensor Settings
+#######################################################
+[filament_switch_sensor filament] 
+# Material Break Detection Sensor
+switch_pin: ^PC1     
+# Blue line, when there is no consumables in the material outage detection, 
+# it is low level, and the IO pin is already a pull-up input.
+pause_on_runout: False
+runout_gcode:
+  PAUSE # [pause_resume] is required in printer.cfg
+  M117 Filament switch runout
+insert_gcode:
+  M117 Filament switch inserted
+
+
+[filament_motion_sensor btt_encoder_sensor] 
+# Blockage Detection Sensor
+switch_pin: ^PC3     
+# Green line, the level jumps once every 2.88mm movement of the clogging detection consumable, 
+#and the IO pin is already a pull-up input.
+detection_length: 15
+extruder: extruder
+pause_on_runout: False
+runout_gcode:
+  PAUSE # [pause_resume] is required in printer.cfg
+  M117 Filament encoder runout
+insert_gcode:
+  M117 Filament encoder inserted
+
+
+[gcode_macro SFS_on] # Add "SFS_on" to PRINT_START and RESUME
+description: Enable Smart Filament Sensor
+gcode:
+    M117 ENABLING the Smart Filament Sensor
+    G92 E0
+    SET_FILAMENT_SENSOR SENSOR=btt_encoder_sensor ENABLE=1 
+          # Put your motion encoder sensor's name after SENSOR=
+          SET_FILAMENT_SENSOR SENSOR=filament ENABLE=1 
+          # Put your filament sensor's name after SENSOR=
+
+[gcode_macro SFS_off] # Add "SFS_off" to PRINT_END, PAUSE and CANCEL_PRINT
+description: Disable Smart Filament Sensor 
+gcode:
+    M117 DISABLING the Smart Filament Sensor
+    G92 E0
+    SET_FILAMENT_SENSOR SENSOR=btt_encoder_sensor ENABLE=0 
+      # Put your motion encoder sensor's name after SENSOR=
+      SET_FILAMENT_SENSOR SENSOR=filament ENABLE=0 
+      # Put your filament sensor's name after SENSOR=
+```
+That's it for **printer.cfg**. Save and reboot.
+<br>
+<br>
+Open the **macros.cfg** and add this under the basic macros:
+
+In the [gcode_macro PRINT_START] add<br>
+```
+SFS_on
+```
+
+In the [gcode_macro PRINT_END] add<br>
+```
+SFS_off
+```
+
+In the [gcode_macro PAUSE] add<br>
+```
+SFS_off
+```
+
+In the [gcode_macro RESUME] add<br>
+```
+SFS_on
+```
+
+In the [gcode_macro CANCEL_PRINT] add<br>
+```
+SFS_off
+```
+
+<br>
+
+
+In **Orca**Slicer, go to **Prepair**-> **Printer settings** ->**Machine G-code**:<br>
+Add this to your machine **start G-code**: 
+```
+SFS_on
+```
+
+Add this to your machine **end G-code**:    
+```
+SFS_off
+```
+
+</details>
+
+
 ### Auto-generated section on the end of the printer.cfg
 <details>
   <summary>Show the auto-generated section</summary>
