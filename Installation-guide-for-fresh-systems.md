@@ -49,7 +49,12 @@ Your display will be automatically flashed with my tft firmware.<br>
 This normally takes ~4min (which is a lot faster then the official 30-40min updates from Qidi).<br>
 When finished, it will get stuck on the boot screen and show an error, that klipper isnt working properly.<br>
 Thats totally normal, as we haven't flashed the MCU and the toolhead and inserted their unique ID to the printer.cfg.<br>
-We will do this now :)<br>
+We will do this in the next step :)<br>
+
+Note: It can occasionally happen that the flash process gets stuck. <br>
+This problem is known and is caused by a cpu overload during the flash process <br>
+while other processes are being started (clipper, moonraker, mainsail, etc).<br>
+In this case, please simply switch off the printer and switch it on again.
 
 # Creating the "perfect match" with your hardware
 Your operating system and screen are now set up.<br> 
@@ -113,6 +118,49 @@ Happy printing!<br>
 <details>
   <summary>Yes please, go easy on me!</summary>
 <br>
+
+
+## On FreeDi v1.40 and later
+<details>
+  <summary>Yes I am using FreeDi v1.40 or later</summary>
+<br>
+
+### Flashing the toolhead and MCU automatically using klipper auto flasher
+
+If you are using FreeDi v1.40 and higher, you can use the new "klipper auto flasher" (KAF) tool.
+To use it you simply have to do the following:
+1. **Shut off the printer.**
+2. **Open the back cover of your toolhead.**
+3. **Press and hold the boot button.**
+   Here is an example image to help you locate the buttons:
+
+   ![image](https://github.com/user-attachments/assets/54ba313f-4130-4fbf-a552-40561913d158)<br>
+   It might look different for your toolhead, as different revisions have been installed in the machines.
+
+4. **Switch the printer on and then release the boot button.**<br>
+   The toolhead is now starting in boot mode.<br>
+   **FreeDi will automatically recognize the toolhead and flash the latest klipper to it**.<br>
+   When finished, **FreeDi will flash klipper to MCU on your mainboard too**.<br>
+   **Magic made simple** 🧙✨
+
+You only have to enter the serial ID to your config..
+
+### Enter the serial ID to your printer.cfg
+1. SSH to your printer (eg. via putty) and run the command <br>
+`ls /dev/serial/by-id/*`
+Note the device ID which will be printed like:<br>
+![image](https://github.com/user-attachments/assets/812de1cf-eec4-444e-b009-eb58c3d10a97)
+
+2. Connect to your printer via your favorite browser and replace the ID in the [mcu MKS_THR] section of the printer.cfg with the one you got before:<br>
+![image](https://github.com/user-attachments/assets/8d7d9c47-9518-4ab0-b9b7-e03b3edfaa87)
+
+3. Dont forget to hit save & restart at the top right corner ;)
+<br/>
+</details>
+
+## On FreeDi lower than v1.40
+<details>
+  <summary>Yes I am using FreeDi v1.30 or older</summary>
 To make it easy for you, I pre-compiled files for your subsystems.<br>
 You can find them in the  
 
@@ -207,6 +255,9 @@ Note the device ID which will be printed like:<br>
 <br/>
 
 </details>
+</details>
+
+<br>
 
 ## #3 You are a hardliner and want to compile it on your own?
 <details>
