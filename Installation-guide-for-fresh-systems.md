@@ -125,9 +125,9 @@ Happy printing!<br>
   <summary>Yes I am using FreeDi v1.40 or later</summary>
 <br>
 
-### Flashing the toolhead and MCU automatically using klipper auto flasher
+### Flashing the toolhead and MCU automatically using klipper auto flasher (KAF)
 
-If you are using FreeDi v1.40 and higher, you can use the new "klipper auto flasher" (KAF) tool.
+If you are using FreeDi v1.40 and higher, you can use the new "klipper auto flasher" tool.
 To use it you simply have to do the following:
 1. **Shut off the printer.**
 2. **Open the back cover of your toolhead.**
