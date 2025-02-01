@@ -112,7 +112,7 @@ Note the device ID which will be printed like:<br>
 You are done :)<br>
 Happy printing!<br>
 </details>
-
+<br>
 
 ## #2 Your mainboard MCU and the toolhead are NOT on Klipper v0.12.0-289 <br>- and you want it the easy way?
 <details>
