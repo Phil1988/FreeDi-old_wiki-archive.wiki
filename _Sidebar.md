@@ -11,7 +11,7 @@
   * Choose one:
     * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
     * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-## **First Steps (under construction)**
+## **First Steps**
   * [Bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-leveling) (recommended)
   * [Calibrate Z-Offset](https://github.com/Phil1988/FreeDi/wiki/Calibrate-Z%E2%80%90Offset) (mandatory)
   * [Input Shaping](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping) (mandatory)
