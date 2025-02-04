@@ -27,6 +27,8 @@
 ## **Issues? Need help? (under construction)**
 * [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+## Danger zone
+* [Flashing EMMC via USB Stick](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))
 ## **Knowledge base (under construction)**
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
