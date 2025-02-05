@@ -34,7 +34,10 @@ When the installation / first configuration is completed, you can use WiFi with 
 With the latest firmware (>=v1.20) there are even Moonraker update manager based OTA updates available :)
 
 
-### 3. MicroSD Card
+### 3. (Optional) MicroSD Card
+Only needed for for FreeDi v1.30 and lower.<br>
+For FreeDi v1.40 and later the "klipper auto flasher" (KAF) can be used to flash the MCU on the mainboard via software.
+
    - **Format:** FAT32
    - **Storage:** Minimum 16MB; maximum 32GB.
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
