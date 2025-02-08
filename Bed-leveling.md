@@ -8,20 +8,20 @@ Out of the box, the print bed is often not perfectly level. An uneven bed can le
 ### 1. Measure the Bed and Calculate Screw Adjustments  
 To calculate the necessary adjustments for manual bed leveling, follow these steps:  
 
-0. **Make sure you have the print bed attached.**
+1. **Make sure you have the print bed attached.**
 
-1. (Optional) Do a bed mesh for a nice before and after comparison 😉 <br>
+2. (Optional) Do a bed mesh for a nice before and after comparison 😉 <br>
     Home:<br>
     ![image](https://github.com/user-attachments/assets/270cbea6-6d31-4e40-9e1b-dfba64c7a992)<br>
     Start the meshing:<br>
     ![image](https://github.com/user-attachments/assets/8e203f46-61c6-4e69-b90c-06202c71e910)<br>
-    Give it a name:<br>
+    Give it a name (eg "before_leveling"):<br>
     ![image](https://github.com/user-attachments/assets/024139fa-e740-4e44-a3be-1710fb497927)<br>
     Save it:<br>
     ![image](https://github.com/user-attachments/assets/fa1b8885-8592-4e42-9b17-1ddb5a46b18c)
 
 
-2. 1. Start the Bed Level Macro:<br>
+3. 1. Start the Bed Level Macro:<br>
   ![image](https://github.com/user-attachments/assets/58c0b149-e9df-4c8a-97b8-a841c036cf83)
 
       If you dont have that macro, open the **CONSOLE** in your Klipper interface.  
@@ -34,7 +34,7 @@ To calculate the necessary adjustments for manual bed leveling, follow these ste
   ![image](https://github.com/user-attachments/assets/a13ba5e9-bae6-46fd-a209-ac380d4c5a44)
 
 
-### 3. Interpret the Output  
+### 2. Interpret the Output  
 You will see output similar to this example:  
 ![image](https://github.com/user-attachments/assets/a7d7a8f4-ecd6-4551-84e4-a8b6f701c06a)
 
@@ -55,7 +55,7 @@ Here’s what this means:
 For detailed information, see the [Klipper Bed Leveling Guide](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe).  
 
 
-### 4. Adjust the Screws
+### 3. Adjust the Screws
 
 Lower the bed manually to about half way down.<br>
 Remove the print bed.<br>
@@ -77,6 +77,9 @@ Once all screws have been adjusted, perform another measurement to verify the be
 
 ### Target Result:  
 - A good result is achieved when all adjustment values are below **6 minutes**.  
+
+### Optional:  
+- Do another mesh calibration and name it "after_leveling" for a nice comparison 😉
 
 
 By following these steps, your print bed should now be properly leveled, ensuring better and more reliable print results.
