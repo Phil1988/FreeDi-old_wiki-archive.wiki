@@ -3,7 +3,7 @@
 ## [Home](https://github.com/Phil1988/FreeDi/wiki)
 ## Video guide
   * [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
-  * [Additional Video Guide for the X‐Smart 3](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
+  * [Additional Video Guide for the X‐Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 ## Installation guide
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
