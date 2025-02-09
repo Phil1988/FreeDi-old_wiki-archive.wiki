@@ -21,7 +21,7 @@ While the original FreeDi installation guide covers the general setup in a detai
 
 By following both guides, you ensure a thorough understanding of the installation process while also benefiting from additional X-Smart 3-specific insights.
 
-And also, leave a like and subscription if you like it 😉
+**And also, leave a like and subscription if you like it** 😉
 
 Happy printing! 🚀
 
