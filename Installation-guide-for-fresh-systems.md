@@ -274,7 +274,6 @@ set it according to this:<br/>
 | Klipper Version    | Screenshot |
 |--------------------|------------|
 | v0.12.0-289 | ![image](https://github.com/user-attachments/assets/6cb80ed7-7735-4889-8396-c70b4c294c5f) |
-| v0.12.0-410 | ![image](https://github.com/user-attachments/assets/142b1897-958f-4ccd-9d8c-c791de0ca6e2) |
 
 save with q<br/>
 <br/>
