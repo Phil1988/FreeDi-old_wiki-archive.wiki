@@ -14,11 +14,11 @@ It would also be helpful if you could check the terminal output and provide a sc
 To gather this information, connect to your printer via a terminal application (e.g., PuTTY).<br/>
 <br/>
 **For firmwares v1.20 and later:**
-top the service first by running:
+Stop the service first by running:
 ```
 sudo systemctl stop FreeDi.service
 ```
-Then, run the following commands one by one in your terminal:
+Then, run the following command in your terminal:
 ```
 cd ~/FreeDi/FreeDiLCD && ~/klippy-env/bin/python3 start.py -debug
 ```
