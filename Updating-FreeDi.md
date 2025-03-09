@@ -8,7 +8,14 @@ Simply go to the Machine tab and klick on "UPDATE":
 The new release will be downloaded and the FreeDi service will be restarted.<br>
 If your screen firmware needs to be updated, it will automatically send the firmware to the screen and update it.<br>
 This needs ~4min to finish.<br>
-After this a reboot of the system is recommended but not mandatory.
+After this a reboot of the system is recommended but not mandatory.<br>
+
+**Warning:**
+Please make sure to not shut the printer off during this process as it will interrupt the firmware uploading process.<br>
+This will lead to a broken screen firmware.<br>
+Don't panic: You can simply recover from that if you shut the printer off and on again.<br>
+FreeDi will see the broken status and clears this for you.<br>
+If it doesnt work: Ask for help. We can help you to recover :)
 
 ### You are on a firmware lower than 1.20 and you want to update to v1.20 or newer:
 <details>
