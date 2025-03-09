@@ -10,7 +10,7 @@ If your screen firmware needs to be updated, it will automatically send the firm
 This needs ~4min to finish.<br>
 After this a reboot of the system is recommended but not mandatory.<br>
 
-**Warning:**
+**Warning:**<br>
 Please make sure to not shut the printer off during this process as it will interrupt the firmware uploading process.<br>
 This will lead to a broken screen firmware.<br>
 Don't panic: You can simply recover from that if you shut the printer off and on again.<br>
