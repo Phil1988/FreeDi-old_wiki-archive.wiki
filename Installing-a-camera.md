@@ -18,7 +18,7 @@ First, start the preinstalled KIAUH.
 5. Enter "1" for installing and enter the user password:<br>
 ![image](https://github.com/user-attachments/assets/aa4b77d8-d36a-4ab0-8bbc-b43f2b15a6a5)
 
-6. Enter "6" to install crowsnest:<br>
+6. Enter "14" to install crowsnest:<br>
 ![image](https://github.com/user-attachments/assets/c765dcab-845e-4190-948b-58caa81c7e01)
 
 This will automatically download and install CrownsNest, which is responsible for managing the camera stream.
