@@ -28,6 +28,9 @@ We believe open communication is key to building a strong and innovative communi
 
 ## 🎮 Join Us on Discord  
 Looking for real-time interaction? Join our vibrant Discord channel: [FreeDi Community Discord](https://discord.gg/dWD6zppV6p).  
+Scroll down to find the FreeDi subchannel:<br>
+![image](https://github.com/user-attachments/assets/8a298cfe-bbba-4f61-80b5-e868f673aa14)
+
 Here, you can:  
 - Connect with like-minded individuals.  
 - Participate in technical discussions.  
