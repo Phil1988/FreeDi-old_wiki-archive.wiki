@@ -616,5 +616,5 @@ To verify the change, run:
 timedatectl status
 ```
 
-It will report you something like this:
+It will report you something like this:<br>
 ![image](https://github.com/user-attachments/assets/8f862f20-9cd9-4e34-b79f-d5c5369476a5)
