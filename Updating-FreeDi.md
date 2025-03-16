@@ -58,9 +58,7 @@ You will get a error message, because klipper doesnt know this section (yet):
 
 2. SSH to your printer (eg. via putty) and run these commands to download and install FreeDi:
 ```
-git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi ~/FreeDi
-cd ~/FreeDi/
-./update.sh
+cd ~ && git clone https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./update.sh && ./install.sh
 ```
    This will update the screen firmware as well as soon as the FreeDi service started.<br>
    This will take ~4min to complete.
