@@ -140,7 +140,7 @@ Run the commands below one by one in your terminal:
 
 ### Download this project and install FreeDi:<br/>
 ```
-cd ~ && git clone --filter=blob:none --sparse https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./install.sh
+cd ~ && git clone https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./install.sh
 ```
 
 This will install everything for you.
