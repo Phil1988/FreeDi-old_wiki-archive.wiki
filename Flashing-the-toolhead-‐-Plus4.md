@@ -5,7 +5,7 @@ For Plus4
 Install katapult
 ```
 git clone https://github.com/Arksine/katapult
-cd katapult
+cd ~/katapult
 ```
 
 
