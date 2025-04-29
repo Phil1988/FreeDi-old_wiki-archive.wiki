@@ -25,7 +25,7 @@ Flashing katapult:
 sudo apt install stlink-tools
 sudo cp ~/katapult/out/katapult.uf2 /dev/sda1
 or
-sudo cp ~/FreeDi/Toolhead_Q1_katapult.uf2 /dev/sda1
+sudo cp ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-458/Toolhead_Q1_katapult.uf2 /dev/sda1
 ```
 
 
