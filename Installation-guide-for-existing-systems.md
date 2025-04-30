@@ -24,16 +24,18 @@ A common issue is that the filament sensor is still named "fila" instead of the 
 Next, add this section to your printer.cfg and adjust the settings according to your setup:
 ```
 [freedi]
-# Printer model. Currently supported: x-smart3, x-plus3, x-max3, q1-pro, plus4
-printer_model: x-max3
+# Printer model. Currently supported: x-smart3, x-plus3, x-max3, q1_pro, plus4 and unknown (for autodetection)
+printer_model: unknown
 # Baud rate for serial communication. Stock mainboard with standard firmware: 921600 | Legacy firmware: 115200
 baudrate: 921600
 # Serial port for the LCD. Stock: /dev/ttyS1 | USB<->TTL adapter: /dev/ttyUSB0 | BTT Manta M5P: /dev/ttyS0
 serial_port: /dev/ttyS1
 # URL of the printer service
 url: 127.0.0.1
-# Port of the printer service
-port: 80
+# Port of the moonraker service. Default: 7125
+moonraker_port: 7125
+# Port of the web user interface (Mainsail | Fluidd). Default: 80
+webUI_port: 80
 # API key for the printer
 api_key: XXXXXX
 # Path to the Klippy socket file
