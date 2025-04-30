@@ -1,4 +1,4 @@
-## Installing the c amera with KIAUH and CrownsNest
+## Installing the camera with KIAUH and CrownsNest
 
 This guide will help you install and configure a camera using KIAUH for installation and CrownsNest for camera streaming.
 
