@@ -12,6 +12,14 @@ Starting FreeDi manually and force it to flash the screen with the latest firmwa
 ```
 cd ~/FreeDi/FreeDiLCD && sudo ~/klippy-env/bin/python3 start.py -debug -force_flash
 ```
+Important:
+It can happen that the screen firmware update gets stuck.
+This is caused by an overload of the serial communication hardware.
+To solve this, switch off the printer, turn it on (so that the screen doesnt get power - otherwise it remains stuck in the middle of the update).
+Then re-do the flashing command.
+
+Some machines have this problem more often then others. 
+You may need a few attempts.
 
 
 Enable FreeDi.service (auto start):
