@@ -1,12 +1,19 @@
 This is for you to lookup common commands for testing :)
 
-Summery of the latest findings, based from the image I cooked for you:
+
+
+***
+
+
+Summary of the latest findings, based from the image I cooked for you:
 The printer name at the freedi.cfg must be "q1_pro" for the Q1, not "q1-pro"
 ![image](https://github.com/user-attachments/assets/dc07fd2c-c705-4a0d-b694-877ea70a65f3)
 
 There is a error based on this typo in the helper.cpython-311-aarch64-linux-gnu.so.
 Please replace this file at /home/mks/FreeDi/FreeDiLCD
 
+
+***
 
 
 Starting FreeDi manually with debug option:<br>
