@@ -48,7 +48,7 @@ journalctl -u FreeDi.service
 journalctl -u FreeDi.service -n 50
 ```
 
-Things you may want to have a look at:
+Things you may want to have a look at:<br>
 https://github.com/frap129/qidi_auto_z_offset
 https://github.com/Phil1988/FreeDi/wiki/Flashing-the-toolhead-%E2%80%90-Q1-Pro
 https://github.com/Phil1988/FreeDi/wiki/Flashing-the-toolhead-%E2%80%90-Plus4
