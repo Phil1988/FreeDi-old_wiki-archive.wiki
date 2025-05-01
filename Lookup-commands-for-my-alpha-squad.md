@@ -1,8 +1,8 @@
 This is for you to lookup common commands for testing :)
 
 
-Starting FreeDi manually with debug option:
-This is of **high value** when you find an issue/bug - so I can find it more easily.
+Starting FreeDi manually with debug option:<br>
+This is of **high value** when you find an issue/bug - so I can find it more easily.<br>
 To make this work, the FreeDi.service must be stoped first (see below hot to):
 ```
 cd ~/FreeDi/FreeDiLCD && sudo ~/klippy-env/bin/python3 start.py -debug
