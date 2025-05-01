@@ -26,7 +26,8 @@ sudo systemctl disable FreeDi.service
 sudo systemctl daemon-reload
 ```
 
-Check/stop/start/restart the service:```
+Check/stop/start/restart the service:
+```
 sudo systemctl status FreeDi.service
 sudo systemctl stop FreeDi.service
 sudo systemctl start FreeDi.service
