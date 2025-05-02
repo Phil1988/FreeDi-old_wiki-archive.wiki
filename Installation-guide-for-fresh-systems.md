@@ -304,7 +304,15 @@ cd ~/klipper
 make menuconfig
 ````
 set it according to this:<br/>
-![image](https://github.com/user-attachments/assets/142b1897-958f-4ccd-9d8c-c791de0ca6e2)<br/>
+
+| Klipper Version    | Screenshot |
+|--------------------|------------|
+| v0.12.0-289 | ![image](https://github.com/user-attachments/assets/142b1897-958f-4ccd-9d8c-c791de0ca6e2) |
+| v0.13.0-69 | ![image](https://github.com/user-attachments/assets/c84736c7-e001-47bc-b39e-da6f12cd0d03) |
+
+<br/>
+
+
 save with q<br/>
 <br/>
 Run:
