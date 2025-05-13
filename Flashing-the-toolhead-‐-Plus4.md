@@ -22,6 +22,7 @@ make -j4
 
 Flashing katapult:
 ```
+sudo service klipper stop
 sudo apt install stlink-tools
 st-flash write out/katapult.bin 0x8000000
 or
@@ -47,6 +48,7 @@ make -j4
 
 Flash Klipper:
 ```
+sudo service klipper stop
 python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/klipper/out/klipper.bin
 or
 python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-289/Toolhead_Plus4_klipper.bin
