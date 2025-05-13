@@ -35,6 +35,10 @@ cd ~/klipper
 make menuconfig
 ```
 ![image](https://github.com/user-attachments/assets/70ae5dd5-d04b-46df-910b-2a801232439a)
+
+Klipper 0.13.0-110
+![image](https://github.com/user-attachments/assets/0754dd9d-2a3e-49cd-ba3a-8f894565d2a1)
+
 ```
 make clean
 make -j4
