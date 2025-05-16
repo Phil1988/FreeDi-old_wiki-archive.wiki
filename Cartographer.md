@@ -1,4 +1,4 @@
- - Thanks a lot and all credits to @git4tomd - 
+ ~ Thanks a lot and all credits to @git4tomd ~
 
 ## Warning
 You must be running FreeDi to use this guide.<br>
