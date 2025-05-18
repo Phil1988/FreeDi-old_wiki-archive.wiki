@@ -10,7 +10,7 @@ The time has come to take the needed hardware:
 
 
 
-Make sure to turn your printer off to avoid causing a short. <br>
+Make sure your printer is turned off to avoid causing a short. <br>
 Remove the backcover of the toolhead by sliding it up. <br>
 Make 4 long wires by stacking two of each jumper cables. <br>
 <br>
@@ -39,13 +39,17 @@ This way we have a temporary secure connection to the toolhead daughter board.<b
 
 ![image](https://github.com/user-attachments/assets/9dd7a6e7-cc6e-4894-b345-032542c1b95d)
 
-Make sure your ST-Link V2 is not connected and start the printer (if the ST-Link is connected, it wont boot).<br>
-Wait 30 seconds for the system to finish booting and then attach the ST-Link V2 to the top USB port:
+Make sure your ST-Link V2 is **not connected** to the printers USB port before you proceed with the main guide (if the ST-Link is connected, it wont boot).<br>
 
+When the guide asks you to start the printer, wait ~30 seconds for the system to finish booting and then attach the ST-Link V2 to the top USB port.<br>
+It should look something like this:<br>
 ![image](https://github.com/user-attachments/assets/f5f4c067-42c2-4b67-b625-1dec3ccfdbf4)
 
-Now proceed with the rest of the installation guide.<br>
+Proceed with the rest of the installation guide.<br>
 The wizzard will flash the the katapult bootloader (so you wont need the ST-Link any more in the future) and then the appropiate klipper firmware 😎<br>
 This guy is a true magician ✨🧙✨
+
+Now you can jump back to the installation guide:
+https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-First-steps#turn-the-printer-on
 
 
