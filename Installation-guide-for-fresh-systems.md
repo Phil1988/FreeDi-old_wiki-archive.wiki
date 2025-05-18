@@ -170,7 +170,7 @@ Make sure you get the version matching your Klipper.<br>
 You will see a Toolhead_RP2040.uf2 for the toolhead and a X_4.bin for the mainboard MCU:<br>
 ![image](https://github.com/user-attachments/assets/20176cb6-4e01-4af9-99d2-60b75683827a)
 <br>
-Please klick on the file names and download them as "raw file":<br>
+Please click on the file names and download them as "raw file":<br>
 ![image](https://github.com/user-attachments/assets/933b3dca-dfe6-4a3d-9aee-694e8a4dcdcb)
 <br/>
 Use a sftp client (eg. WinSCP) and uploaad the Toolhead_RP2040.uf2 to ~/FreeDi.<br>
