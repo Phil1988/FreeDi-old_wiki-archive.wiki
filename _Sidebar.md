@@ -4,7 +4,7 @@
 ## Video guide
   * [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
   * [Additional Video Guide for the X‐Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
-## Installation guide
+## Installation guide for FreeDi v1.XX
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
   * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
@@ -37,6 +37,21 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
+## Installation guide for FreeDi v2.XX
+  * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
+  * [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
+  * [Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
+    ### Tour #1:
+  * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
+
+    ### Tour #2:
+  * Step 1:[Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
+  * Step 2:[Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
+  * Step 3:[Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
+
+  * Choose one:
+    * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+    * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
 ## Archived Firmware Instructions
   * For Firmwares <= 1.03
     * [Installation guide for fresh systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems-(for-firmwares-up-to-v1.03))
