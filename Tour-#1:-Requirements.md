@@ -46,6 +46,7 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 ### Plus4 only
 * ST-Link V2 programmer
 * 8 (15cm) female to male Dupont jumper cable (or any combination that lets you build a ~30cm female to male contact wire) 
+* One zip tie
 
 
 ---
