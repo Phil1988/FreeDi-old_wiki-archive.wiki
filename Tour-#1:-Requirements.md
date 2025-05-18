@@ -39,6 +39,15 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
     </p>
 <br>
 
+### Q1 Pro only
+* One USB breakout cable
+* 4 male to male Dupont jumper cable
+
+### Plus4 only
+* ST-Link V2 programmer
+* 8 (15cm) female to male Dupont jumper cable (or any combination that lets you build a ~30cm female to male contact wire) 
+
+
 ---
 
 ## Software Requirements
