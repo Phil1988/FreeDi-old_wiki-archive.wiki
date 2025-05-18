@@ -65,24 +65,24 @@ They are named „**X_4.bin**“ for the X3-series (X-Smart3, X-Plus3, X-Max3) a
   You can verify that the firmware was successfully flashed, if the file on the microSD card has been renamed from **X_4.bin** to **X_4.CUR**.
 
 # Flashing the operating system (OS) image:
+### Preparation:
 1. Simply download the image file for your needs.<br/>
 You can find the full image at the [releases section](https://github.com/Phil1988/FreeDi/releases/).<br>
 Search for a *.rar file, download it and unpack it (you will get an *.img file).<br>
 2. Flash the *.img file to your EMMC card or an USB flash drive (eg. by using Win32DiskImager, balenaEtcher or a similar tool).
 3. Insert the EMMC/USB drive to your printer.
 
-### Q1 Pro users:
+### Mandatory side quest for Q1 Pro users:
 Please prepare your toolhead before proceeding like in this guide:
 
-
-### Plus4 users:
+### Mandatory side quest for Plus4 users:
 Please prepare your toolhead before proceeding like in this guide:
 https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4)
 
-
-4. Turn on the printer. It will boot the new operating system with all the software and configs I prepared.<br>
+### Turn the printer on:
+1. Turn on the printer. It will boot the new operating system with all the software and configs I prepared.<br>
   Additionally (if this is the first start with the microSD inserted) the mainboard STM32F402 MCU will be flashed with the precompiled klipper I provided.<br/>
-4. Done.<br/>
+2. Done.<br/>
 
 The whole operating system with the required software is now on your printer.<br>
 
