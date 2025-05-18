@@ -6,8 +6,6 @@ This section provides the necessary hardware, software, and information to conve
 
 ## Hardware Requirements
 
-
-
 ### 1. Storage for the Operating System (OS) and Software
    You have several options:
 
@@ -18,23 +16,14 @@ This section provides the necessary hardware, software, and information to conve
      ![image](https://github.com/user-attachments/assets/4f3be103-775f-4581-8315-b00d71ca52a1)
 
    - **Option C:** Use a standard USB flash drive.
-<br> Attention! This is currently under review, as its not working for every user, see [FreeDi not booting from USB stick](https://github.com/Phil1988/FreeDi/issues/41)
+<br> Attention! This is not working for every user, see [FreeDi not booting from USB stick](https://github.com/Phil1988/FreeDi/issues/41)
+<br> The reason is the preinstalled uboot on the systems EMMC. Some are open for this and later Qidi systems seems to be closed.
 <br> While slower than an EMMC, it is a simpler option for getting your hands on this project because you might have a spare one already.
      <br>*Recommendation:* For long-term use, an EMMC flash drive is advised.
 
-   - **Optional:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB).
+   - **Optional but recommended:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB). If you buy a 32GB EMMC directly from Qidi, they will ship a free EMMC reader (see the one listed in "Option A").
 
-### 2. Wired connection
-
-Unfortunately your printer needs to have a (wired) ethernet connection during the first installation process.
-After flashing the OS, the WiFi dongle loses your WiFi login data and you will not be able to connect to it wirelessly.
-
-
-When the installation / first configuration is completed, you can use WiFi with no issues.
-With the latest firmware (>=v1.20) there are even Moonraker update manager based OTA updates available :)
-
-
-### 3. (Optional) MicroSD Card
+### 2. MicroSD Card
 Only needed for for FreeDi v1.30 and lower.<br>
 For FreeDi v1.40 and later, the "klipper auto flasher" (KAF) can be used to flash the MCU on the mainboard via software.
 
@@ -67,7 +56,8 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 
 ## Required Information
 
-- **Printer IP Address:** You'll need the IP address of your printer to connect via SSH.
+- **Printer IP Address:** You'll need the IP address of your printer to connect via SSH. <br>
+  Note: The IP address will change once you flashed the EMMC as its a OS and regognized as a new device
 - **Default Login Credentials:**
    - **User:** `mks`
    - **Password:** `makerbase`
