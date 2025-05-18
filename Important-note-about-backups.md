@@ -1,4 +1,4 @@
-There is a lot of hardware variation in the x3-series printers.<br>
+There is a lot of hardware variation in the X3-series, Q1 Pro and Plus4 printers.<br>
 It is almost impossible to give a complete matching config for your unique hardware combination.<br>
 
 **This is why you need to make a backup of your exact system first, so you can always get the necessary information for your system.<br>**
