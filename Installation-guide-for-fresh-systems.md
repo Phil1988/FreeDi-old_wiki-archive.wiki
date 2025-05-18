@@ -179,7 +179,7 @@ Save the X_4.bin somewhere on your computer. You will need it in the next step t
 
 ## Flashing the Mainboard MCU:
 1. Format a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized SD-cards will work if you create a partition not larger then 32GB).
-2. Copy the „X_4.bin“ file to this SD-card.
+2. Copy the „X_4.bin“ file to your SD-card.
 3. Eject the microSD card from your computer.
 4. Shut down your printer and wait at least 30sec.
 5. Put the microSD card into the SD card slot of the printers mainboard.
