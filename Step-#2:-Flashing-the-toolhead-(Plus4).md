@@ -5,7 +5,7 @@ By following this process you **will not** need to take the toolhead apart and s
 
 The time has come to take the needed hardware:
 * ST-Link V2 programmer <br>
-* 8 (15cm) female to male Dupont jumper cable (or any combination that lets you build a ~30cm female to male contact wire) 
+* 8 (15cm) female to male Dupont jumper cables (or any combination that lets you build a ~30cm female to male contact wire) 
 * One cable tie
 
 
