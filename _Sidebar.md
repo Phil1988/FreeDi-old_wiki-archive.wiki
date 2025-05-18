@@ -43,6 +43,7 @@
 * [Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
   ### Tour #1:
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
+  * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-First-steps#turn-the-printer-on)
   ### Tour #2:
   * Step 1:[Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
   * Step 2:[Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
