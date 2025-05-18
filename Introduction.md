@@ -10,8 +10,8 @@ The official Qidi OS is not suitable for this, as it includes software that inte
 
 ### Choose Your Way
 There are two options depending on the current state of your system:<br>
-** Installation Tour #1: You have a complete stock system or want to start fresh (recommended).**<br>
-** Installation Tour #2: You have already installed a custom OS and only want to add FreeDi to get the Display funtionality** 
+**Installation Tour #1: You have a complete stock system or want to start fresh (recommended).** <br>
+**Installation Tour #2: You have already installed a custom OS and only want to add FreeDi to get the Display funtionality** 
 
 **Note:** **Tour #2** is really intended for **advanced users only** who have already installed a clean OS and understood the process (e.g., following my [FreeQIDI guide](https://github.com/Phil1988/FreeQIDI)). It will only add my software in combination with my display firmware.
 
