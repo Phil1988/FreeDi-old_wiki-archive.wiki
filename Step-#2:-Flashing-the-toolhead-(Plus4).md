@@ -1,19 +1,24 @@
+### We will now prepare everything to flash your toolhead MCU.
+
+By following this process you **will not** need to take the toolhead apart and solder pins to the toolhead daughter-board. <br>
+(Qidi calls it "Adapter Plate").<br>
+
 The time has come to take the needed hardware:
 * ST-Link V2 programmer <br>
 * 8 (15cm) female to male Dupont jumper cable (or any combination that lets you build a ~30cm female to male contact wire) 
 * One cable tie
 
-By following this process you wont need to take the toolhead apart and solder pins to the toolhead daughter-board (Qidi calls it "Adapter board").
 
-Make sure to turn your printer off to avoid causing a short.
-Remove the backcover of the toolhead by sliding it up.
-Make 4 long wires by stacking two of each jumper cables.
 
-In my case I connected these to the ST-Link V2 prgrammer:
-Black -> GND
-Green -> SWDIO
-White -> SWCLK
-Yello -> RST
+Make sure to turn your printer off to avoid causing a short. <br>
+Remove the backcover of the toolhead by sliding it up. <br>
+Make 4 long wires by stacking two of each jumper cables. <br>
+<br>
+In my case I connected these to the ST-Link V2 prgrammer: <br>
+**Black -> GND** <br>
+**Green -> SWDIO** <br>
+**White -> SWCLK** <br>
+**Yello -> RST** <br>
 
 Please attach your wires accordingly and double check that.
 
@@ -34,12 +39,13 @@ This way we have a temporary secure connection to the toolhead daughter board.<b
 
 ![image](https://github.com/user-attachments/assets/9dd7a6e7-cc6e-4894-b345-032542c1b95d)
 
-Make sure your ST-Link V2 is not connected and start the printer (if the ST-Link is connected, it wont boot).
+Make sure your ST-Link V2 is not connected and start the printer (if the ST-Link is connected, it wont boot).<br>
 Wait 30 seconds for the system to finish booting and then attach the ST-Link V2 to the top USB port:
+
 ![image](https://github.com/user-attachments/assets/f5f4c067-42c2-4b67-b625-1dec3ccfdbf4)
 
-Now proceed with the rest of the installation guide.
-The wizzard will flash the the katapult bootloader (so you wont need the ST-Link any more in the future) and then the appropiate klipper firmware :)
+Now proceed with the rest of the installation guide.<br>
+The wizzard will flash the the katapult bootloader (so you wont need the ST-Link any more in the future) and then the appropiate klipper firmware 😎<br>
 This guy is a true magician ✨🧙✨
 
 
