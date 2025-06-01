@@ -1,3 +1,9 @@
+## This process is not for the beta. For now, you need to follow Tour #1.
+This guide can be used as soon as the stable is out.
+If you want to use your open system (eg. because your followed FreeQIDI, billkenneys guide or OpenQ1) you can get in touch with me.
+
+---
+
 This is a step by step guide how to enable the stock screen if you already have an open armbian system.<br/>
 If you are interested, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/><br> 
 If you have a stock Qidi operating system or dont know what I am even talking about, please head over to the: [Tour #1](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)<br> 
