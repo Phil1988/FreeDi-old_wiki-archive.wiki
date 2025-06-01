@@ -1,12 +1,8 @@
 # Who's this guide for?<br/>
 
 This guide is for users who:
-* Have a stock printer with stock software or
-* Dont have an open armbian system with mainline klipper or
-* Want to start with a fresh system to make it from scratch
+* Want to test the latest beta release of FreeDi v2.00
 
-If you followed my guide for an open armbian system with mainline klipper ([FreeQIDI](https://github.com/Phil1988/FreeQIDI)) already, <br>
-and you just want to add the screen functionality, please head over to my [Installation guide for open systems](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements).
 <br>
 ### **Before we begin, a kind note:**  
 **If you arrived here via a direct link from another website/social media,**  
