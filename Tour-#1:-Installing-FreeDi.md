@@ -34,9 +34,6 @@ To understand what is included in my image, here is the list, what it is based o
 * Everything you need for input shaping and of course the touch screen functionality.
 * no klippain-shaketune or other advanced things.
 
-This makes it: <br/>
-![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
-On a 8GB EMMC.
 
 # Flashing klipper
 We first need to install a mainline (untouched and official) klipper. <br>
