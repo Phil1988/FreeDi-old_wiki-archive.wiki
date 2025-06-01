@@ -73,9 +73,9 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 
 ---
 
-## Required Information
+## Usefull Information
 
-- **Printer IP Address:** You'll need the IP address of your printer to connect via SSH. <br>
+- **Printer IP Address**<br>
   Note: The IP address will change once you flashed the EMMC as its a OS and regognized as a new device
 - **Default Login Credentials:**
    - **User:** `mks`
