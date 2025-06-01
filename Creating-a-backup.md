@@ -36,6 +36,8 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 5. Open an imager software like Win32DiskImager and backup the entire EMMC by creating an *.img file:
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
-## Next:
-[Way B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems) (recommended)<br>
-[Way A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
+## Next Chapter:
+
+[Installation Tour #1: You have a stock system or want to start fresh (recommended)](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
+OR
+[Installation Tour #2: You have already installed a custom OS and only want to add FreeDi to get the Display funtionality](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
