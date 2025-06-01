@@ -22,4 +22,5 @@ Please follow the **complete guide** step by step!<br>
 If you encounter any issues, it's likely that you missed a step or didn't fully understand what was meant to be done.<br>
 In that case, feel free to open a [Help] issue, as skipping steps could lead to more problems.
 
-Please read the next chapter: [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
+## Next Chapter:
+[Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
