@@ -31,9 +31,6 @@ This section provides the necessary hardware, software, and information to conve
    - **Optional but recommended:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB). If you buy a 32GB EMMC directly from Qidi, they will ship a free EMMC reader (see the one listed in "Option A").
 
 ### 2. MicroSD Card
-Only needed for for FreeDi v1.30 and lower.<br>
-For FreeDi v1.40 and later, the "klipper auto flasher" (KAF) can be used to flash the MCU on the mainboard via software.
-
    - **Format:** FAT32
    - **Storage:** Minimum 16MB; maximum 32GB.
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
