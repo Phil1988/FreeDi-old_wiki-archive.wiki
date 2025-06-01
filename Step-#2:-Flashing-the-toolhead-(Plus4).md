@@ -49,7 +49,7 @@ Proceed with the rest of the installation guide.<br>
 The wizzard will flash the the katapult bootloader (so you wont need the ST-Link any more in the future) and then the appropiate klipper firmware 😎<br>
 This guy is a true magician ✨🧙✨
 
-Now you can jump back to the installation guide:
-https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-First-steps#turn-the-printer-on
+Now you can jump back to the installation guide:<br>
+https://github.com/Phil1988/FreeDi/wiki/Tour-%231%3A-Installing-FreeDi
 
 
