@@ -235,3 +235,6 @@ gcode:
 
 At this point, klipper/mainsail should not give you any errors in the WebUI.<br>
 If you see any, fix them please ;) <br>
+
+## Next Chapter:
+[Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
