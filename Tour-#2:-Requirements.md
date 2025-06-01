@@ -1,4 +1,4 @@
-# This process is not for the beta. For now, you need to follow Tour #1.
+## This process is not for the beta. For now, you need to follow Tour #1.
 
 This section provides the necessary hardware, software, and information to convert the supported printers into a FreeDi printer.<br>
 <br>
