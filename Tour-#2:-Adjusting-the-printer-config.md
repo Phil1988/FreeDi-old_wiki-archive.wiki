@@ -1,6 +1,6 @@
 This is a step by step guide how to enable the stock screen if you already have an open armbian system.<br/>
 If you are interested, I have a [guide](https://github.com/Phil1988/FreeQIDI) how to do that on your own.<br/><br> 
-If you have a stock Qidi operating system or dont know what I am even talking about, please head over to the: Tour #1<br> 
+If you have a stock Qidi operating system or dont know what I am even talking about, please head over to the: [Tour #1](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)<br> 
 
 ## #1: Prepare your printer configuration:
 We need to change your printer.cfg a bit, so that the screen software can find the right parameters from the moonraker API.<br>
@@ -15,7 +15,13 @@ Make sure you have these sections (or rename existing) and they are correctly co
 [fan_generic sidefan]        (only for X-Plus3, X-Max3 and Plus4 owners)
 [fan_generic filterfan]
 [output_pin caselight]
+
+For the X3-series:
 [filament_switch_sensor filament]
+
+For the Q1 Pro and Plus4:
+[filament_switch_sensor filament_tangle_sensor]
+[hall_filament_width_sensor]
 ```
 I want to make this clear: **The naming must match**.<br>
 A common issue is that the filament sensor is still named "fila" instead of the new naming "filament".<br>
