@@ -4,6 +4,7 @@ This guide is for users who:
 * Want to test the latest beta release of FreeDi v2.00
 
 <br>
+
 ### **Before we begin, a kind note:**  
 **If you arrived here via a direct link from another website/social media,**  
 **please be aware that this is just a part of the full guide.**  
