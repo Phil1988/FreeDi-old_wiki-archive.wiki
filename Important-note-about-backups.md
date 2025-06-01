@@ -39,5 +39,7 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
   </tr>
 </table>
 
-## Next:
-[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
+## Next Chapter:
+[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
+
+<br><br>
