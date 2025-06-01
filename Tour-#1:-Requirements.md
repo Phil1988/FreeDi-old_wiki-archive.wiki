@@ -72,5 +72,5 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
    - **User:** `mks`
    - **Password:** `makerbase`
 
-## Next:
-[Why a backup is important!](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
+## Next Chapter:
+[Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
