@@ -22,7 +22,6 @@ Its a fresh and clean system to make it as simple for you as I can.
 # Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
 * Armbian bookworm 25.02.0 with kernel 6.5.65
-Installed is:
 * kiauh v6
 * Klipper v0.13.0-110
 * Moonraker v0.9.3
@@ -33,7 +32,7 @@ Installed is:
 * Preinstalled and configured packages/background software/requirements (eg. getting ttyS2 working)
 * Preinstalled wifi drivers for all wifi modules Qidi ships these printers
 * Everything you need for input shaping and of course the touch screen functionality.
-* no klippain-shaketune or other things. Simply a stock basis for everyone.
+* no klippain-shaketune or other advanced things.
 
 This makes it: <br/>
 ![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
