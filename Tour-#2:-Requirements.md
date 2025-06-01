@@ -1,13 +1,18 @@
 
 
-This section provides the necessary hardware, software, and information to convert your stock X-3 series printer into a FreeDi printer.
+This section provides the necessary hardware, software, and information to convert the supported printers into a FreeDi printer.<br>
+<br>
+**Supported printers:**
+* X-Smart3
+* X-Plus3
+* X-Max3
+* Q1 Pro
+* Plus4
 
 ---
 
 ## Hardware Requirements
 ### MicroSD Card
-Only needed for for FreeDi v1.30 and lower.<br>
-For FreeDi v1.40 and later, the "klipper auto flasher" (KAF) can be used to flash the MCU on the mainboard via software.
 
    - **Format:** FAT32
    - **Storage:** Minimum 16MB; maximum 32GB.
@@ -33,13 +38,13 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 
 ---
 
-## Required Information
+## Usefull Information
 
-- **Printer IP Address:** You'll need the IP address of your printer to connect via SSH. <br>
+- **Printer IP Address**<br>
   Note: The IP address will change once you flashed the EMMC as its a OS and regognized as a new device
 - **Default Login Credentials:**
    - **User:** `mks`
    - **Password:** `makerbase`
 
 ## Next:
-[Why a backup is important!](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
+[Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
