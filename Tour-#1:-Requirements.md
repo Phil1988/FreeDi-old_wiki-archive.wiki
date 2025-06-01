@@ -1,6 +1,13 @@
 
 
-This section provides the necessary hardware, software, and information to convert your stock X-3 series printer into a FreeDi printer.
+This section provides the necessary hardware, software, and information to convert the supported printers into a FreeDi printer.<br>
+<br>
+**Supported printers:**
+* X-Smart3
+* X-Plus3
+* X-Max3
+* Q1 Pro
+* Plus4
 
 ---
 
