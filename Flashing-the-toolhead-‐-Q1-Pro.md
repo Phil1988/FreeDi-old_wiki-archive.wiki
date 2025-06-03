@@ -36,7 +36,7 @@ make menuconfig
 ```
 ![image](https://github.com/user-attachments/assets/a663ed0b-d906-4386-b179-bdb06b112930)
 
-Klipper 0.13.0-110
+Klipper 0.13.0-110<br>
 ![image](https://github.com/user-attachments/assets/c2073816-1923-4c05-b2f2-d278e677c9b2)
 
 
