@@ -19,6 +19,8 @@ In my case I connected these to the ST-Link V2 prgrammer: <br>
 **Green -> SWDIO** <br>
 **White -> SWCLK** <br>
 **Yello -> RST** <br>
+![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865)
+
 
 Please attach your wires accordingly and double check that.
 
