@@ -21,6 +21,10 @@ make -j4
 ```
 
 Flashing katapult:
+To enter bootloader mode, follow these steps:
+1. Press and hold the „boot“ button on your toolhead board.
+2. Press and release the „reset“ button.
+3. Release the „boot“ button.
 ```
 sudo apt install stlink-tools
 sudo cp ~/katapult/out/katapult.uf2 /dev/sda1
