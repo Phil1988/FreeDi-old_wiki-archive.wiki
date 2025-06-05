@@ -47,6 +47,8 @@ make -j4
 
 
 Flash Klipper:
+Double tap the reset button to request katapult to enter bootloader mode.
+Then:
 ```
 sudo service klipper stop
 python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/klipper/out/klipper.bin
