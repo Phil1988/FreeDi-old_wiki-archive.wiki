@@ -15,10 +15,10 @@ Remove the backcover of the toolhead by sliding it up. <br>
 Make 4 long wires by stacking two of each jumper cables. <br>
 <br>
 In my case I connected these to the ST-Link V2 prgrammer: <br>
-**Black -> GND** <br>
+**Black -> GND** (not mandatory but recommended) <br> 
 **Green -> SWDIO** <br>
 **White -> SWCLK** <br>
-**Yello -> RST** <br>
+**Yello -> RST** (not mandatory but recommended) <br>
 ![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865)
 
 
