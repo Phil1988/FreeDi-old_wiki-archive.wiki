@@ -22,9 +22,9 @@ In my case I connected these to the ST-Link V2 prgrammer: <br>
 ![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865)
 
 
-Please attach your wires accordingly and double check that.
+Please attach your wires accordingly and double check it.
 
-Locate the Serial pins on your toolhead board and carefully bend other cables away if they are in the way:
+Locate the serial pins on your toolhead board and carefully bend other cables away if they are in the way:
 ![image](https://github.com/user-attachments/assets/15e125d0-f369-4a64-8788-7b03e384572e)
 
 Attach the male jumper pins like this:
