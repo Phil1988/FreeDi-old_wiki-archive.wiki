@@ -61,6 +61,7 @@ Your operating system and screen are now set up.<br>
 Next, we need to ensure that the subsystems (mainboard MCU and toolhead) are running the same Klipper version and adjust the configuration to match your specific hardware.<br>
 
 Open the Mainsail UI of your printer with a browser by entering the printer's IP address.<br>
+Note, that your printer will likely get a **new IP address**, as you are now having a new OS and your router will recognize it as a new device.<br>
 Don't use the modified port (10088) that you might know from the stock machine. <br>
 Then go to the "MACHINE" section:<br>
 ![image](https://github.com/user-attachments/assets/52c259ee-a369-45b1-b959-2c339ed4745f)
