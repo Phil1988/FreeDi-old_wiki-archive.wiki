@@ -44,8 +44,9 @@
   ### Tour #1:
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
   * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
-  * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
   * Q1 Pro only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))
+  * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
+
   ### Tour #2:
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
   * Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
