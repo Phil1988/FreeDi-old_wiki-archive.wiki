@@ -23,34 +23,35 @@ The time has come to take the needed hardware:
     </tr>
 </table>
 
-1. Make sure your printer is turned off to avoid causing a short. <br>
-2. Remove any attached USB drives/thumb sticks from your printer.
-3. Remove the back cover of your toolhead, by removing the 4 screws <br>
+1. **Make sure your printer is turned off to avoid causing a short.** <br>
+2. **Remove any attached USB drives/thumb sticks from your printer.**
+3. **Remove the back cover of your toolhead, by removing the 4 screws.** <br>
   ![image](https://github.com/user-attachments/assets/50f6ab04-d56e-47c8-800d-f8e670e6df2d) <br>
   When the back cover is removed, you will found the toolhead board which looks similar to this: <br>
   ![image](https://github.com/user-attachments/assets/1a9d7e70-e3f0-4088-a9bd-d73564016c13) <br>
 
-3. Find the serial pins of your toolhead board in this area: <br>
+3. **Find the serial pins of your toolhead board.** <br>
   ![image](https://github.com/user-attachments/assets/a3ba31d1-8101-4bf6-899d-55b03f6c6e7e)
 
-  Take your USB breakout and attach the male jumper connectors to the serial pins.
+4. **Take your USB breakout and attach the male jumper connectors to the serial pins.**<br>
   The wire pinout will be like this:<br>
-  ![image](https://github.com/user-attachments/assets/1b6f6e52-24db-4d8e-9547-b17f5db77077)
+  ![image](https://github.com/user-attachments/assets/b9a85471-3ef4-422a-a7ed-3b46ed914e18) <br>
+
   **Red -> 5V** (not mandatory but recommended) <br> 
   **Black -> GND** (not mandatory but recommended) <br>
   **Green -> D+** <br>
-  **White -> Di** <br>
+  **White -> D-** <br>
 
   When attached, it should look similar to this: <br>
   ![image](https://github.com/user-attachments/assets/834b6165-f079-45d8-bfcc-61b22a0455ee)
 
-4. Since the cables are currently only loosely connected, take the cable tie and attach them to the upper wires with slight tension.<br>
+5. Since the cables are currently only loosely connected, take the cable tie and attach them to the upper wires with slight tension.<br>
   ![image](https://github.com/user-attachments/assets/0fdce9cf-d961-462d-bf28-85b405c49f82)
 
   Make sure that each individual cable is under slight (!) tension.<br>
   This way we have a temporary secure connection to the toolhead daughter board.<br>
 
-5. 
+6. Attach the other end of the USB breakout cable to your printers USB port.
 
 Proceed with the rest of the installation guide.<br>
 The wizard will flash the the katapult bootloader (so you wont need the USB breakout any more in the future) and then the appropiate klipper firmware 😎<br>
