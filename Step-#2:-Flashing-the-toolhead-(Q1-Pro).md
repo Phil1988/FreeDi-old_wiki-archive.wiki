@@ -36,19 +36,16 @@ The time has come to take the needed hardware:
 4. **Take your USB breakout and attach the male jumper connectors to the serial pins.**<br>
   The wire pinout will be like this:<br>
   ![image](https://github.com/user-attachments/assets/b9a85471-3ef4-422a-a7ed-3b46ed914e18) <br>
-
   **Red -> 5V** (not mandatory but recommended) <br> 
   **Black -> GND** (not mandatory but recommended) <br>
   **Green -> D+** <br>
-  **White -> D-** <br>
-
+  **White -> D-** <br><br>
   When attached, it should look similar to this: <br>
   ![image](https://github.com/user-attachments/assets/834b6165-f079-45d8-bfcc-61b22a0455ee)
 
 5. Since the cables are currently only loosely connected, take the cable tie and attach them to the upper wires with slight tension.<br>
-  ![image](https://github.com/user-attachments/assets/0fdce9cf-d961-462d-bf28-85b405c49f82)
-
-  Make sure that each individual cable is under slight (!) tension.<br>
+  ![image](https://github.com/user-attachments/assets/0fdce9cf-d961-462d-bf28-85b405c49f82) <br>
+  Double check and make sure that each individual cable is under slight (!) tension.<br>
   This way we have a temporary secure connection to the toolhead daughter board.<br>
 
 6. Attach the other end of the USB breakout cable to your printers USB port.
