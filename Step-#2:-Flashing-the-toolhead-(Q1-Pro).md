@@ -33,7 +33,7 @@ The time has come to take the needed hardware:
 3. **Find the serial pins of your toolhead board.** <br>
   ![image](https://github.com/user-attachments/assets/a3ba31d1-8101-4bf6-899d-55b03f6c6e7e)
 
-4. **Take your USB breakout and attach the male jumper connectors to the serial pins.**<br>
+4. **Take your USB breakout cable and attach the male jumper connectors to the serial pins.**<br>
   The wire pinout will be like this:<br>
   ![image](https://github.com/user-attachments/assets/b9a85471-3ef4-422a-a7ed-3b46ed914e18) <br>
   **Red -> 5V** (not mandatory but recommended) <br> 
