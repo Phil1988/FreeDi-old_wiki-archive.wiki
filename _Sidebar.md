@@ -26,6 +26,8 @@
 * [Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)
 * [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
 * [Changing the system time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
+## Addons / Extensions
+* [Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
 ## **Issues? Need help? (under construction)**
 * [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
@@ -41,13 +43,13 @@
 * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
 * [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
 * [Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
-  ### Tour #1:
+  ### Tour #1: Fresh installations
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
   * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
   * Q1 Pro only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))
   * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
 
-  ### Tour #2:
+  ### Tour #2: For open system users (advanced)
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
   * Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
   * Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
