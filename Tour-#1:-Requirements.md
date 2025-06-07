@@ -44,18 +44,52 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 <br>
 
 ### Q1 Pro only
-* One USB breakout cable like this:<br>
-  ![image](https://github.com/user-attachments/assets/27c2fecb-9757-4afc-a297-d4c81572ca1f)
 
-* 4 male to male Dupont jumper cable
-* A cable tie
+
+
+<table>
+    <tr>
+        <td>Additional requered hardware</td>
+        <td>Image</td>
+    </tr>
+    <tr>
+        <td>USB breakout cable</td>
+        <td><img src="https://github.com/user-attachments/assets/82232ac5-9e77-4577-b439-0efc02e4ad47" alt="USB Breakout Cable"></td>
+    </tr>
+    <tr>
+        <td>USB breakout cable and male jumper wires</td>
+        <td><img src="https://github.com/user-attachments/assets/74254717-f968-44a8-83ed-c621af713db4" alt="USB Breakout and Jumper Wires"></td>
+    </tr>
+    <tr>
+        <td>A Cable tie</td>
+        <td><img src="https://github.com/user-attachments/assets/592d7c43-9eaa-4823-b355-977059127764" alt="Cable tie"></td>
+    </tr>
+</table>
+
+                                                           
 
 ### Plus4 only
-* ST-Link V2 programmer like this:<br>
-  ![image](https://github.com/user-attachments/assets/ac15c4ce-e18c-44f3-86f7-7026e4f0acc9)
+<table>
+    <tr>
+        <td>Additional requered hardware</td>
+        <td>Image</td>
+    </tr>
+    <tr>
+        <td>ST-Link V2 programmer</td>
+        <td><img src="https://github.com/user-attachments/assets/0e2a2281-11c9-4b99-8eac-3945f1a3aaf5" alt="USB Breakout Cable"></td>
+    </tr>
+    <tr>
+        <td>8 pieces male to female jumper wires (20cm) </td>
+        <td><img src="https://github.com/user-attachments/assets/f11caa69-4e92-4db4-8938-d856b8c3b867" alt="Jumper Wires"></td>
+    </tr>
+    <tr>
+        <td>A Cable tie</td>
+        <td><img src="https://github.com/user-attachments/assets/592d7c43-9eaa-4823-b355-977059127764" alt="Cable tie"></td>
+    </tr>
+</table>
+![image](https://github.com/user-attachments/assets/c1965453-7af0-41af-8b92-f51534eb18bd)
 
-* 8 (15cm) female to male Dupont jumper cable (or any combination that lets you build a ~30cm female to male contact wire) 
-* A cable tie
+
 
 
 ---
