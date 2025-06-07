@@ -10,36 +10,32 @@ The time has come to take the needed hardware:
 
 
 
-Make sure your printer is turned off to avoid causing a short. <br>
-Remove the backcover of the toolhead by sliding it up. <br>
-Make 4 long wires by stacking two of each jumper cables. <br>
-<br>
-In my case I connected these to the ST-Link V2 prgrammer: <br>
-**Black -> GND** (not mandatory but recommended) <br> 
-**Green -> SWDIO** <br>
-**White -> SWCLK** <br>
-**Yello -> RST** (not mandatory but recommended) <br>
-![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865)
+1. Make sure your printer is turned off to avoid causing a short. <br>
+2. Remove the backcover of the toolhead by sliding it up. <br>
+3. Make 4 long wires by stacking two of each jumper cables. <br><br>
+  In my case I connected these to the ST-Link V2 prgrammer: <br>
+  **Black -> GND** (not mandatory but recommended) <br> 
+  **Green -> SWDIO** <br>
+  **White -> SWCLK** <br>
+  **Yello -> RST** (not mandatory but recommended) <br>
+  ![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865) <br>
+  Please attach your wires accordingly and double check it.<br>
 
+4. Locate the serial pins on your toolhead board and carefully bend other cables away if they are in the way:
+  ![image](https://github.com/user-attachments/assets/15e125d0-f369-4a64-8788-7b03e384572e)
 
-Please attach your wires accordingly and double check it.
+5. Attach the male jumper pins like this: <br>
 
-Locate the serial pins on your toolhead board and carefully bend other cables away if they are in the way:
-![image](https://github.com/user-attachments/assets/15e125d0-f369-4a64-8788-7b03e384572e)
+  | Pin 5: Yellow -> RST       | Pin 3: White -> SWCLK | Pin 1: Green -> SWDIO |
+  |-----------------------------|-----------------------|------------------------|
+  | **Pin 6: Black -> GND**        | Pin 4: empty          | Pin 2: empty           |
 
-Attach the male jumper pins like this:
+  ![image](https://github.com/user-attachments/assets/f559350a-3960-4f91-9024-57dd254ab6bd)
 
-| Pin 5: Yellow -> RST       | Pin 3: White -> SWCLK | Pin 1: Green -> SWDIO |
-|-----------------------------|-----------------------|------------------------|
-| **Pin 6: Black -> GND**        | Pin 4: empty          | Pin 2: empty           |
-
-![image](https://github.com/user-attachments/assets/f559350a-3960-4f91-9024-57dd254ab6bd)
-
-Since the cables are currently only loosely connected, take the cable tie and attach them to the side of the toolhead housing with slight tension.<br>
-Make sure that each individual cable is under slight (!) tension.<br>
-This way we have a temporary secure connection to the toolhead daughter board.<br>
-
-![image](https://github.com/user-attachments/assets/9dd7a6e7-cc6e-4894-b345-032542c1b95d)
+6. Since the cables are currently only loosely connected, take the cable tie and attach them to the side of the toolhead housing with slight tension.<br>
+  Make sure that each individual cable is under slight (!) tension.<br>
+  This way we have a temporary secure connection to the toolhead daughter board.<br>
+  ![image](https://github.com/user-attachments/assets/9dd7a6e7-cc6e-4894-b345-032542c1b95d)
 
 Make sure your ST-Link V2 is **not connected** to the printers USB port before you proceed with the main guide (if the ST-Link is connected, it wont boot).<br>
 
