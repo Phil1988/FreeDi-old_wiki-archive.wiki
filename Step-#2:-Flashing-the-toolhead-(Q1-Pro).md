@@ -41,7 +41,7 @@ The time has come to take the needed hardware:
   **Green -> D+** <br>
   **White -> D-** <br><br>
   When attached, it should look similar to this: <br>
-  ![image](https://github.com/user-attachments/assets/834b6165-f079-45d8-bfcc-61b22a0455ee)
+  ![image](https://github.com/user-attachments/assets/9f155ac7-b1fd-4535-b4fa-43575eb9b7cc)
 
 5. Since the cables are currently only loosely connected, take the cable tie and attach them to the upper wires with slight tension.<br>
   ![image](https://github.com/user-attachments/assets/0fdce9cf-d961-462d-bf28-85b405c49f82) <br>
