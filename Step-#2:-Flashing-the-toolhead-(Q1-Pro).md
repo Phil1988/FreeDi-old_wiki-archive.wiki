@@ -30,7 +30,7 @@ The time has come to take the needed hardware:
   When the back cover is removed, you will found the toolhead board which looks similar to this: <br>
   ![image](https://github.com/user-attachments/assets/1a9d7e70-e3f0-4088-a9bd-d73564016c13) <br>
 
-3. Find the serial pins of your toolhead board in this area:
+3. Find the serial pins of your toolhead board in this area: <br>
   ![image](https://github.com/user-attachments/assets/a3ba31d1-8101-4bf6-899d-55b03f6c6e7e)
 
   Take your USB breakout and attach the male jumper connectors to the serial pins.
@@ -41,7 +41,7 @@ The time has come to take the needed hardware:
   **Green -> D+** <br>
   **White -> Di** <br>
 
-  When attached, it should look similar to this:
+  When attached, it should look similar to this: <br>
   ![image](https://github.com/user-attachments/assets/834b6165-f079-45d8-bfcc-61b22a0455ee)
 
 4. Since the cables are currently only loosely connected, take the cable tie and attach them to the upper wires with slight tension.<br>
