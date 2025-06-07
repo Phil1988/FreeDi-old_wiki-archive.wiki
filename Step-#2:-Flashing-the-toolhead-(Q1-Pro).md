@@ -56,8 +56,9 @@ This guy is a true magician ✨🧙✨
 
 **Note:**
 **When finished with the installation, dont forget to:**
-* **remove the cable tie**
-* **remove the USB breakout cable from your toolhead and your printers USB port**
+* **Shut the printer off (to not cause a short)**
+* **Remove the cable tie**
+* **Remove the USB breakout cable from your toolhead and your printers USB port**
 
 Now you can jump back to the installation guide:<br>
 https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi
