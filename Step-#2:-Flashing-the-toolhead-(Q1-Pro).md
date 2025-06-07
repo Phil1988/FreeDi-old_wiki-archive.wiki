@@ -62,8 +62,7 @@ This guy is a true magician ✨🧙✨
 Now you can jump back to the installation guide:<br>
 https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi
 
-
-
+Thanks @SlickChris and @benlye for providing pictures to create this page :)
 
 
 
