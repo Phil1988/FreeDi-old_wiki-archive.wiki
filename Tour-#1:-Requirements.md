@@ -45,8 +45,6 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
 
 ### Q1 Pro only
 
-
-
 <table>
     <tr>
         <td>Additional hardware required</td>
