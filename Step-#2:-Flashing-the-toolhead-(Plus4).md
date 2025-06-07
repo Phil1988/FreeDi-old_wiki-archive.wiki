@@ -4,15 +4,30 @@ By following this process you **will not** need to take the toolhead apart and s
 (Qidi calls it "Adapter Plate").<br>
 
 The time has come to take the needed hardware:
-* ST-Link V2 programmer <br>
-* 8 (15cm) female to male Dupont jumper cables (or any combination that lets you build a ~30cm female to male contact wire) 
-* One cable tie
+<table>
+    <tr>
+        <td>Additional hardware required</td>
+        <td>Image</td>
+    </tr>
+    <tr>
+        <td>ST-Link V2 programmer</td>
+        <td><img src="https://github.com/user-attachments/assets/6e746479-5f31-465c-99f1-8d777ef1a58e" alt="USB Breakout Cable"></td>
+    </tr>
+    <tr>
+        <td>8 pieces male to female jumper wires (20cm) </td>
+        <td><img src="https://github.com/user-attachments/assets/11fc4609-409d-4041-a927-ff5fd5566361" alt="Jumper Wires"></td>
+    </tr>
+    <tr>
+        <td>A Cable tie</td>
+        <td><img src="https://github.com/user-attachments/assets/592d7c43-9eaa-4823-b355-977059127764" alt="Cable tie"></td>
+    </tr>
+</table>
 
 
 
-1. Make sure your printer is turned off to avoid causing a short. <br>
-2. Remove the backcover of the toolhead by sliding it up. <br>
-3. Make 4 long wires by stacking two of each jumper cables. <br><br>
+1. **Make sure your printer is turned off to avoid causing a short.** <br>
+2. **Remove the backcover of the toolhead by sliding it up.** <br>
+3. **Make 4 long wires by stacking two of each jumper cables.** <br><br>
   In my case I connected these to the ST-Link V2 prgrammer: <br>
   **Black -> GND** (not mandatory but recommended) <br> 
   **Green -> SWDIO** <br>
@@ -21,10 +36,10 @@ The time has come to take the needed hardware:
   ![image](https://github.com/user-attachments/assets/37edf62b-f096-4ef2-b101-64c2d642d865) <br>
   Please attach your wires accordingly and double check it.<br>
 
-4. Locate the serial pins on your toolhead board and carefully bend other cables away if they are in the way:
+4. **Locate the serial pins on your toolhead board and carefully bend other cables away if they are in the way**:
   ![image](https://github.com/user-attachments/assets/15e125d0-f369-4a64-8788-7b03e384572e)
 
-5. Attach the male jumper pins like this: <br>
+5. **Attach the male jumper pins like this:** <br>
 
   | Pin 5: Yellow -> RST       | Pin 3: White -> SWCLK | Pin 1: Green -> SWDIO |
   |-----------------------------|-----------------------|------------------------|
@@ -32,7 +47,7 @@ The time has come to take the needed hardware:
 
   ![image](https://github.com/user-attachments/assets/f559350a-3960-4f91-9024-57dd254ab6bd)
 
-6. Since the cables are currently only loosely connected, take the cable tie and attach them to the side of the toolhead housing with slight tension.<br>
+6. **Since the cables are currently only loosely connected, take the cable tie and attach them to the side of the toolhead housing with slight tension.**<br>
   Make sure that each individual cable is under slight (!) tension.<br>
   This way we have a temporary secure connection to the toolhead daughter board.<br>
   ![image](https://github.com/user-attachments/assets/9dd7a6e7-cc6e-4894-b345-032542c1b95d)
