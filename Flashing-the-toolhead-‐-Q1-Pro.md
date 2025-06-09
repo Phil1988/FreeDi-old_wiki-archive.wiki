@@ -2,7 +2,7 @@ For Q1 Pro
 
 ... 
 
-Install katapult
+## Install katapult
 ```
 git clone https://github.com/Arksine/katapult
 cd ~/katapult
@@ -33,7 +33,7 @@ sudo cp ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-458/Toolhead_Q1_katapu
 ```
 
 
-Built klipper:
+## Built klipper:
 ```
 cd ~/klipper
 make menuconfig
