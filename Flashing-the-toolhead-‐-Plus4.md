@@ -2,7 +2,7 @@ For Plus4
 
 ... Connect the STlink to the toolhead (soldering required).
 
-Install katapult
+## Install katapult
 ```
 git clone https://github.com/Arksine/katapult
 cd ~/katapult
@@ -30,7 +30,7 @@ st-flash write ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-289/Toolhead_Pl
 ```
 
 
-Built klipper:
+## Built klipper:
 ```
 cd ~/klipper
 make menuconfig
