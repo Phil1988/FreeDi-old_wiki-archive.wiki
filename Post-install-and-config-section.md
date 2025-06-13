@@ -86,6 +86,32 @@ Use 150x150px and 48x48px thumbnails:<br>
 
 </details>
 
+### Show layer count at the display (for v2.00 and higher)
+<details>
+  <summary>Show the thumbnail section</summary>
+
+The Slicers dont add layer information to the gcode by default. <br>
+To add this, go to the "Machine G-code" menue. <br>
+There you will finde a Start G-code field. <br>
+Paste this line at the beginning of your "start G-code" section: <br>
+```
+SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
+```
+
+Then past this at the very end of your "end G-Code" section:
+```
+; total layers count = [total_layer_count]
+```
+
+The final step is to add this to your "Layer change G-code" / "After layer change G-code" (some Silcers name it differently): <br>
+```
+SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
+```
+
+Don't forget to save this profile so that your changes take effect :)
+
+</details>
+
 ### Fans
 <details>
   <summary>Open the fan section</summary>
