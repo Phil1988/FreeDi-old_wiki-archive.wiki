@@ -92,7 +92,7 @@ Use 150x150px and 48x48px thumbnails:<br>
 
 The Slicers dont add layer information to the gcode by default. <br>
 To add this, open your Slicer and go to the "Machine G-code" menue. <br>
-There you will finde a Start G-code field. <br>
+There you will find a "Start G-code" field. <br>
 Paste this line at the beginning of your "start G-code" section: <br>
 ```
 SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
