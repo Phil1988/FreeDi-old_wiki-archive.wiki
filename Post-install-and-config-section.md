@@ -91,7 +91,7 @@ Use 150x150px and 48x48px thumbnails:<br>
   <summary>Show the thumbnail section</summary>
 
 The Slicers dont add layer information to the gcode by default. <br>
-To add this, Open your Slicer and go to the "Machine G-code" menue. <br>
+To add this, open your Slicer and go to the "Machine G-code" menue. <br>
 There you will finde a Start G-code field. <br>
 Paste this line at the beginning of your "start G-code" section: <br>
 ```
