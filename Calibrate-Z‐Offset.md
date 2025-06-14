@@ -7,7 +7,7 @@ This ensures proper first-layer adhesion and consistent print quality.
 
 There are 3 ways to calibrate the Z-offset:
 
-### 1. Using the Display Menu  
+### 1. Using the Display Menu (recommended)
 Follow these steps:
 - Go to **"Gear Icon"** -> **Advanced** -> **Next Page** -> Click on **"Z-Offset"**.<br>
 ![image](https://github.com/user-attachments/assets/4f887735-8a59-4ac5-98f9-0d7707df0673)
@@ -24,10 +24,12 @@ Once you’ve reached the correct position, confirm the Z-offset.
 
 ### 2. Using the Console in Mainsail  
 This method is similar to the previous one but requires starting the calibration from the **Console**.  
-Enter the following command in the Console to start the calibration:<br>
-    G28<br>
-    SCREWS_TILT_CALCULATE
-
+Enter the following commands in the Console to start the calibration:<br>
+```
+G28
+G1 X100 Y100
+SCREWS_TILT_CALCULATE
+```
 ---
 
 ### 3. Using a Macro in Mainsail
@@ -35,13 +37,18 @@ You can also initiate the Z-offset calibration by using the **"CALIBRATE Z OFFSE
 
 Starting from FreeDi v1.40, a macro for bed leveling is included in the preconfigured images. Users who have been using it for a while can add this section to their `macro.cfg` to enable the feature:
 ```
-# Bed leveling
-# For more information, see https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe
-[gcode_macro LEVEL_BED]
-description: "Measure bed and calculate screw adjustments for manual bed leveling"
+# Probe Calibration
+# For more information, see https://www.klipper3d.org/Probe_Calibrate.html
+[gcode_macro CALIBRATE_Z_OFFSET]
+description: "Calibrate the Z offset using the probe"
 gcode:
-    G28
-    SCREWS_TILT_CALCULATE
+    {% set max_x = printer.configfile.config["stepper_x"]["position_max"]|float %}
+    {% set max_y = printer.configfile.config["stepper_y"]["position_max"]|float %}
+
+    G28                                                                                                         ; Home all
+    G0 Z10                                                                                                      ; Increase z clearance
+    G0 X{max_x/2} Y{max_y-40} F6000                                                                             ; Move to bed center 
+    PROBE_CALIBRATE                                                                                             ; Perform a probe calibration
 ```
 
 ![image](https://github.com/user-attachments/assets/366b46bd-ecb0-46cb-a658-2cd70ef28032)
