@@ -1,9 +1,8 @@
 # Who's this guide for?<br/>
 
-This guide is for users who:
-* Want to test the latest beta release of FreeDi v2.00
+Basically for everyone who wants to enjoy FreeDi >= v2.00 😊 <br>
+It is a beginners friendly step by step guide to convert a original stock (and non-stock) system to a FreeDi printer.
 
-<br>
 
 ### **Before we begin, a kind note:**  
 **If you arrived here via a direct link from another website/social media,**  
@@ -11,18 +10,19 @@ This guide is for users who:
 **I encourage you to check out the complete [wiki](https://github.com/Phil1988/FreeDi/wiki) and learn more about [FreeDi](https://github.com/Phil1988/FreeDi) :)**
 
 
-# Let's start the beta! <br/>
+# Let's start! <br/>
 
 I have prepared a full image ready to go for you.<br>
 Its a fresh and clean system to make it as simple for you as I can.
 
-# Whats in the box?
+## Whats in the box?
 To understand what is included in my image, here is the list, what it is based on:
 * Armbian bookworm 25.02.0 with kernel 6.5.65
-* kiauh v6
-* Klipper v0.13.0-110
+* Klipper v0.13.0-154
 * Moonraker v0.9.3
-* Crowsnest v4.1.12 (with preinstalled stock camera)
+* Mainsail v2.14
+* kiauh v6
+* Crowsnest v4.1.12 (with preinstalled stock camera settings)
 * FreeDi v2.00 
 * latest katapult and st-flash (as date of writing)
 * Preinstalled klipper configs for all supported printers
@@ -31,12 +31,19 @@ To understand what is included in my image, here is the list, what it is based o
 * Everything you need for input shaping and of course the touch screen functionality.
 * no klippain-shaketune or other advanced things.
 
+### Storage footprint
+After flashing, the image the system occupies **≈ 4.3 GB** of the 8 GB eMMC, leaving you with **≈ 2.6 GB free** (≈ 39 % of the total capacity). <br>
+Users with a larger 32GB EMMC (Q1 Pro / Plus4 or an aftermarket upgrade) can expand the filesystem —> this will give you **≈ 27.7 GB** of usable space!<br>
+The image is this small to provide one image for all of you (no matter what sized EMMCs you have).
 
-# Flashing klipper
-Extract the `FreeDi_v2.00_25.02_6.6.65_beta.rar` file. You will receive the following files:
- - `FreeDi_v2.00_25.02_6.6.65_beta.img`
- - `qd_mcu.bin`
- - `X_4.bin`
+
+# Installing FreeDi v2.00+
+## Flashing klipper
+Extract the *.rar archive provided in the release section.<br>
+You will receive the following files:
+ - a flashable *.img file for your EMMC
+ - a klipper firmware file named `qd_mcu.bin`
+ - a klipper firmware file named `X_4.bin`
 
 
 ## Flashing the Mainboard MCU:
