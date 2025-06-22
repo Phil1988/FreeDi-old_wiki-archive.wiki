@@ -1,7 +1,4 @@
-## #3 You are a hardliner and want to compile it on your own?
-<details>
-  <summary>Yessir, I want it the hard way!</summary>
-  
+
 ## Compiling the toolhead firmware
 Run:
 
@@ -63,6 +60,4 @@ make -j4
 This will generate a **„klipper.bin“** file in the /home/mks/klipper/out/ folder.<br/>
 Use your favourite program to get this file onto your computer (I am using WinSCP).<br/>
 Rename it to „X_4.bin“ and flash it like in the easy section.<br/>
-
-</details>
 
