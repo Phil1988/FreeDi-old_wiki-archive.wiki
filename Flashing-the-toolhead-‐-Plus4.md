@@ -14,6 +14,8 @@ Building Katapult:,
 ```
 make menuconfig
 ```
+![image](https://github.com/user-attachments/assets/df53d4ff-9e59-46fa-bbf9-46e1b48dffc2)
+
 ![image](https://github.com/user-attachments/assets/feb8a721-4a7a-4b70-be62-8e56185bb7e6)
 ```
 make clean
