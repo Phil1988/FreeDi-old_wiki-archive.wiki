@@ -32,7 +32,7 @@ Installed is:
 This makes it: <br/>
 ![image](https://github.com/user-attachments/assets/99ab915e-a70f-43f5-9b9b-c0336323bf4d)
 <br>
-- on a 8GB EMMC.
+--> on a 8GB EMMC.
 
 # Flashing the operating system (OS) image:
 1. Simply download the image file for your needs.<br/>
