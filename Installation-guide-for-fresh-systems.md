@@ -53,8 +53,7 @@ Thats totally normal, as we haven't flashed the MCU and the toolhead and inserte
 We will do this in the next step :)<br>
 
 Note: It can occasionally happen that the flash process gets stuck. <br>
-This problem is known and is caused by a cpu overload during the flash process <br>
-while other processes are being started (clipper, moonraker, mainsail, etc).<br>
+This problem is known and is caused by a serial overload during the flash process.<br>
 In this case, please simply switch off the printer and switch it on again.
 
 # Creating the "perfect match" with your hardware
