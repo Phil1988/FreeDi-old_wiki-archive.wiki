@@ -30,7 +30,7 @@ Installed is:
 * no crowsnest, klippain-shaketune or other things. Simply a pure basis for everyone
 
 This makes it: <br/>
-![image](https://github.com/user-attachments/assets/f0504d28-3b97-47c6-91f5-9cd4d8d2e484)
+![image](https://github.com/user-attachments/assets/99ab915e-a70f-43f5-9b9b-c0336323bf4d)
 <br>
 - on a 8GB EMMC.
 
