@@ -30,8 +30,9 @@ Installed is:
 * no crowsnest, klippain-shaketune or other things. Simply a pure basis for everyone
 
 This makes it: <br/>
-![image](https://github.com/user-attachments/assets/bf28afbb-8951-48b3-b1dd-7e5a17b6c321)
-On a 8GB EMMC.
+![image](https://github.com/user-attachments/assets/f0504d28-3b97-47c6-91f5-9cd4d8d2e484)
+<br>
+- on a 8GB EMMC.
 
 # Flashing the operating system (OS) image:
 1. Simply download the image file for your needs.<br/>
