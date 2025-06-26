@@ -31,9 +31,9 @@
 ## Next steps (under construction)
 * [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
 * [Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)
-* [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
 * [Changing the system time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
 ## Addons / Extensions
+* [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
 * [Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
 ## **Issues? Need help? (under construction)**
 * [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
