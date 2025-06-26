@@ -4,15 +4,22 @@
 ## Video guide
   * [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
   * [Additional Video Guide for the X‐Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
-## Installation guide for FreeDi v1.XX
-  * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
-  * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
-  * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
-  * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
-  * Choose one:
-    * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
-    * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
-## **First Steps**
+## Installation guide for FreeDi v2.XX
+* [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
+* [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
+* [Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
+  ### Tour #1: Fresh installations
+  * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
+  * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
+  * Q1 Pro only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))
+  * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
+
+  ### Tour #2: For open system users (advanced)
+  * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
+  * Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
+  * Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
+
+## **First Steps** (under construction)
   * [Bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-leveling) (recommended)
   * [Calibrate Z-Offset](https://github.com/Phil1988/FreeDi/wiki/Calibrate-Z%E2%80%90Offset) (mandatory)
   * [Input Shaping](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping) (mandatory)
@@ -39,20 +46,15 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
-## Installation guide for FreeDi v2.XX
-* [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
-* [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
-* [Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
-  ### Tour #1: Fresh installations
-  * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
-  * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
-  * Q1 Pro only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))
-  * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
 
-  ### Tour #2: For open system users (advanced)
-  * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
-  * Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
-  * Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
+## Installation guide for FreeDi v1.XX
+  * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
+  * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
+  * [Why creating a backup is important](https://github.com/Phil1988/FreeDi/wiki/Why-creating-a-backup-is-important)
+  * [Creating backups](https://github.com/Phil1988/FreeDi/wiki/Creating-backups)
+  * Choose one:
+    * [B: Installation guide for stock systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-fresh-systems)
+    * [A: Installation guide for open armbian systems](https://github.com/Phil1988/FreeDi/wiki/Installation-guide-for-existing-systems)
 
 ## Archived Firmware Instructions
   * For Firmwares <= 1.03
