@@ -32,8 +32,12 @@ To understand what is included in my image, here is the list, what it is based o
 * no klippain-shaketune or other advanced things.
 
 ### Storage footprint
-After flashing, the image the system occupies **≈ 4.3 GB** of the 8 GB eMMC, leaving you with **≈ 2.6 GB free** (≈ 39 % of the total capacity). <br>
-Users with a larger 32GB EMMC (Q1 Pro / Plus4 or an aftermarket upgrade) can expand the filesystem —> this will give you **≈ 27.7 GB** of usable space!<br>
+After flashing, the image the system occupies **≈ 4.3 GB** of the 8 GB eMMC, <br>
+leaving you with **≈ 2.6 GB free** (≈ 39 % of the total capacity). 
+<br><br>
+
+Users with a larger 32GB EMMC (Q1 Pro / Plus4 or an aftermarket upgrade) can expand the filesystem <br>
+—> this will give you **≈ 27.7 GB** of usable space!<br>
 The image is this small to provide one image for all of you (no matter what sized EMMCs you have).
 
 
