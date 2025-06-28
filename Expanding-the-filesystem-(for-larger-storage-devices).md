@@ -13,7 +13,8 @@ Enable the automatic resizing of the filesystem on boot:<br>
 And restart the system to apply changes:<br>
 `sudo reboot`
 
-Please allow some time for the system to boot, as the resizing process occurs during this phase.
+Please allow some time for the system to boot and to resize the file system.
+This process needs some time and will be done while the system is running  (I have not measured it but I estimate something around 15-20min after booting).
 
 </details>
 
