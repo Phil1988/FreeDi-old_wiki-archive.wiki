@@ -13,7 +13,7 @@ It can also control these components, such as adjusting temperatures etc..
 <br>
 This information is then exchanged with the display.<br>
 <br>
-Contrary to what one might initially think, the display is not merely a passive screen.<br>
+Contrary to what one might initially think, the screen is not merely a passive display.<br>
 Instead, it's an independent device with its own processor and a display.
 <br>
 What does that mean?
