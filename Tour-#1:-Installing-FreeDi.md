@@ -1,130 +1,181 @@
+> **Heads-up if you landed here via a direct link from another website/social media**   
+> You're only seeing one chapter of the complete documentation.<br>
+> Check out the full [installation guide](https://github.com/Phil1988/FreeDi/wiki/Introduction) to get the whole picture.
+
 # Who's this guide for?<br/>
 
-Basically for everyone who wants to enjoy FreeDi >= v2.00 😊 <br>
-It is a beginners friendly step by step guide to convert a original stock (and non-stock) system to a FreeDi printer.
+Anyone who owns a QIDI **X-Smart3** / **X-Plus3** / **X-Max3** / **Q1 Pro** / **Plus4** and wants to enjoy the magic of **FreeDi** ✨😊 <br>
+**FreeDi v2.00 made installation easier than ever!**<br>
+This is a beginners friendly step by step guide.<br>
+Please grab a coffee and read it carefully 😉
+
+---
+
+# Installation Overview  
+
+1. **Preparation**
+2. Flashing the **mainboard MCU** (STM32F402)
+3. Flashing the **Operating System** to the EMMC
+4. First Boot → **Screen Flash**
+5. Meet **the Wizard** to do the heavy lifting 🧙💪
+
+---
+
+# 1 - Preparation  
+
+1. Go to the [releases section](https://github.com/Phil1988/FreeDi/releases) and download a full image.<br>
+   The titles for those are declared with "(software and **image**)".<br>
+   By the time writing the latest release is [FreeDi v2.00 (software and image)](https://github.com/Phil1988/FreeDi/releases/tag/v2.00)<br>
+   Scroll down to the **Assets** and download the ***.rar archive** (For example `FreeDi_v2.00_25.02_6.6.65.rar`)<br>
+
+2. Extract the *.rar archive.<br>
+   You will receive the following files:<br>
+      - a flashable OS *.img file for your EMMC<br>
+      - a klipper MCU firmware file named `qd_mcu.bin`<br>
+      - a klipper MCU firmware file named `X_4.bin`<br>
+
+## What’s inside the pre-built image?  
+
+| Component | Version (at time of writing) |
+|-----------|-----------------------------|
+| Armbian | Bookworm 25.02.0 (kernel 6.5.65) |
+| FreeDi including a custom display firmware | v2.00 |
+| Klipper | v0.13.0-154 |
+| Moonraker | v0.9.3 |
+| Mainsail | v2.14 |
+| KIAUH | v6 |
+| Crowsnest | v4.1.12 (stock camera profiles pre-installed) |
+| Katapult & st-flash | latest |
+| Extras | • custom created klipper configs for all supported printers <br> • all QIDI WiFi drivers <br> • ttyS2 fix, input-shaping deps, etc. |
+
+No “klippain-shaketune” or other advanced extras - keepin it clean and lean.
+
+### Footprint
+
+After flashing, the OS uses **≈ 4.3 GB** of a 8 GB EMMC, leaving **~ 2.6 GB** free. <br> 
+Have a 32 GB EMMC (Q1 Pro / Plus 4 or aftermarket)?<br>
+Expand the file-system and enjoy **≈ 27.7 GB** head-room (see notes at the end for a "how-to").
+
+For comparison: On my stock X-Max3 I had **~500 MB** left.
+
+---
+
+# 2 - Flashing the Mainboard MCU:
+1. **Format a microSD ≤ 32 GB as FAT32** (maybe larger sized microSD cards will work if you create a partition not larger then 32GB).
+2. **Copy** the correct `.bin` file to your microSD:
+   - **X3 Series Users:** `X_4.bin`
+   - **Q1 Pro and Plus4 Users:** `qd_mcu.bin`
+
+> The confusing file names follow QIDI’s hardware conventions and are beyond my control.
+
+3. Power **off** the printer and wait ~30s.  
+4. **Remove the cover** on the backside of your printer (watch the fan cable). 
+5. **Insert the microSD** into the microSD card slot of the mainboard . 
+6. *Pro-tip:* Leave the card in and continue with the next step → **3 - Flashing the Operating System**   
+7. (Optionally if you insist on flashing MCU-only) Power on → wait ~10s → power off → remove card.  
+   Successful flash = file renamed to `*.CUR`.
 
 
-### **Before we begin, a kind note:**  
-**If you arrived here via a direct link from another website/social media,**  
-**please be aware that this is just a part of the full guide.**  
-**I encourage you to check out the complete [wiki](https://github.com/Phil1988/FreeDi/wiki) and learn more about [FreeDi](https://github.com/Phil1988/FreeDi) :)**
+# 3 - Flashing the Operating System  
 
-
-# Let's start! <br/>
-
-I have prepared a full image ready to go for you.<br>
-Its a fresh and clean system to make it as simple for you as I can.
-
-## Whats in the box?
-To understand what is included in my image, here is the list, what it is based on:
-* Armbian bookworm 25.02.0 with kernel 6.5.65
-* Klipper v0.13.0-154
-* Moonraker v0.9.3
-* Mainsail v2.14
-* kiauh v6
-* Crowsnest v4.1.12 (with preinstalled stock camera settings)
-* FreeDi v2.00 
-* latest katapult and st-flash (as date of writing)
-* Preinstalled klipper configs for all supported printers
-* Preinstalled and configured packages/background software/requirements (eg. getting ttyS2 working)
-* Preinstalled wifi drivers for all wifi modules Qidi ships these printers
-* Everything you need for input shaping and of course the touch screen functionality.
-* no klippain-shaketune or other advanced things.
-
-### Storage footprint
-After flashing, the image the system occupies **≈ 4.3 GB** of the 8 GB eMMC, <br>
-leaving you with **≈ 2.6 GB free** (≈ 39 % of the total capacity). 
-<br><br>
-
-Users with a larger 32GB EMMC (Q1 Pro / Plus4 or an aftermarket upgrade) can expand the filesystem <br>
-—> this will give you **≈ 27.7 GB** of usable space!<br>
-The image is this small to provide one image for all of you (no matter what sized EMMCs you have).
-
-
-# Installing FreeDi v2.00+
-## Flashing klipper
-Extract the *.rar archive provided in the release section.<br>
-You will receive the following files:
- - a flashable *.img file for your EMMC
- - a klipper firmware file named `qd_mcu.bin`
- - a klipper firmware file named `X_4.bin`
-
-
-## Flashing the Mainboard MCU:
-1. Format a microSD card as FAT32 (not lager in size then 32GB – maybe larger sized microSD cards will work if you create a partition not larger then 32GB).
-2. **Copy the Required File:**
-   - **X3 Series Users:** Copy the `X_4.bin` file to a microSD card.
-   - **Q1 Pro and Plus4 Users:** Copy the `qd_mcu.bin` file to a microSD card.
-3. Eject the microSD card from your computer.
-4. Shut down your printer and wait at least 30sec.
-5. Put the microSD card into the microSD card slot of the printers mainboard.
-6. **You can now head to the next step "Flashing the operating system" to do both simultaniously (recommended)**
-
-7. (Optional) Turn the printer on. The mainboard STM32F402 MCU will now be flashed (which takes about 10sec, but make sure to not turn it down before 1min… just in case).
-9. (Optional) Turn off the printer and remove the microSD card if desired.<br> 
-  You can verify that the firmware was successfully flashed, if the file on the microSD card has been renamed from **X_4.bin** to **X_4.CUR**.
-
-# Flashing the operating system (OS) image:
-### Preparation:
-1. Make sure your printer is off.
+1. Make sure your printer is **off**.
 2. Remove the EMMC from your printer.
-1. Take the FreeDi_v2.00_25.02_6.6.65_beta.img that you just extracted from the *.rar file.<br/>
-2. Flash the *.img file to your EMMC card or an USB flash drive (eg. by using Win32DiskImager, balenaEtcher or a similar tool).
-3. Insert the EMMC/USB drive to your printer.
+3. Flash the *.img file you just extracted to your EMMC card (using Win32DiskImager, balenaEtcher or a similar tool).
+4. Re-insert the EMMC drive to your printer.
 
-### Mandatory side quest for Q1 Pro users:
-Please prepare your toolhead before proceeding like in this guide:
-https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro)
 
-### Mandatory side quest for Plus4 users:
-Please prepare your toolhead before proceeding like in this guide:
-https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4)
+## Mandatory “Side Quests” for **Q1 Pro and Plus4**
+These printers need an extra minute of love **before** first boot:
 
-### Turn the printer on:
-1. Turn on the printer. It will boot the new operating system with all the software and configs I prepared.<br>
-  Additionally (if this is the first start with the microSD inserted) the mainboard STM32F402 MCU will be flashed with the precompiled klipper I provided.<br/>
-2. Done.<br/>
+| Model | What to do |
+|-------|------------|
+| **Q1 Pro** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-#2:-Flashing-the-toolhead-(Q1-Pro)) |
+| **Plus 4** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-#2:-Flashing-the-toolhead-(Plus4)) |
 
-The whole operating system with the required software is now on your printer.<br>
+## Power-up
+Switch the printer **on**.<br>
+The first boot will  
+* flash the mainboard MCU (if microSD present),  
+* boot the OS,  
+* and launch klipper, FreeDi, etc..  
 
-# The first boot:
+The whole operating system with all the required software is now on your printer ✨
 
-When the system boots, it will start my FreeDi software.<br>
+---
+
+# 4 - First Boot → Screen Flash  
+
+When the system boots, it will start FreeDi.<br>
 This will detect your display model and its installed firmware.<br>
-By doing so, it will identify that the firmware is not suitable and automatically flash my latest screen firmware that matches your display.<br>
-This normally takes ~4min (which is a lot faster then the official 30-40min updates from Qidi).<br>
-When finished, it will welcome you with an on-screen installation wizzard 🧙 <br>
+By doing so, it will identify that the firmware is not suitable and automatically flash the latest screen firmware that matches your display.<br>
+This normally takes about 2-4min (which is a waay faster then QIDIs 30-40min updates).<br>
+When finished, it will welcome you like: <br>
 
 ![image](https://github.com/user-attachments/assets/c32959e1-8512-4843-a1e1-f94870a55719)
 
-
-Note: It can happen that the flash process gets stuck. <br>
-If you dont see the uploaded bytes conting up for more then a few seconds, you can consider it as freezed.
+**Note: It can happen that the flash process gets stuck.** <br>
+If you dont see the uploaded bytes conting up for more then a few seconds, you can consider it as freezed.<br>
 This problem is known and is likely caused by a serial overload during the flash process. <br>
 In this case, please simply switch off the printer and switch it on again. (It sometimes can need multiple attempts).
 
+---
 
-# Creating the "perfect match" with your hardware
-Your operating system, mainboard MCU and screen are now set up.<br> 
-Next, we need to ensure that the toolhead is running the same klipper version and adjust the printer configuration to match your specific hardware.<br>
+# 5 - Meet the Wizard 🧙
 
-Luckily, I put my buddy "Wizard" on to the system, which provides a full on-screen setup.
-It will guide you though these menues:
-* Select your language
-* Selecting the printer model
-* Installing the printer model - this will install the right klipper configs and macros I created for your printer
+The operating system, mainboard MCU and screen are now set up.<br> 
+Next, we need to install and configure klipper, flashing the toolhead and more.
+
+Luckily there is my buddy Wizard to do the heavy lifting for you.<br>
+It will guide you through:
+* Language selection
+* Printer model selection
+* Installing the printer model - this will install klipper configs/macros and more I created for your printer
 * Setting the toolhead ID - this will look for your toolhead ID and insert it for you like magic ✨
 * Showing your ethernet IP address if connected
-* Wifi connection display - all stock wifi modules being alreade preinstalled and work out of the box
+* Wifi connection display - all stock wifi modules being already preinstalled and work out of the box
 * Summerize your connection status and providing QR-Codes for quick access via your phone
 * Guiding you to flash the toolhead with the katapult bootloader and klipper. 
   * For the X3-series it will work fully automatic. 
   * Q1 Pro and Plus4 users: Make sure you followed the "side quest" and the USB<->toolhead connection is prepared :) 
 
-[Note for Q1 Pro and Plus4 users]: It took days for me and some helpers to find a easier way, but there is really no other way to avoid this "side quest" because the installed firmware doesnt allow it to be flashed differently.
+> The Wizard has already guided **100+ printers** safely. <br>
+> If anything looks fishy (e.g., it claims you own a Q1 Pro but you’re staring at an X-Smart 3), **stop and ask the community**.<br>
+> The cause is a hardware malfunction and proceeding will not heal anything for you 😅
+> Flashing the wrong firmware is a pain to undo.
 
-## Thats it!
-The Wizard should do everything needed to install klipper and the right printer config for you.<br>
+
+## The Final Piece – Let the Wizard Cast Its Last Spell ✨
+
+The on-screen **Wizard** takes care of (almost) everything: flashing klipper, dropping in the right config/macro/theme, writing your toolhead ID, and verifying network access, etc..  
+It looks simple on the surface, but there's a ton of logic underneath and testing behind.<br>
+You don't need a terminal or special skills, but please:
+
+1. **Watch the prompts carefully.**  
+   If anything feels off, **stop immediately and ping the community** - better safe than sorry.
+
+2. **Special step for Q1 Pro & Plus 4 owners only** – **boot-mode required  **
+   When it comes to toolhead flashing, the Wizard screen shows a QR code that links to an extra page, but people often miss it.  
+   Please read the dedicated pages so that his spells succeeds:  
+   • [Q1 Pro info page](https://github.com/Phil1988/FreeDi/wiki/Wizard-info-page:-Q1-Pro)  
+   • [Plus 4 info page](https://github.com/Phil1988/FreeDi/wiki/Wizard-info-page:-Plus4)
+
+3. **Let it finish, then power-cycle.**  
+   When completed the Wizard and the installation, the screen will forward you to the main menue.<br>
+   I recommend shutting the printer down via Settings (gear icon) → Advanced → Shutdown Printer (as you always should), <br>
+   then turning the printer off, removing the micro-SD card, <br>
+   and confirming that *.bin has automatically been renamed to *.CUR. <br>
+   Re-attach the rear cover and - finito!<br>
+
+---
+
+### Enjoying FreeDi? ☕️❤️
+
+Months of spare-time coding, testing, documentation and helping users with (not only FreeDi) issues went into this project.<br>
+If you liked the Wizard or it makes you love your printer more than ever 💖, buying me a coffee keeps the project - and my caffeine level—alive:<br>
+<https://ko-fi.com/coco33>
+
+
+---
 
 ## Next:
 I recommend doing the "First Steps" that you will find on the sidebar of this wiki. <br>
