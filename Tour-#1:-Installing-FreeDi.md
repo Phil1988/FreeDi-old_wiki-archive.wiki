@@ -72,7 +72,7 @@ For comparison: On my stock X-Max3 I had **~500 MB** left.
 4. **Remove the cover** on the backside of your printer (watch the fan cable). 
 5. **Insert the microSD** into the microSD card slot of the mainboard . 
 6. *Pro-tip:* Leave the card in and continue with the next step → **3 - Flashing the Operating System**   
-7. (Optionally if you insist on flashing MCU-only) Power on → wait ~10s → power off → remove card.  
+7. (Optionally if you insist on flashing MCU-only) Power on → wait ~10s → power off → remove the microSD.   
    Successful flash = file renamed to `*.CUR`.
 
 
