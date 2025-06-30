@@ -39,7 +39,7 @@ Please grab a coffee and read it carefully 😉
 | Component | Version (at time of writing) |
 |-----------|-----------------------------|
 | Armbian | Bookworm 25.02.0 (kernel 6.5.65) |
-| FreeDi including a custom display firmware | v2.00 |
+| FreeDi including a custom designed display firmware | v2.00 |
 | Klipper | v0.13.0-154 |
 | Moonraker | v0.9.3 |
 | Mainsail | v2.14 |
@@ -170,9 +170,10 @@ You don't need a terminal or special skills, but please:
 
 ### Enjoying FreeDi? ☕️❤️
 
-Months of spare-time coding, testing, documentation and helping users with (not only FreeDi) issues went into this project.<br>
-If you liked the Wizard or it makes you love your printer more than ever 💖, buying me a coffee keeps the project - and my caffeine level—alive:<br>
-<https://ko-fi.com/coco33>
+Months of spare-time coding, testing, documentation and helping users with (not only FreeDi-) issues went into this project.<br>
+If you liked the Wizard or FreeDi makes you love your printer more than ever 💖,<br>
+please consider buying me a coffee to keep this project alive:<br>
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B4V3TJ6)
 
 
 ---
