@@ -1,9 +1,3 @@
-## This process is not for the beta. For now, you need to follow Tour #1.
-This guide can be used as soon as the stable is out.
-If you want to use your open system (eg. because your followed FreeQIDI, billkenneys guide or OpenQ1) you can get in touch with me.
-
----
-
 This section provides the necessary hardware, software, and information to convert the supported printers into a FreeDi printer.<br>
 <br>
 **Supported printers:**
