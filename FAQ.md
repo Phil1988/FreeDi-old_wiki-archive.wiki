@@ -116,3 +116,21 @@ Flash mainboard MCU the QIDI firmware (using a microSD).
 Flash the stock QIDI OS to your EMMC.
 </details>
 
+<details>
+  <summary>I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doenst start since</summary>
+
+Some programs (especially shaketune) have been reported to cause problems.
+The reason is that FreeDi starts after Moonraker have been started, but other software cause moonraker to have a slower start or make it get "ready" on a later point.
+To overcome this, please increase the starting delay of FreeDi to make sure it starts when moonraker is really "ready".
+
+Please do this:
+```
+sudo nano /etc/systemd/system/FreeDi.service
+```
+Change the delay to to 15 at the following line:
+```
+ExecStartPre=/bin/sleep 15
+```
+
+Exit (CTRL+X), save the changes and reboot.
+</details>
