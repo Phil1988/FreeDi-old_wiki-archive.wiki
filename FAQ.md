@@ -2,12 +2,6 @@
 
 
 <details>
-  <summary>Instructions</summary>
-</details>
-
-
-
-<details>
   <summary>I updated, but something isn't working any more</summary>
 
 When I release a new version, you will find them at the [release section](https://github.com/Phil1988/FreeDi/releases).
