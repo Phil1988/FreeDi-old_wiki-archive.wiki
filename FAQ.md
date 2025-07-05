@@ -1,3 +1,12 @@
+<details>
+  <summary>Screen update gets stuck during firmware update</summary>
+
+It can occasionally happen that the flash process gets stuck.
+This problem is known and is caused by a serial overload during the flash process.
+In this case, please simply switch off the printer and switch it on again.
+FreeDi will detect the corrupted screen firmware and start to flash the firmware again.
+Sometimes it needs several attempts.
+</details>
 
 
 
@@ -68,3 +77,42 @@ sudo umount /dev/sda1
 ```
 
 </details>
+
+
+<details>
+  <summary>How to revert back to stock Qidi?</summary>
+
+You will need to flash 4 systems: 
+the screen 
+the toolhead
+the mainboard mcu
+the mainboard host (that runs klipper like a raspberry pi)
+
+The trick part is the screen firmware as there is no way (that I know) to flash it via serial.
+X3 series owners can flash it with a microSD card but Q1 Pro and Plus4 users have to disassemble the screen for this - very inconvinient.
+So I recommend using my "pipeline" to flash the screen while still using FreeDi.
+
+Collect all needed Files:
+screen firmware (for the screen)
+X3 series: X_4.bin (for the mainboard MCU)
+Q1 Pro and Plus4: qd_mcu.bin (for the mainboard MCU)
+toolhead firmware  (for the toolhead)
+Stock EMMC OS *.img file (for the host system)
+
+You can find the screen firmwares (ending with *.tft) in `~/FreeDi/screen_firmwares/`.
+Note the file name of the FreeDi screen firmware for your printer.
+Rename the FreeDi screen firmware for your printer to something else.
+Copy Qidi screen firmware to `~/FreeDi/screen_firmwares/`.
+Rename it to the filename you noted before.
+
+Stop the FreeDi service and start it manually to force it flashing the screen with the stock firmware:
+```
+sudo systemctl stop FreeDi.service
+cd ~/FreeDi/FreeDiLCD && sudo ~/klippy-env/bin/python3 start.py -debug -force_flash
+```
+
+Flash toolhead with the QIDI firmware.
+Flash mainboard MCU the QIDI firmware (using a microSD).
+Flash the stock QIDI OS to your EMMC.
+</details>
+
