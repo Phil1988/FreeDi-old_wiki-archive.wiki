@@ -9,6 +9,36 @@ Sometimes it needs several attempts.
 </details>
 
 
+<details>
+  <summary>I think I cant update to the latest commit</summary>
+
+On some installationsiIt can occasionally happen that your local git doesnt fetch the right tags or heads.
+For v2.00 if you see this:
+![image](https://github.com/user-attachments/assets/48104547-a473-4640-9893-b309bbe7b5ea)
+
+It means that you are still on v1.42.
+To check it yourself, you can go to the [commits](https://github.com/Phil1988/FreeDi/commits/master/) and check the number you are seeing.
+In the example the commit `30c9b57` is not the latest and was pre v2.00:
+![image](https://github.com/user-attachments/assets/b64a8ec2-b6b1-49c0-a6c9-5e64af816966)
+
+There is no such a thing as "do always this and it fixes it for you" and you need to check why it is not seeing the latest update by:
+```
+cd ~/FreeDi
+git remote -v
+git remote show origin
+git config --get-all remote.origin.fetch
+git rev-parse --abbrev-ref --symbolic-full-name @{u}
+```
+In most cases this will be enough to fetch the missing tags:
+```
+cd ~/FreeDi
+git fetch --tags
+```
+
+</details>
+
+
+
 
 <details>
   <summary>I updated, but something isn't working any more</summary>
