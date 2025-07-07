@@ -35,6 +35,14 @@ cd ~/FreeDi
 git fetch --tags
 ```
 
+Some dont see the branch refspec and need to add this:
+```
+cd ~/FreeDi
+git config --add remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
+git config --add remote.origin.fetch "+refs/tags/*:refs/tags/*"
+git fetch origin
+```
+
 </details>
 
 
