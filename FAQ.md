@@ -31,6 +31,7 @@ The standard clock seems to be too fast for them, thats why CLKDIV4 needed to be
 For some reason this doesnt even work any more on klipper 0.13.0-154.
 There is no higher divider selecteble on the menuconfig pre-compiling, so I made a "special" version for those affected.
 
+**For Q1 Pro only:**
 Please download these attached zip files and unpack it and upload the *.uf2 firmwares to your `/home/mks/` folder:
 
 [flash_nuke.zip](https://github.com/user-attachments/files/21052187/flash_nuke.zip)
