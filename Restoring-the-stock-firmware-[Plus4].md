@@ -94,7 +94,7 @@ Once the flashing process is complete, restart the printer to finalize the firmw
 > If upon restarting the printer, the display is in Mandarin and shows an error like the image below, navigate to the settings tab (the cog icon on the bottom-right) where you can change the language, connect to WiFi, etc.
 It's likely that the error is `The UI version does not match the firmware, please check for updates or contact after-sales!`. In this case, follow [Qidi's Plus4 Firmware Update instructions](https://wiki.qidi3d.com/en/PLUS4/Manual/firmware-update).
 
-![Photo of screen with firmware mismatch error](https://gist.github.com/user-attachments/assets/e2c17c37-79a4-4772-ae23-90016f852c22)
+![image](https://github.com/user-attachments/assets/d844007d-301e-4320-a69b-85518d0b96d5)
 
 ## Troubleshooting
 
