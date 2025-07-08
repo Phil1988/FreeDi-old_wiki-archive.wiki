@@ -36,6 +36,7 @@
 * [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)
 * [Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
 ## **Issues? Need help? (under construction)**
+* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
 * [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
 * [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
 ## Danger zone
@@ -45,8 +46,8 @@
 * [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
-* [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
-
+## **Restoring the stock firmware**
+* [Restoring the stock firmware](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
 ## Installation guide for FreeDi v1.XX
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
