@@ -47,7 +47,7 @@
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 ## **Restoring the stock firmware**
-* [Restoring the stock firmware](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
+* [For Plus4](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
 ## Installation guide for FreeDi v1.XX
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)
   * [Requirements](https://github.com/Phil1988/FreeDi/wiki/Requirements)
