@@ -25,7 +25,7 @@ The second step is semi-automatic.<br>
    ![image](https://github.com/user-attachments/assets/0326958d-7075-4b95-9b4a-4a74b28d0013)<br>
    It might look different for your toolhead, as different revisions have been installed in the machines.<br>
 
-2. Press and hold the "boot" button.<br>
+2. Press and hold the "boot" button (with something not conductive - a screwdriver is not good. Better use your fingers or a plastic/wooden piece).<br>
 3. Press and release the "reset" button.<br>
 4. Release the "boot" button.<br>
 
