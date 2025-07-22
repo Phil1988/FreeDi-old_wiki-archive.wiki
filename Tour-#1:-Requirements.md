@@ -51,11 +51,24 @@ On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT 
         <td>Image</td>
     </tr>
     <tr>
-        <td>USB breakout cable</td>
+        <td>
+          USB breakout cable <br><br><br>
+            <blockquote>
+                <strong>⚠️ IMPORTANT:</strong> <br>
+                Please note, that you need a <em>basic</em> USB breakout cable.<br>
+                <strong>Do NOT use a USB UART cable.</strong>
+            </blockquote>
+        </td>
         <td><img src="https://github.com/user-attachments/assets/82232ac5-9e77-4577-b439-0efc02e4ad47" alt="USB Breakout Cable"></td>
     </tr>
     <tr>
-        <td>OR a combination of an USB breakout cable and male jumper wires</td>
+        <td>OR a combination of an USB breakout cable and male jumper wires<br><br><br>
+            <blockquote>
+                <strong>⚠️ IMPORTANT:</strong> <br>
+                Please note, that you need a <em>basic</em> USB breakout cable.<br>
+                <strong>Do NOT use a USB UART cable.</strong>
+            </blockquote>
+        </td>
         <td><img src="https://github.com/user-attachments/assets/74254717-f968-44a8-83ed-c621af713db4" alt="USB Breakout and Jumper Wires"></td>
     </tr>
     <tr>
