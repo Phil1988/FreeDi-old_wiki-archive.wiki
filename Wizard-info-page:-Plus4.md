@@ -24,7 +24,7 @@ The second step is semi-automatic.<br>
    ![image](https://github.com/user-attachments/assets/357230e5-d6a2-465e-9e25-d11b73f7ba56)<br>
    It might look different for your toolhead, as different revisions have been installed in the machines.<br>
 
-2. Double tap the "reset" button.<br>
+2. Double tap the "reset" button (with something not conductive - a screwdriver is not good. Better use your fingers or a plastic/wooden piece).<br>
 
 This process will request katapult (the bootloader we have just installed) to go into boot mode.<br>
 In this mode, it is possible to install klipper.<br>
