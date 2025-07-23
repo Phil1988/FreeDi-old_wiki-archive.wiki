@@ -69,6 +69,51 @@ The standard clock seems to be too fast for them, thats why CLKDIV4 needed to be
 For some reason this doesnt even work any more on klipper 0.13.0-154.
 There is no higher divider selecteble on the menuconfig pre-compiling, so I made a "special" version for those affected.
 
+
+
+**For X3 series on FreeDi 2.00 only:**
+```
+# Put toolhead it in boot mode: Remove back cover, hold boot, click reset, release both
+
+# stop klipper so the USB device is free
+sudo systemctl stop klipper.service
+
+# unmount if it happens to be mounted; message will show if not mounted
+sudo umount /flash_mount
+sudo umount /dev/sda1
+
+# run lsblk and look for the UF2 drive with 128MB size (e.g. /dev/sda1)
+lsblk -o NAME,SIZE,LABEL,MOUNTPOINT
+
+# create mount poin tmount the Toolhead - ATTENTION! Check and adjust the path /dev/sda1
+sudo mkdir -p /flash_mount
+sudo mount /dev/sda1 /flash_mount
+
+# check that the drive is readable
+ls /flash_mount/INFO_UF2.TXT
+
+# THE FIRST IMPORTANT STEP: erase the current_firmware
+sudo cp ~/FreeDi/mainboard_and_toolhead_firmwares/v0.13.0-154/flash_nuke.uf2 /flash_mount
+
+# create mount poin tmount the Toolhead - ATTENTION! Check and adjust the path /dev/sda1
+sudo mkdir -p /flash_mount
+sudo mount /dev/sda1 /flash_mount
+
+# check that the drive is readable
+ls /flash_mount/INFO_UF2.TXT
+
+# THE SECOND IMPORTANT STEP: write my special klipper version:
+sudo cp ~/FreeDi/mainboard_and_toolhead_firmwares/v0.13.0-154/Toolhead_X3.uf2 /flash_mount
+
+# unmount if it happens to be mounted; message will show if not mounted
+sudo umount /flash_mount
+sudo umount /dev/sda1
+```
+
+
+
+
+
 **For Q1 Pro only:**
 Please download these attached zip files and unpack it and upload the *.uf2 firmwares to your `/home/mks/` folder:
 
