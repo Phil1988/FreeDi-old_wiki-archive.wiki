@@ -89,8 +89,8 @@ These printers need an extra minute of love **before** first boot:
 
 | Model | What to do |
 |-------|------------|
-| **Q1 Pro** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-#2:-Flashing-the-toolhead-(Q1-Pro)) |
-| **Plus 4** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-#2:-Flashing-the-toolhead-(Plus4)) |
+| **Q1 Pro** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro)) |
+| **Plus 4** | [Prepare the toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4)) |
 
 ## Power-up
 Switch the printer **on**.<br>
