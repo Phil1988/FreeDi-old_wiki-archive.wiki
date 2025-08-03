@@ -73,7 +73,7 @@ There is no higher divider selecteble on the menuconfig pre-compiling, so I made
 
 **For X3 series on FreeDi 2.00 only:**
 ```
-# Put toolhead it in boot mode: Remove back cover, hold boot, click reset, release both
+# Put your toolhead in boot mode: Remove back cover, hold boot, click reset, release both
 
 # stop klipper so the USB device is free
 sudo systemctl stop klipper.service
@@ -123,7 +123,7 @@ Please download these attached zip files and unpack it and upload the *.uf2 firm
 
 Then please do this:
 ```
-# Put toolhead it in boot mode: Remove back cover, hold boot, click reset, release both
+# Put your toolhead in boot mode: Remove back cover, hold boot, click reset, release both
 
 # stop klipper so the USB device is free
 sudo systemctl stop klipper.service
