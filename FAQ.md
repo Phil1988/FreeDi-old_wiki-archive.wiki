@@ -62,7 +62,7 @@ If not, contact the community on discord or open an issue or a dicussion here on
 
 
 <details>
-  <summary>My toolhead only visbile when in boot mode</summary>
+  <summary>My toolhead is only visbile when in boot mode</summary>
 
 This affects about 0.5% of users with a RP2040 toolhead MCU.
 The standard clock seems to be too fast for them, thats why CLKDIV4 needed to be used on klipper v0.12 (on FreeDi v1.x).
