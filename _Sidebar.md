@@ -38,7 +38,7 @@
 ## **Issues? Need help? (under construction)**
 * [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ) (under construction)
 * [Community](https://github.com/Phil1988/FreeDi/wiki/Community)
-* [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/Bugs!)
+* [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)
 ## Danger zone
 * [Flashing EMMC via USB Stick](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))
 ## **Knowledge base (under construction)**
