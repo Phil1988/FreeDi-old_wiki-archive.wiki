@@ -218,3 +218,15 @@ ExecStartPre=/bin/sleep 15
 
 Exit (CTRL+X), save the changes and reboot.
 </details>
+
+<details>
+  <summary>How do I reinstall FreeDi?</summary>
+
+Simply run this command, to delete, download and install FreeDi again:
+```
+cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./install.sh
+```
+</details>
+
+
+
