@@ -46,7 +46,6 @@ Be wary of updating Klipper! Make sure your configs don’t break after the upda
 ### Klipper Setup
 Follow Cartographer’s instructions here under **Klipper Setup**:<br>
 https://docs.cartographer3d.com/cartographer-probe/installation-and-setup/installation/klipper-setup
-etup
 
 Just install the software and update mainsail.cfg then move to the instructions below.
 
