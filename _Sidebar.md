@@ -43,7 +43,7 @@
 * [Flashing EMMC via USB Stick](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))
 ## **Knowledge base (under construction)**
 * [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)
-* [Menue guide](https://github.com/Phil1988/FreeDi/wiki/Menue-guide)
+* [Menu guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)
 * [Features](https://github.com/Phil1988/FreeDi/wiki/Features)
 * [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 ## **Restoring the stock firmware**
