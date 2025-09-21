@@ -36,15 +36,15 @@ This section provides the necessary hardware, software, and information to conve
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
 
 **Attention**: If your microSD cards has a hidden partition, you must format it entirely.<br>
-On Windows, I recommend formatting using **SDFormatter **and turn the "**FORMAT SIZE ADJUSTMENT**" option to "**ON**":<br>
+On Windows, I recommend formatting using **SDFormatter **:<br>
 <br>
     <p align="center">
       <img src="https://github.com/user-attachments/assets/23cc6649-9aa4-42c8-8dba-78e7244d251d" alt="formatter"> <img src="https://github.com/user-attachments/assets/308cd169-7343-412c-a7b0-f4d7b41ef31a" alt="formatter"><br>
-      SDFormatter 4
+      SDFormatter 4: Make sure to turn the "**FORMAT SIZE ADJUSTMENT**" option to "**ON**"
     </p>
 <br>
     <p align="center">
-      <img width="412" height="434" alt="image" src="https://github.com/user-attachments/assets/6847be28-1d31-44f3-a113-9f9d60da6b79" /><br>
+      <img width="412" height="434" alt="image" src="https://github.com/user-attachments/assets/edfffdef-4cb3-484b-9b09-5d2c74761536" /><br>
       SDFormatter 5
     </p>
 <br>
