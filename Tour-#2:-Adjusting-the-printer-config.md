@@ -65,8 +65,8 @@ api_key: XXXXXX
 klippy_socket: /home/mks/printer_data/comms/klippy.sock
 # Specify if you want to use the stable or beta channel. Caution: beta firmwares have more potential to have bugs.
 channel: stable
-# Enable FreeDi wizzard: True | False
-wizzard: True
+# Enable FreeDi wizard: True | False
+wizard: True
 
 # default values for on screen activation
 default_temp_extruder: 220
