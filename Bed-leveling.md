@@ -66,12 +66,14 @@ Using the instructions from the previous step, adjust each screw manually.<br>
 Turn the screws them precisely according to the specified number of full turns and minutes.<br>
 One turn clockwise means: One turn clockwise looking "from your screwdriver" to the screw.<br>
 
+**When finshed: Reattach the print bed.**
+
 #### For the Q1 Pro and Plus4
 Using the instructions from the previous step, adjust the print bed using the knobs on the bottom side.<br>
 Turn the knobs precisely according to the specified number of full turns and minutes.<br>
 One turn clockwise means: One turn clockwise looking "upside down" to the knob.<br>
 
-**When finshed: Reattach the print bed.**
+
 
 ### 4. Perform a Final Measurement  
 Once all screws have been adjusted, perform another measurement to verify the bed is level.  
