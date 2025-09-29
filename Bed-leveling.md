@@ -57,13 +57,19 @@ For detailed information, see the [Klipper Bed Leveling Guide](https://www.klipp
 
 ### 3. Adjust the Screws
 
+#### For the X3 series (X-Smart 3, X-Plus 3, X-Max 3)
 Lower the bed manually to about half way down.<br>
-Remove the print bed.<br>
+Remove the printing plate.<br>
 You will see 4 screws for the bed - they need to be adjusted.<br>
 They are countered with a nut from the bottom side, so losen it.<br>
 Using the instructions from the previous step, adjust each screw manually.<br>
 Turn the screws them precisely according to the specified number of full turns and minutes.<br>
-One turn clockwise means: Pne turn clockwise looking "from your screwdriver" to the screw.<br>
+One turn clockwise means: One turn clockwise looking "from your screwdriver" to the screw.<br>
+
+#### For the Q1 Pro and Plus4
+Using the instructions from the previous step, adjust the print bed using the knobs on the bottom side.<br>
+Turn the knobs precisely according to the specified number of full turns and minutes.<br>
+One turn clockwise means: One turn clockwise looking "upside down" to the knob.<br>
 
 **When finshed: Reattach the print bed.**
 
