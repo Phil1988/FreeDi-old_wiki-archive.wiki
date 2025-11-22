@@ -2,6 +2,8 @@ Calibrating the Z-offset is **mandatory**.
 This ensures proper first-layer adhesion and consistent print quality.
 
 
+### 1. Using the Display Menu (recommended)
+
 
 ## Methods to Calibrate the Z-Offset
 
@@ -55,3 +57,13 @@ gcode:
 
 
 By following one of these methods, you'll be able to successfully calibrate your Z-offset, ensuring your printer produces consistent and high-quality prints.
+
+## Why not using auto-z-calibrate?
+
+The Q1 Pro and Plus4 comes with 4 piezo sensors under the print bed. <br>
+In theory this would make it possible to measure the z-offset automatically. <br>
+In reality this does not work reliably for all users. <br>
+I [tested](https://github.com/frap129/qidi_auto_z_offset/issues/9#issuecomment-2868990054) the [qidi_auto_z_offset adaption of frap129](https://github.com/frap129/qidi_auto_z_offset) to make it availible for open klipper systems.. <br>
+It did not work on my Plus4 so I did not include it, but I have to say that it also didnt work on my Plus4 when it was a new unmodified (stock) system. <br>
+If you want to play with it, you can go and check the [auto_z_offset] section in the printer.cfg. <br>
+It does work for some users, but I can not include something, that I cant test myself and additionally does only work for a fraction of users :). <br>
