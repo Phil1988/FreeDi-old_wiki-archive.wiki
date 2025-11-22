@@ -28,7 +28,7 @@ Enter the following commands in the Console to start the calibration:<br>
 ```
 G28
 G1 X100 Y100
-SCREWS_TILT_CALCULATE
+PROBE_CALIBRATE
 ```
 ---
 
