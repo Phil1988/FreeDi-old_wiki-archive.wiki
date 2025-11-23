@@ -62,6 +62,14 @@ Edit printer.cfg and after the [mcu] section add a new section:<br>
 [mcu scanner]
 serial: /dev/serial/by-id/usb-Cartographer_614e_340022000E43304146393320-if00
 ```
+Comment by Phil1988:
+For the latest release of Cartographer, use this instead:
+```
+[mcu cartographer] # See https://www.klipper3d.org/Config_Reference.html#mcu
+serial: /dev/serial/by-id/usb-Cartographer_614e_34000D001943303854303720-if00
+restart_method: command # Not needed for probes using CAN. 
+```
+
 That is not your serial device, that is mine. Go get yours (ssh in and look to see what your device is called) and change that line to match. <br>
 This section needs to be added because we are going to reference the “scanner” in a few other areas of the file.<br>
 Comment out the **entire [probe] section**, and add a **[scanner] section**:
@@ -79,12 +87,34 @@ sensor: cartographer # this must be set as cartographer unless using IDM etc.
 sensor_alt: carto # alternate name to call commands. CARTO_TOUCH etc
 mesh_runs: 2 # Number of passes to make during mesh scan.
 ```
+
+Comment by Phil1988:
+For the latest release of Cartographer, use this instead:
+```
+[cartographer]
+# Offsets are measured from the centre of your coil, to the tip of your nozzle
+# on a level axis. It is vital that this is accurate.
+mcu: cartographer
+x_offset: 0 # This is the offset of your probe from the nozzle tip, to the centre of the coil.
+y_offset: 25 # This is the offset of your probe from the nozzle tip, to the centre of the coil.
+verbose: yes # For extra output
+```
+
 Near the Temperature sections, I added:
 ```
 [temperature_sensor Cartographer_MCU]
 sensor_type: temperature_mcu
 sensor_mcu: scanner
 min_temp: 0
+max_temp: 105
+```
+Comment by Phil1988:
+For the latest release of Cartographer, use this instead:
+```
+[temperature_sensor cartographer]
+sensor_type: temperature_mcu
+sensor_mcu: cartographer
+min_temp: 5
 max_temp: 105
 ```
 My complete changed [bed_mesh] section:
