@@ -72,7 +72,7 @@ Use 300x300px and 96x96px thumbnails:<br>
 <br>
 <br>
 
-**For X-Smart 3 users:**
+**For X-Smart3 and Q1 Pro users:**
 <br>
 Use 150x150px and 48x48px thumbnails:<br>
 `150x150/PNG, 48x48/PNG`<br>
