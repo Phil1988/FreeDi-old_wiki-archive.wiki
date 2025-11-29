@@ -1,10 +1,10 @@
 <details>
   <summary>Screen update gets stuck during firmware update</summary>
 
-It can occasionally happen that the flash process gets stuck.
-This problem is known and is caused by a serial overload during the flash process.
-In this case, please simply switch off the printer and switch it on again.
-FreeDi will detect the corrupted screen firmware and start to flash the firmware again.
+It can occasionally happen that the flash process gets stuck.<br>
+This problem is known and is caused by a serial overload during the flash process.<br>
+In this case, please simply switch off the printer and switch it on again.<br>
+FreeDi will detect the corrupted screen firmware and start to flash the firmware again.<br>
 Sometimes it needs several attempts.
 </details>
 
@@ -231,16 +231,17 @@ cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi &
 <details>
   <summary>I have installed/updated something, and now FreeDi/the screen doesnt work</summary>
 
-If you see a log/debug message saying:
-`Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected' ` it tells you that you installed an older version of pyserial.
-You must have at least v3.5 for FreeDi to work.
+If you see a log/debug message saying:<br>
+`Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected'`
+It tells you that you installed an older version of pyserial.<br>
+You must have at least v3.5 for FreeDi to work.<br>
 To solve this, please install pyserial 3.5 (or higher) by doing this:
 ```
 /home/mks/klippy-env/bin/python3 -m pip install pyserial==3.5
 ```
 
-If you updated klipper, it will delete the klipper (-> klippy/extras) folder and break symlinks by that.
-On FreeDi v2.03 and later I included a auto-repair-mechanism for that.
+If you updated klipper, it will delete the klipper (-> klippy/extras) folder and break symlinks by that.<br>
+On FreeDi v2.03 and later I included a auto-repair-mechanism for that.<br>
 Everyone else can simply run the installation script to fix this:
 ```
 cd ~/FreeDi && ./install.sh
