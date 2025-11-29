@@ -228,5 +228,27 @@ cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi &
 ```
 </details>
 
+<details>
+  <summary>I have installed/updated something, and now FreeDi/the screen doesnt work</summary>
+
+If you see a log/debug message saying:
+`Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected' ` it tells you that you installed an older version of pyserial.
+You must have at least v3.5 for FreeDi to work.
+To solve this, please install pyserial 3.5 (or higher) by doing this:
+```
+/home/mks/klippy-env/bin/python3 -m pip install pyserial==3.5
+```
+
+If you updated klipper, it will delete the klipper (-> klippy/extras) folder and break symlinks by that.
+On FreeDi v2.03 and later I included a auto-repair-mechanism for that.
+Everyone else can simply run the installation script to fix this:
+```
+cd ~/FreeDi && ./install.sh
+```
+
+
+</details>
+
+
 
 
