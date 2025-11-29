@@ -230,9 +230,9 @@ cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi &
 
 <details>
   <summary>I have installed/updated something, and now FreeDi/the screen doesnt work</summary>
-
+<br>
 If you see a log/debug message saying:<br>
-`Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected'`
+`Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected'`<br>
 It tells you that you installed an older version of pyserial.<br>
 You must have at least v3.5 for FreeDi to work.<br>
 To solve this, please install pyserial 3.5 (or higher) by doing this:
