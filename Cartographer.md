@@ -198,6 +198,22 @@ BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5
 CARTOGRAPHER_TOUCH ; Perform touch probe
 {% endif %}
 ```
+
+Comment by Phil1988:<br>
+**For the latest release of Cartographer, use this instead:**
+```
+[gcode_macro G29]
+variable_k:1
+gcode:
+{% if k|int==1 %}
+BED_MESH_CLEAR
+; Clear levelling data
+BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5
+; Start adaptive meshing
+CARTOGRAPHER_TOUCH_HOME ; Perform touch probe
+{% endif %}
+```
+
 If everything went well, you should be done.
 
 
