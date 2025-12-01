@@ -3,7 +3,19 @@ However a full image backup never hurts and will help if you want to revert back
 ...for whatever insane reason you might have ;)
 
 ## Basic backup:
+There are two ways to create a basic backup of your printer configuration:
 
+
+### Method 1: Browser-based backup (beginner friendly)
+
+> [!IMPORTANT]
+> Your browser or operating system may block the downloaded files, claiming `*.cfg` might be potentially dangerous.<br>
+> So please make sure to have them downloaded properly (and these are by the way NOT dangerous for your PC 😅)
+
+<details>
+  <summary>Click here to see the guide</summary>
+
+<br>
 Use your favorite browser to access your printer.<br>
 For the stock printer use the port 10088: http//YourPrintersIPaddess:10088<br>
 For non stock printers no port (default 80): http//YourPrintersIPaddess
@@ -21,8 +33,147 @@ For non stock printers no port (default 80): http//YourPrintersIPaddess
 ![image](https://github.com/user-attachments/assets/3f13d7f6-9036-4058-b3ec-4753a9ffcacb)
 1. Go to Machine [1]
 2. Check all the files in the config path [2]
-3. Klick download to save the zip compressed config [3]
+3. Click download to save the zip compressed config [3]
 4. Save it somewhere, where you can find it later ;)
+
+
+</details>
+
+### Method 2: SSH-based backup (recommended if you are familiar with the SSH terminal)
+
+<details>
+  <summary>Click here to see the guide</summary>
+
+<br>
+
+This method is faster and less tedious than downloading files individually.
+
+---
+
+### Step 1 — Create a backup archive on the printer
+
+SSH into your printer with the default password `makerbase` (unless changed).  
+Then run:
+
+```bash
+cd ~
+tar czf klipper-config-backup.tar.gz klipper_config
+```
+
+You should now have:
+
+```
+/home/mks/klipper-config-backup.tar.gz
+```
+
+Verify the backup:
+
+```bash
+ls -lh klipper-config-backup.tar.gz
+```
+
+---
+
+### Step 2 — Download it to your computer
+
+Download the file using an SFTP client such as **WinSCP** from:  
+`/home/mks/klipper-config-backup.tar.gz`
+
+Alternatively, download via command line:
+
+#### **Windows (PowerShell or CMD)**
+
+```powershell
+scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz %USERPROFILE%\Downloads\
+```
+
+Or in PowerShell:
+
+```powershell
+scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz $env:USERPROFILE\Downloads\
+```
+
+**Note for Windows users:**  
+Windows 10 (1809+) and Windows 11 include OpenSSH by default.  
+If `scp` is missing, install it via:  
+**Settings → Apps → Optional Features → Add "OpenSSH Client"**
+
+#### **If you're using Tailscale**
+
+```bash
+scp mks@100.x.y.z:/home/mks/klipper-config-backup.tar.gz ~/Downloads/
+```
+
+(Windows users: replace `~/Downloads/` with the Windows path above)
+
+#### **If SCP hangs or stalls (legacy mode)**
+
+```bash
+scp -O mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz ~/Downloads/
+```
+
+(Windows users: adjust the path accordingly)
+
+#### **Mac/Linux**
+
+```bash
+scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz ~/Downloads/
+```
+
+---
+
+### Optional: One-liner that streams directly to your PC
+
+No file is created on the printer — data streams directly to your PC.
+
+#### **Windows (PowerShell)**
+
+```powershell
+ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" | Set-Content -Path "$env:USERPROFILE\Downloads\klipper-config-backup.tar.gz" -Encoding Byte
+```
+
+#### **Windows (CMD)**
+
+```cmd
+ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" > %USERPROFILE%\Downloads\klipper-config-backup.tar.gz
+```
+
+#### **Mac/Linux**
+
+```bash
+ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" > ~/Downloads/klipper-config-backup.tar.gz
+```
+
+---
+
+### Restore instructions
+
+If you reflash or reinstall, use:
+
+#### **Windows**
+
+```powershell
+scp %USERPROFILE%\Downloads\klipper-config-backup.tar.gz mks@PRINTER_IP:/home/mks/
+ssh mks@PRINTER_IP "tar xzf klipper-config-backup.tar.gz"
+```
+
+Or:
+
+```powershell
+scp $env:USERPROFILE\Downloads\klipper-config-backup.tar.gz mks@PRINTER_IP:/home/mks/
+ssh mks@PRINTER_IP "tar xzf klipper-config-backup.tar.gz"
+```
+
+#### **Mac/Linux**
+
+```bash
+scp ~/Downloads/klipper-config-backup.tar.gz mks@PRINTER_IP:/home/mks/
+ssh mks@PRINTER_IP "tar xzf klipper-config-backup.tar.gz"
+```
+
+This will restore the full `klipper_config` directory.
+
+</details>
 
 
 ***
