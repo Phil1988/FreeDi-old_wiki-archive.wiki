@@ -20,7 +20,7 @@ sudo systemctl stop FreeDi.service
 ```
 Then, run the following command in your terminal:
 ```
-cd ~/FreeDi/FreeDiLCD && ~/klippy-env/bin/python3 start.py -debug
+cd ~/FreeDi/FreeDiLCD && sudo ~/klippy-env/bin/python3 start.py -debug
 ```
 This will output debug messages which will help me helping you :)
 
