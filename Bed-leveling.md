@@ -1,4 +1,8 @@
-To achieve the best print results, manual bed leveling is highly recommended.
+# Bed Leveling Guide
+
+Manual bed leveling is the foundation for reliable, high-quality prints and highly recommended.
+
+> **⚠️ Quick Context:** This guide covers **manual bed leveling** (adjusting screws to make the bed parallel). We create a bed mesh *before* leveling to measure how tilted the bed is, not to compensate for it. Bed meshing happens automatically during prints after you've leveled manually.
 
 ## Why Bed Leveling is Important  
 Out of the box, the print bed is often not perfectly level. An uneven bed can lead to poor and unreliable print results. If your bed is significantly tilted, this step is crucial to ensure high-quality and consistent prints.
@@ -19,7 +23,6 @@ To calculate the necessary adjustments for manual bed leveling, follow these ste
     ![image](https://github.com/user-attachments/assets/024139fa-e740-4e44-a3be-1710fb497927)<br>
     Save it:<br>
     ![image](https://github.com/user-attachments/assets/fa1b8885-8592-4e42-9b17-1ddb5a46b18c)
-
 
 3. 1. Start the Bed Level Macro:<br>
   ![image](https://github.com/user-attachments/assets/58c0b149-e9df-4c8a-97b8-a841c036cf83)
@@ -64,9 +67,10 @@ You will see 4 screws for the bed - they need to be adjusted.<br>
 They are countered with a nut from the bottom side, so losen it.<br>
 Using the instructions from the previous step, adjust each screw manually.<br>
 Turn the screws them precisely according to the specified number of full turns and minutes.<br>
-One turn clockwise means: One turn clockwise looking "from your screwdriver" to the screw.<br>
+**"One turn clockwise"** means: One turn clockwise looking "from your screwdriver to the screw".<br>
 
-When finshed: Reattach the print bed ;)
+
+When finished: Reattach the print bed ;)
 
 #### For the Q1 Pro and Plus4
 Using the instructions from the previous step, adjust the print bed using the knobs on the bottom side.<br>
@@ -91,3 +95,7 @@ Once all screws have been adjusted, perform another measurement to verify the be
 
 
 By following these steps, your print bed should now be properly leveled, ensuring better and more reliable print results.
+
+---
+
+**Next Step:** [Z-Offset Calibration (Coarse) →](https://github.com/Phil1988/FreeDi/wiki/Z-Offset-Calibration)
