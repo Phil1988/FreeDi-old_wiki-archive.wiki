@@ -1,4 +1,4 @@
-# Z-Offset Calibration (Coarse)
+## What is this for?
 
 > **⚠️ Quick Context:** This is the **coarse** Z-offset calibration (getting "close enough"). After this, you'll use test prints to fine-tune it perfectly. Make sure you've completed [bed leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide) first!
 
