@@ -182,7 +182,3 @@ Re-leveling the bed changes its physical position, which invalidates your carefu
 ---
 
 **Next Step:** [Input Shaping Calibration →](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration)
-
-**See Also:**
-- [Initial Setup & Calibration Overview](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-and-Calibration-Overview)
-- [PID Tuning Guide](https://github.com/Phil1988/FreeDi/wiki/PID-Tuning-Guide)
