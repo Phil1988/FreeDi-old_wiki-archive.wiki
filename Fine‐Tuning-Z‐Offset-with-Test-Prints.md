@@ -1,4 +1,4 @@
-# Fine-Tuning Z-Offset with Test Prints
+# What are we doing now?
 
 After completing the coarse Z-offset calibration, it's time to fine-tune it for perfect first layer adhesion. This method is much more accurate than the paper test because you can see and adjust the actual print quality in real-time.
 
