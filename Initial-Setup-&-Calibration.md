@@ -4,7 +4,7 @@
 
 After installing FreeDi, you need to calibrate your printer to ensure high-quality prints. This page explains what each step does and why there is a critical order you should follow.
 
-**⚠️ IMPORTANT: Follow the exact order below!** Performing steps out of order can invalidate previous calibration work.
+**⚠️ IMPORTANT:** Performing steps out of order can invalidate previous calibration work.
 
 ---
 
