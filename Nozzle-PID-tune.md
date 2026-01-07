@@ -69,7 +69,7 @@ You can also perform the PID tuning by using the "NOZZLE PID TUNE" macro in Main
 [gcode_macro NOZZLE_PID_TUNE]
 description: "Perform PID tuning for the nozzle heater"
 gcode:
-    PID_CALIBRATE HEATER=extruder TARGET=220                                                                    ; PID tune the nozzle
+    PID_CALIBRATE HEATER=extruder TARGET=220
 ```
 
 ![image](https://github.com/user-attachments/assets/366b46bd-ecb0-46cb-a658-2cd70ef28032)
