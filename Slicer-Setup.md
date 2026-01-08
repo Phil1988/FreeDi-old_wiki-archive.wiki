@@ -5,6 +5,8 @@ You can start printing immediately using standard G-code and this section is ful
 
 However, configuring your slicer for FreeDi enables additional features that improve the printing experience and efficiency.
 
+> **⚠️ Quick Context:** Basic slicing works immediately. Configuration takes ~15 minutes and adds improved thumbnails, smarter preheating, and model-specific optimizations.
+
 ---
 
 ## What Slicer Configuration Adds
