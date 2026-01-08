@@ -65,12 +65,11 @@ Don't forget to save this profile so that your changes take effect :)
 ### Improving thumbnail quality
 
 <br>
-Use 150x150px and 48x48px thumbnails:<br>
-`150x150/PNG, 48x48/PNG`<br>
-<br>
-**For Qidi Slicer**:<br>
+Use 150x150px and 48x48px thumbnails:
+
+`150x150/PNG, 48x48/PNG`
+
 ![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
-<br>
 
 
 ### Start G-code
@@ -92,12 +91,11 @@ Use 150x150px and 48x48px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Qidi Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
-<br>
 
 
 ### Start G-code
@@ -120,12 +118,11 @@ Use 300x300px and 96x96px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Qidi Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
-<br>
 
 
 ### Start G-code
@@ -148,12 +145,11 @@ Use 300x300px and 96x96px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 150x150px and 48x48px thumbnails:<br>
-`150x150/PNG, 48x48/PNG`<br>
-<br>
-**For Qidi Slicer**:<br>
+Use 150x150px and 48x48px thumbnails:
+
+`150x150/PNG, 48x48/PNG`
+
 ![image](https://github.com/user-attachments/assets/9c0a5f83-f551-4ef2-83cc-c06876d6214d)
-<br>
 
 
 ### Start G-code
@@ -176,12 +172,11 @@ Use 150x150px and 48x48px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Qidi Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/f7246eec-3c11-4530-a293-5764f039577d)
-<br>
 
 
 ### Start G-code
