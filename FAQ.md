@@ -1,4 +1,4 @@
-<details>
+<details id="screen_stuck">
   <summary>Screen update gets stuck during firmware update</summary>
 
 It can occasionally happen that the flash process gets stuck.<br>
