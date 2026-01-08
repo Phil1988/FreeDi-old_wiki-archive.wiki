@@ -64,12 +64,11 @@ Don't forget to save this profile so that your changes take effect :)
 ### Improving thumbnail quality
 
 <br>
-Use 150x150px and 48x48px thumbnails:<br>
-`150x150/PNG, 48x48/PNG`<br>
-<br>
-**For Orca Slicer**:<br>
+Use 150x150px and 48x48px thumbnails:
+
+`150x150/PNG, 48x48/PNG`
+
 ![image](https://github.com/user-attachments/assets/63cbf766-2f1c-43a4-94d2-5e573a58a876)
-<br>
 
 
 ### Start G-code
@@ -91,12 +90,11 @@ Use 150x150px and 48x48px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Orca Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
-<br>
 
 
 ### Start G-code
@@ -119,12 +117,11 @@ Use 300x300px and 96x96px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Orca Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
-<br>
 
 
 ### Start G-code
@@ -147,12 +144,11 @@ Use 300x300px and 96x96px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 150x150px and 48x48px thumbnails:<br>
-`150x150/PNG, 48x48/PNG`<br>
-<br>
-**For Orca Slicer**:<br>
+Use 150x150px and 48x48px thumbnails:
+
+`150x150/PNG, 48x48/PNG`
+
 ![image](https://github.com/user-attachments/assets/63cbf766-2f1c-43a4-94d2-5e573a58a876)
-<br>
 
 
 ### Start G-code
@@ -175,12 +171,11 @@ Use 150x150px and 48x48px thumbnails:<br>
 ### Improving thumbnail quality
 
 <br>
-Use 300x300px and 96x96px thumbnails:<br>
-`300x300/PNG, 96x96/PNG`<br>
-<br>
-**For Orca Slicer**:<br>
+Use 300x300px and 96x96px thumbnails:
+
+`300x300/PNG, 96x96/PNG`
+
 ![image](https://github.com/user-attachments/assets/02feee20-8d18-4180-8afb-ed2be5b3f367)
-<br>
 
 
 ### Start G-code
