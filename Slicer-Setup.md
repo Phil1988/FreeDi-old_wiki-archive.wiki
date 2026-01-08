@@ -1,4 +1,4 @@
-# Slicer Setup
+# Is this step needed?
 
 FreeDi works out of the box with any slicer without special configuration.<br>
 You can start printing immediately using standard G-code and this section is fully optional.<br>
