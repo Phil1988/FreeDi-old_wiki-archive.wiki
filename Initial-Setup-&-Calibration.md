@@ -38,7 +38,7 @@ Optimizes heating of the nozzle and the bed for stable temperatures without over
 |------|-----------|------|-----------------|
 | **1** | [Manual Bed Leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide) | ~30 min | Tilted beds can cause several issues. This is the first important step |
 | **2** | [Z-Offset (Coarse)](https://github.com/Phil1988/FreeDi/wiki/Z-Offset-Calibration) | 1 min | Gets you "close enough" to start printing |
-| **3** | [Z-Offset (Fine)](https://github.com/Phil1988/FreeDi/wiki/Fine-Tuning-Z-Offset-with-Test-Prints) | 4 min | Perfects first layer adhesion |
+| **3** | [Z-Offset (Fine)](https://github.com/Phil1988/FreeDi/wiki/Fine-Tuning-Z-Offset-with-Test-Prints) | 4-10 min | Perfects first layer adhesion |
 | **4** | [Input Shaping](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration) | 10 min | Can be done anytime |
 | **5** | [PID Tuning](https://github.com/Phil1988/FreeDi/wiki/PID-Tuning-Guide) | 20-30 min | Can be done anytime |
 
