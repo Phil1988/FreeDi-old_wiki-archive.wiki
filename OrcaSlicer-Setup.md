@@ -6,7 +6,7 @@ Configuring OrcaSlicer for optimal FreeDi integration: FreeDi-specific tweaks, i
 
 **Jump to your printer model:**
 - [Installation](#installation) (required for all models)
-- [General settings (applies to all models)](test)
+- [General settings (applies to all models)](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup#general-settings-applies-to-all-models)
 - [X-Smart3](#x-smart3)
 - [X-Plus3](#x-plus3)
 - [X-Max3](#x-max3)
