@@ -1,4 +1,4 @@
-# Updating FreeDi
+# What ist this about?
 
 This guide explains how to keep your FreeDi installation up-to-date, including the screen firmware, Klipper, Mainsail, and other system components.<br>
 You dont have do any updates - if the system is working and you dont notice any bugs or missing features, feel free to stay on this version :)<br>
