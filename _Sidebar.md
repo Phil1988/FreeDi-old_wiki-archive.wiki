@@ -6,18 +6,18 @@
   * [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)
   * [Additional Video Guide for the X‐Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 ## Installation guide
-  ### Before You Start
+  #### Before You Start
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
   * [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
   * ⭐[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
 
-  ### ⭐Tour #1: Fresh installations
+  #### ⭐Tour #1: Fresh installations
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
   * Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)
   * Q1 Pro only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))
   * Plus4 only: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
 
-  ### Tour #2: For open system users (advanced)
+  #### Tour #2: For open system users (advanced)
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
   * Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)
   * Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
@@ -25,14 +25,14 @@
 ## Initial Calibration
   * [**Key terms and WHY**](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)
   
-  ### Manual Bed Leveling
+  #### Manual Bed Leveling
   * ⭐[Bed Leveling Guide](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide)
 
-  ### Core Calibration
+  #### Core Calibration
   * ⭐[Z-Offset Calibration (Coarse)](https://github.com/Phil1988/FreeDi/wiki/Z%E2%80%90Offset-Calibration-(Coarse))
   * ⭐[Fine-Tuning Z-Offset with Test Prints](https://github.com/Phil1988/FreeDi/wiki/Fine%E2%80%90Tuning-Z%E2%80%90Offset-with-Test-Prints)
   
-  ### Recommended Tuning
+  #### Recommended Tuning
   * ⭐[Input Shaping Calibration](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration)
   * ⭐[Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune) (recommended)
   * ⭐[Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune) (recommended)
