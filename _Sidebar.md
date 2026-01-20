@@ -34,8 +34,8 @@
   
   #### Recommended Tuning
   * ⭐[Input Shaping Calibration](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration)
-  * ⭐[Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune) (recommended)
-  * ⭐[Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune) (recommended)
+  * ⭐[Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune)
+  * ⭐[Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)
 
 ## Post-Setup (Optional)
   * [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)
