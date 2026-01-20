@@ -45,9 +45,9 @@
   * [Changing the system time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
 
 ## Slicer Setup
-  * [Slicer Setup]https://github.com/Phil1988/FreeDi/wiki/Slicer-Setup
-  * [OrcaSlicer Setup]https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup
-  * [QIDI Slicer Setup]https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup
+  * [Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/Slicer-Setup)
+  * [OrcaSlicer Setup](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)
+  * [QIDI Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
 
 ## Configuration
   * New to Klipper? [Configuration Basics for Beginners](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)
