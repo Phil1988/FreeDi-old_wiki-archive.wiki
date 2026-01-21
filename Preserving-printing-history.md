@@ -1,6 +1,8 @@
 This section is only for users who wants to keep their print history/statisics. <br>
 If its not important for you, simply skip this step :)
 
+> Thanks @MarkusKgit for big parts of the following guide!
+
 There are 2 ways of how to backup this:
 1. Manual backup (recommended)
 2. Backup script
