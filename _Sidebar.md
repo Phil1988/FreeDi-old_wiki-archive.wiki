@@ -10,6 +10,7 @@
   * [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)
   * [Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)
   * ⭐[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
+  * [Preserving printing history](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)
 
   #### ⭐Tour #1: Fresh installations
   * Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)
