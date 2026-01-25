@@ -120,3 +120,8 @@ Start the restore script on your database:
 ```
 sudo service moonraker start
 ```
+
+## Next Chapter:
+[Installation Tour #1: You have a stock system or want to start fresh (recommended)](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)<br>
+OR<br>
+[Installation Tour #2: You have already installed a custom OS and only want to add FreeDi to get the Display funtionality](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
