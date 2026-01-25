@@ -12,7 +12,7 @@ After installing FreeDi, you need to calibrate your printer to ensure high-quali
 
 ### Bed Leveling vs. Bed Meshing
 
-- **Bed Leveling (Manual)**: Physically adjusting the bed screws to make the bed parallel to the nozzle's movement plane. This is a **mechanical adjustment**. This is key for nice prints.
+- **Bed Leveling (Manual)**: Physically adjusting the bed screws to make the bed parallel to the nozzle's movement plane. This is a **mechanical adjustment**. This is key for nice prints. Some printers (Q1 and later) claim to have auto leveling, but they don't -> They have only 2 moving z axis (not enough for full parallel adjustments).
   
 - **Bed Meshing (Automatic)**: Software compensation that measures the bed surface and adjusts Z-height during printing. This does **NOT** replace manual bed leveling.
 
