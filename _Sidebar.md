@@ -33,8 +33,8 @@
 &nbsp;&nbsp;⭐ [Fine-Tuning Z-Offset with Test Prints](https://github.com/Phil1988/FreeDi/wiki/Fine%E2%80%90Tuning-Z%E2%80%90Offset-with-Test-Prints)<br>
 &nbsp;&nbsp;<b>Recommended Tuning</b><br>
 &nbsp;&nbsp;⭐ [Input Shaping Calibration](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration)<br>
-&nbsp;&nbsp;⭐ [Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune)<br>
-&nbsp;&nbsp;⭐ [Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)
+&nbsp;&nbsp;⭐ [Nozzle PID Tuning](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-Tuning)<br>
+&nbsp;&nbsp;⭐ [Bed PID Tuning](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-Tuning)
 <br>------------------------------------------------------<br>
 **POST-SETUP (Optional)**  
 &nbsp;&nbsp;[Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)<br>
