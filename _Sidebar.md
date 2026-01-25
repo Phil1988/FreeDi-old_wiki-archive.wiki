@@ -2,11 +2,11 @@
 ⭐ ← Recommended step (Yes, also to YOU 😜)<br>
 [Home](https://github.com/Phil1988/FreeDi/wiki)
 <br>------------------------------------------------------<br>
-**Video guides**  
+**VIDEO GUIDES**  
 &nbsp;&nbsp;[Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)<br>
 &nbsp;&nbsp;[Additional Video Guide for the X-Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 <br>------------------------------------------------------<br>
-**INSTALLATION GUIDE**  
+**INSTALLATION GUIDE**<br>
 &nbsp;&nbsp;Before You Start<br>
 &nbsp;&nbsp;[Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)<br>
 &nbsp;&nbsp;[Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)<br>
@@ -24,7 +24,7 @@
 &nbsp;&nbsp;Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)<br>
 &nbsp;&nbsp;Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
 <br>------------------------------------------------------<br>
-**Initial Calibration**  
+**INITIAL CALIBRATION**  
 &nbsp;&nbsp;[Key terms and WHY](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)<br>
 &nbsp;&nbsp;<b>Manual Bed Leveling</b><br>
 &nbsp;&nbsp;⭐ [Bed Leveling Guide](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide)<br>
@@ -36,37 +36,37 @@
 &nbsp;&nbsp;⭐ [Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune)<br>
 &nbsp;&nbsp;⭐ [Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)
 <br>------------------------------------------------------<br>
-**Post-Setup (Optional)**  
+**POST-SETUP (Optional)**  
 &nbsp;&nbsp;[Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)<br>
 &nbsp;&nbsp;[Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))<br>
 &nbsp;&nbsp;[Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)<br>
 &nbsp;&nbsp;[Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)<br>
 &nbsp;&nbsp;[Changing the system time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
 <br>------------------------------------------------------<br>
-**Slicer Setup**  
+**SLICER SETUP**  
 &nbsp;&nbsp;⭐ [Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/Slicer-Setup)<br>
 &nbsp;&nbsp;[OrcaSlicer Setup](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)<br>
 &nbsp;&nbsp;[QIDI Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
 <br>------------------------------------------------------<br>
-**Configure FreeDi and stay tuned**  
+**ADJUSTING FreeDi AND UPDATING**  
 &nbsp;&nbsp;[Configuration Basics for Beginners](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)<br>
 &nbsp;&nbsp;⭐ [Configuration Files](https://github.com/Phil1988/FreeDi/wiki/Configuration-Files)<br>
 &nbsp;&nbsp;[Advanced Configuration Section](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)<br>
 &nbsp;&nbsp;⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
 <br>------------------------------------------------------<br>
-**Addons / Extensions**  
+**ADDONS / EXTENSIONS**  
 &nbsp;&nbsp;[Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)<br>
 &nbsp;&nbsp;[Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
 <br>------------------------------------------------------<br>
-**Getting help**  
+**GeETTING HELP**  
 &nbsp;&nbsp;[FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)<br>
 &nbsp;&nbsp;[Community](https://github.com/Phil1988/FreeDi/wiki/Community)<br>
 &nbsp;&nbsp;[How to report bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)
 <br>------------------------------------------------------<br>
-**Danger zone**  
+**DANGER ZONE**  
 &nbsp;&nbsp;[Flashing EMMC via USB Stick](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))
 <br>------------------------------------------------------<br>
-**Knowledge base (under construction)**  
+**KNOWLEDGE BASE (under construction)**  
 &nbsp;&nbsp;[Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)<br>
 &nbsp;&nbsp;[Menu guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)<br>
 &nbsp;&nbsp;[Features](https://github.com/Phil1988/FreeDi/wiki/Features)<br>
