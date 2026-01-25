@@ -98,4 +98,4 @@ By following these steps, your print bed should now be properly leveled, ensurin
 
 ---
 
-**Next Step:** [Z-Offset Calibration (Coarse) →](https://github.com/Phil1988/FreeDi/wiki/Z-Offset-Calibration)
+**Next Step:** [Z-Offset Calibration (Coarse) →](https://github.com/Phil1988/FreeDi/wiki/Z%E2%80%90Offset-Calibration-(Coarse))
