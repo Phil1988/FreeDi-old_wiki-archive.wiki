@@ -154,4 +154,4 @@ By following one of these methods, you can successfully calibrate Input Shaping 
 
 ---
 
-**Next Step:** [Nozzle PID Tuning →](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune)
+**Next Step:** [Nozzle PID Tuning →](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-Tuning)
