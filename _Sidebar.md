@@ -2,7 +2,7 @@
 ⭐ ← Recommended step
 
 [Home](https://github.com/Phil1988/FreeDi/wiki)
-<br>-------------------------------<br>
+<br>-----------------------------------------------------<br>
 **Video guide**  
 [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)<br>
 [Additional Video Guide for the X-Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
