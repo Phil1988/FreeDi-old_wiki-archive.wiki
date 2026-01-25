@@ -153,4 +153,4 @@ This coarse calibration gets you "close enough" to print, but it's not perfect. 
 
 ---
 
-**Next Step:** [Fine-Tuning Z-Offset with Test Prints →](https://github.com/Phil1988/FreeDi/wiki/Fine-Tuning-Z-Offset-with-Test-Prints)
+**Next Step:** [Fine-Tuning Z-Offset with Test Prints →](https://github.com/Phil1988/FreeDi/wiki/Fine%E2%80%90Tuning-Z%E2%80%90Offset-with-Test-Prints)
