@@ -2,11 +2,11 @@
 ⭐ ← Recommended step
 
 [Home](https://github.com/Phil1988/FreeDi/wiki)
-<br>---------------------------------------------------------<br>
+<br>------------------------------------------------------<br>
 **Video guide**  
 [Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)<br>
 [Additional Video Guide for the X-Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Installation guide**  
 Before You Start<br>
 [Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)<br>
@@ -24,7 +24,7 @@ Plus4: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Fl
 Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)<br>
 Step 2: [Adjusting the printer config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)<br>
 Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Initial Calibration**  
 [Key terms and WHY](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)<br>
 <b>Manual Bed Leveling</b><br>
@@ -36,46 +36,46 @@ Step 3: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-I
 ⭐ [Input Shaping Calibration](https://github.com/Phil1988/FreeDi/wiki/Input-Shaping-Calibration)<br>
 ⭐ [Nozzle PID tune](https://github.com/Phil1988/FreeDi/wiki/Nozzle-PID-tune)<br>
 ⭐ [Bed PID tune](https://github.com/Phil1988/FreeDi/wiki/Bed-PID-tune)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Post-Setup (Optional)**  
 [Wifi activation](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)<br>
 [Expanding the filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))<br>
 [Installing a camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)<br>
 [Post install and config section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section)<br>
 [Changing the system time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Slicer Setup**  
 ⭐ [Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/Slicer-Setup)<br>
 [OrcaSlicer Setup](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)<br>
 [QIDI Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Configure FreeDi and stay tuned**  
 [Configuration Basics for Beginners](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)<br>
 ⭐ [Configuration Files](https://github.com/Phil1988/FreeDi/wiki/Configuration-Files)<br>
 [Advanced Configuration Section](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)<br>
 ⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Addons / Extensions**  
 [Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)<br>
 [Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Getting help**  
 [FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)<br>
 [Community](https://github.com/Phil1988/FreeDi/wiki/Community)<br>
 [How to report bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Danger zone**  
 [Flashing EMMC via USB Stick](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Knowledge base (under construction)**  
 [Interaction between software and the display](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)<br>
 [Menu guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)<br>
 [Features](https://github.com/Phil1988/FreeDi/wiki/Features)<br>
 [Future features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Restoring the stock firmware**  
 [For Plus4](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
-<br>-------------------------------<br>
+<br>------------------------------------------------------<br>
 **Archive**  
 <b>Installation guide for FreeDi v1.XX</b><br>
 [Introduction](https://github.com/Phil1988/FreeDi/wiki/Installation-guide)<br>
