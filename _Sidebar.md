@@ -6,7 +6,7 @@
 &nbsp;&nbsp;[Video guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)<br>
 &nbsp;&nbsp;[Additional Video Guide for the X-Smart 3](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 <br>------------------------------------------------------<br>
-**Installation guide**  
+**INSTALLATION GUIDE**  
 &nbsp;&nbsp;Before You Start<br>
 &nbsp;&nbsp;[Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)<br>
 &nbsp;&nbsp;[Important note about backups](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)<br>
