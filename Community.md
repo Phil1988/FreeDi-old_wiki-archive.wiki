@@ -27,9 +27,8 @@ We believe open communication is key to building a strong and innovative communi
 ---
 
 ## 🎮 Join Us on Discord  
-Looking for real-time interaction? Join our vibrant Discord channel: [FreeDi Community Discord](https://discord.gg/dWD6zppV6p).  
-Scroll down to find the FreeDi subchannel:<br>
-![image](https://github.com/user-attachments/assets/8a298cfe-bbba-4f61-80b5-e868f673aa14)
+Looking for real-time interaction? Join our vibrant [FreeDi Discord Server](https://discord.gg/jz65Wvzk).  
+
 
 Here, you can:  
 - Connect with like-minded individuals.  
@@ -39,7 +38,7 @@ Here, you can:
 
 Our Discord server is a welcoming space for everyone passionate about FreeDi and its endless possibilities.  
 
-**Note:** While Discord is great for real-time chatting, please remember that bugs, issues, and feature requests should be submitted via [GitHub Issues](https://github.com/Phil1988/FreeDi/issues).  
+**Note:** While Discord is great for real-time chatting, please notice that bugs, issues, and feature requests is prefered to be opened at the [GitHub Issues](https://github.com/Phil1988/FreeDi/issues).  
 I might not always be available to review everything on Discord 24/7 😉.  
 
 ---  
