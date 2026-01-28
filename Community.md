@@ -27,7 +27,7 @@ We believe open communication is key to building a strong and innovative communi
 ---
 
 ## 🎮 Join Us on Discord  
-Looking for real-time interaction? Join our vibrant [FreeDi Discord Server](https://discord.gg/jz65Wvzk).  
+Looking for real-time interaction? Join our vibrant [FreeDi Discord Server](https://discord.gg/rPh7sWQqQK).  
 
 
 Here, you can:  
