@@ -19,7 +19,7 @@ It is designed to enhance your printing experience and offers a clean and intuit
 
 ### Getting Started
 
-To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Installation-guide) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. <br />
+To get started, follow the [Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Introduction) to set up the firmware on your Qidi X-Max 3 or X-Plus 3 printer. <br />
 For more detailed information on features and functionalities, visit the [Features](https://github.com/Phil1988/FreeDi/wiki/Features) page.
 
 ### Support and Contributions
