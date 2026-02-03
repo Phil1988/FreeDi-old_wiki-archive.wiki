@@ -9,6 +9,11 @@ This section provides the necessary hardware, software, and information to conve
 * Q1 Pro
 * Plus4
 
+> [!NOTE]
+> This page uses affiliate links.<br>
+> There are cheaper options to buy, but there is a demand to find the products better.<br>
+> If you buy via those links I get a small amount (~3%) with no extra costs for you.
+
 ---
 
 ## Hardware Requirements
@@ -19,8 +24,8 @@ This section provides the necessary hardware, software, and information to conve
    - **Option A:** Use the original EMMC flash with a Makerbase MKS EMMC Adapter 1.0  
      ![image](https://github.com/user-attachments/assets/1229d4c9-ee60-4561-b6e2-46c95ee71b79) ![image](https://github.com/user-attachments/assets/2a131112-c075-4fc6-af86-2ed1f4403d98)
 
-   - **Option B:** Use the original EMMC flash with a Makerbase MKS EMMC-ADAPTER V2 USB 3.0 Reader  
-     ![image](https://github.com/user-attachments/assets/4f3be103-775f-4581-8315-b00d71ca52a1)
+   - **Option B:** Use the original EMMC flash with a [Makerbase MKS EMMC-ADAPTER V2 USB 3.0 Reader](https://amzn.to/4tclpI8)  
+     ![image](https://github.com/user-attachments/assets/4f3be103-775f-4581-8315-b00d71ca52a1)<br>
 
    - **Option C:** Use a standard USB flash drive.
 <br> Attention! This is not working for every user, see [FreeDi not booting from USB stick](https://github.com/Phil1988/FreeDi/issues/41)
@@ -28,7 +33,8 @@ This section provides the necessary hardware, software, and information to conve
 <br> While slower than an EMMC, it is a simpler option for getting your hands on this project because you might have a spare one already.
      <br>*Recommendation:* For long-term use, an EMMC flash drive is advised.
 
-   - **Optional but recommended:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB). If you buy a 32GB EMMC directly from Qidi, they will ship a free EMMC reader (see the one listed in "Option A").
+   - **Optional but recommended:** If you want more storage, you may consider purchasing a new EMMC memory card with a reader as kit (e.g., 32GB instead of 8GB). If you buy a 32GB EMMC directly from Qidi, they will ship a free EMMC reader (see the one listed in "Option A").<br>
+   Or you can buy [this Kit](https://amzn.to/4rnlZ3X)
 
 ### 2. MicroSD Card
    - **Format:** FAT32
@@ -71,7 +77,7 @@ On Windows, I recommend formatting using **SDFormatter **:<br>
         <td><img src="https://github.com/user-attachments/assets/82232ac5-9e77-4577-b439-0efc02e4ad47" alt="USB Breakout Cable"></td>
     </tr>
     <tr>
-        <td>OR a combination of an USB breakout cable and male jumper wires<br><br><br>
+        <td>OR a combination of an <a href="https://amzn.to/4rnlZ3X">USB breakout cable</a> and male <a href="https://amzn.to/3LNxwe0">jumper wires</a><br><br><br>
             <blockquote>
                 <strong>⚠️ IMPORTANT:</strong> <br>
                 Please note, that you need a <em>basic</em> USB breakout cable.<br>
@@ -95,11 +101,11 @@ On Windows, I recommend formatting using **SDFormatter **:<br>
         <td>Image</td>
     </tr>
     <tr>
-        <td>ST-Link V2 programmer</td>
+        <td><a href="https://amzn.to/3MdhV7r">ST-Link V2 programmer</a></td>
         <td><img src="https://github.com/user-attachments/assets/6e746479-5f31-465c-99f1-8d777ef1a58e" alt="USB Breakout Cable"></td>
     </tr>
     <tr>
-        <td>8 pieces male to female jumper wires (20cm) </td>
+        <td>8 pieces male to female <a href="https://amzn.to/3LNxwe0">jumper wires</a> (20cm) </td>
         <td><img src="https://github.com/user-attachments/assets/11fc4609-409d-4041-a927-ff5fd5566361" alt="Jumper Wires"></td>
     </tr>
     <tr>
