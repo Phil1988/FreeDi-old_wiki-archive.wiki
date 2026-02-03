@@ -17,7 +17,7 @@
 &nbsp;&nbsp;Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)<br>
 &nbsp;&nbsp;Step 2: [Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)<br>
 &nbsp;&nbsp;Q1 Pro: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))<br>
-&nbsp;&nbsp;Plus4: [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
+&nbsp;&nbsp;Plus4:  [Flashing toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
 
 &nbsp;&nbsp;<b>Tour #2: Open system (advanced)</b><br>
 &nbsp;&nbsp;Step 1: [Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)<br>
