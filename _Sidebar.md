@@ -1,6 +1,6 @@
 **📖 FREEDI WIKI**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🏠 Home](https://github.com/Phil1988/FreeDi/wiki)
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🏠 Home](https://github.com/Phil1988/FreeDi/wiki)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⭐ <- indicates recommended pages
 ---
 **🎬 VIDEO GUIDES**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Video Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)  
