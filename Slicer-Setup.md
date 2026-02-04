@@ -25,13 +25,6 @@ Utilize all FreeDi tweaks including display integration, status updates, and mod
 
 ---
 
-## Do I Need This?
-
-**You can skip slicer configuration if:**
-- You want to start printing immediately
-- Basic functionality is sufficient
-- You don't need print previews on the display
-
 **Configuration is recommended if:**
 - You want nicer thumbnails on your printers display
 - You print with heated chamber materials (ABS, ASA, Nylon)
