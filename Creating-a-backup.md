@@ -17,8 +17,8 @@ There are two ways to create a basic backup of your printer configuration:
 
 <br>
 Use your favorite browser to access your printer.<br>
-For the stock printer use the port 10088: http//YourPrintersIPaddess:10088<br>
-For non stock printers no port (default 80): http//YourPrintersIPaddess
+For the stock printer use the port 10088: http//YOUR_PRINTER_IP:10088<br>
+For non stock printers no port (default 80): http//YOUR_PRINTER_IP
 
 
 ### On Fluidd (eg. for the stock system)
