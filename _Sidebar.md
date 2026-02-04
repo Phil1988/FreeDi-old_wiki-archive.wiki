@@ -49,7 +49,7 @@
 ⭐ [Configuration Files Overview](https://github.com/Phil1988/FreeDi/wiki/Configuration-Files)  
 [Advanced Configuration](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)  
 ⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)  
-🔔 [Enable Mainsail Notifications](https://github.com/Phil1988/FreeDi/wiki/Mainsail-Notifications) *← NEU*
+[Mainsail Notifications](https://github.com/Phil1988/FreeDi/wiki/Stay-Informed)
 
 ---
 **🔌 HARDWARE REFERENCE**
