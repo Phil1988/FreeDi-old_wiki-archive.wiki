@@ -10,6 +10,7 @@
 **⚙️ INSTALLATION**
 
 **Before You Start**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)<br>
 ⭐ [Hardware Variations & Why Backups Matter](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)  
 ⭐ [Creating a Backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Preserving Print History](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)
@@ -28,6 +29,7 @@
 ---
 **🎯 CALIBRATION**
 
+&nbsp;&nbsp;[Calibration Overview](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)<br>
 ⭐ [Manual Bed Leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide)  
 ⭐ [Z-Offset (Coarse)](https://github.com/Phil1988/FreeDi/wiki/Z%E2%80%90Offset-Calibration-(Coarse))  
 ⭐ [Z-Offset Fine-Tuning](https://github.com/Phil1988/FreeDi/wiki/Fine%E2%80%90Tuning-Z%E2%80%90Offset-with-Test-Prints)  
@@ -60,6 +62,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Time Lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Post Install & Config Section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (Outdated)
 
 ---
 **❓ SUPPORT**
@@ -69,6 +72,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to Report Bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Menu Guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Features Overview](https://github.com/Phil1988/FreeDi/wiki/Features)
+
+---
+**📚 KNOWLEDGE BASE**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Software & Display Interact](https://github.com/Phil1988/FreeDi/wiki/Interaction-between-software-and-the-display)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Menu Guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Features Overview](https://github.com/Phil1988/FreeDi/wiki/Features)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Future Features](https://github.com/Phil1988/FreeDi/wiki/Future-features)
 
 ---
 **⚠️ ADVANCED / DANGER ZONE**
