@@ -58,7 +58,7 @@
 &nbsp;&nbsp;[Time lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)<br>
 &nbsp;&nbsp;[Installing Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)
 <br>------------------------------------------------------<br>
-**GeETTING HELP**  
+**GETTING HELP**  
 &nbsp;&nbsp;[FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)<br>
 &nbsp;&nbsp;[Community](https://github.com/Phil1988/FreeDi/wiki/Community)<br>
 &nbsp;&nbsp;[How to report bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)
