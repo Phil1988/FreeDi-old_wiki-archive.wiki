@@ -29,7 +29,7 @@
 ---
 **🎯 CALIBRATION**
 
-&nbsp;&nbsp;[Calibration Overview](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Calibration Overview](https://github.com/Phil1988/FreeDi/wiki/Initial-Setup-&-Calibration)<br>
 ⭐ [Manual Bed Leveling](https://github.com/Phil1988/FreeDi/wiki/Bed-Leveling-Guide)  
 ⭐ [Z-Offset (Coarse)](https://github.com/Phil1988/FreeDi/wiki/Z%E2%80%90Offset-Calibration-(Coarse))  
 ⭐ [Z-Offset Fine-Tuning](https://github.com/Phil1988/FreeDi/wiki/Fine%E2%80%90Tuning-Z%E2%80%90Offset-with-Test-Prints)  
