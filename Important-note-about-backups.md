@@ -1,29 +1,27 @@
-There is a lot of hardware variation in the X3-series, Q1 Pro and Plus4 printers.<br>
-It is almost impossible to give a complete matching config for your unique hardware combination.<br>
+# Hardware Variations Across QIDI Printers
 
-**This is why you need to make a backup of your exact system first, so you can always get the necessary information for your system.<br>**
+QIDI continuously improves their printers - which is great! However, they don't update version numbers when hardware changes. This means your QIDI printer likely has unique hardware combinations that differ from other "identical" models.
 
-Here is the background information:<br>
-Qidi has released multiple batches of "same but different" printers, resulting in variations that may not be immediately apparent. <br>
-They are continuously improving their printers, which is fantastic! <br>
-However, they do not assign new version numbers to printers with hardware updates.<br>
-For instance:<br>
+**This is why creating a backup of your exact system configuration is critical before installing FreeDi.**
 
-- The first batch had differences in mechanics, print bed and probe (and more).
-- Later batches saw updates to the toolhead or stepper drivers.
-- There are different mainboards labeled as "X-4 V1.0" and "X-6 V1.0".
-- Even the mainboards labeled "X-6 V1.0" vary between units.
-- And definetly more that I dont know yet or they might change in the future.
+## Why This Matters
 
-## Example Differences
+FreeDi cannot provide a one-size-fits-all configuration because:
 
-To illustrate, here are differences between two "X-6 V1.0" mainboards.<br>
-You can find more details in [this GitHub issue](https://github.com/Phil1988/FreeDi/issues/8).
+- **Silent revisions**: QIDI releases multiple batches with hardware changes but identical model names and version labels
+- **Widespread variations**: Differences exist in mechanics, print beds, probes, toolheads, stepper drivers, mainboards, and more
+- **Inconsistent labeling**: Even mainboards with the same label (e.g., "X-6 V1.0") can have different components and wiring
+
+Without your backup, you may lack critical information needed to configure your specific hardware correctly.
+
+## Real-World Example
+
+Below are two mainboards, both labeled **"X-6 V1.0"** - yet they have fundamentally different fan configurations:
 
 <table>
   <tr>
     <td>User's Mainboard (hypdal) - labeled "X-6 V1.0"</td>
-    <td>User's Mainboard (hypdal) - FAN2</td>
+    <td>User's Mainboard (hypdal) - FAN2 Port</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/39a2e324-1952-414e-8569-157eab68da2a" alt="X-6 V1.0 hypdal" width="300"/></td>
@@ -31,7 +29,7 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
   </tr>
   <tr>
     <td>My Mainboard - labeled "X-6 V1.0"</td>
-    <td>My Mainboard - "Always On" Fan at this spot</td>
+    <td>My Mainboard - "Always On" Fan at Same Location</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/968618d5-bccc-44e4-9031-ac14d640b2a1" alt="X-6 V1.0 My Mainboard" width="300"/></td>
@@ -39,7 +37,18 @@ You can find more details in [this GitHub issue](https://github.com/Phil1988/Fre
   </tr>
 </table>
 
-## Next Chapter:
-[Creating a backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)
+**Key difference**: One board has a controllable FAN2 port, the other has an "always on" fan. Same label, completely different behavior. More details in [GitHub Issue #8](https://github.com/Phil1988/FreeDi/issues/8).
 
-<br><br>
+## Known Variations Include
+
+- First batch: Different mechanics, print bed designs, and probe types
+- Later batches: Updated toolheads and stepper drivers  
+- Mainboards: Multiple revisions labeled "X-4 V1.0" and "X-6 V1.0" with internal differences
+- And likely more variations we haven't discovered yet or that QIDI will introduce in future production runs
+
+**Bottom line**: Your backup is your safety net. It ensures you can always reference your exact hardware configuration and revert if needed.
+
+---
+
+## Next Step:
+**[Creating a Backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)** ← Start here to protect your system
