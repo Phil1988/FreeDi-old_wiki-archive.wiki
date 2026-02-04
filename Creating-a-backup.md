@@ -1,4 +1,4 @@
-In most cases a basic backup is totally sufficient and fine.<br>
+**In most cases a basic backup is totally sufficient and fine.**<br>
 However a full image backup never hurts and will help if you want to revert back to the the stock system...<br>
 ...for whatever insane reason you might have ;)
 
@@ -177,7 +177,11 @@ This will restore the full `klipper_config` directory.
 
 
 ***
-## Full image backup
+## Full Image Backup (Maximum Protection)
+
+A full image backup captures your entire system - perfect if you want the ability to revert completely to stock firmware.
+
+### Steps:
 
 1. Shutdown the printer and turn off the power via the switch on the back (or pull the plug).
 2. Open the cover on the backside to get access to the mainboard.
@@ -187,9 +191,11 @@ This will restore the full `klipper_config` directory.
 5. Open an imager software like Win32DiskImager and backup the entire EMMC by creating an *.img file:
 ![image](https://github.com/user-attachments/assets/7fe6c69c-62c4-4fac-b374-b71331954dbb)
 
-## Next Chapter:
-Optional: [Preserving printing history](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)<br><br>
+## Next Steps
 
-[Installation Tour #1: You have a stock system or want to start fresh (recommended)](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)<br>
-OR<br>
-[Installation Tour #2: You have already installed a custom OS and only want to add FreeDi to get the Display funtionality](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)
+**Optional:** [Preserve your printing history](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history) before installing
+
+**Then choose your installation path:**
+
+- **[Tour #1: Fresh Installation](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)** - Starting from stock or want a clean slate (recommended)
+- **[Tour #2: Add to Existing Setup](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)** - Already running custom OS, just need FreeDi display functionality
