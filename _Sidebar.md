@@ -12,18 +12,18 @@
 **Before You Start**  
 ⭐ [Hardware Variations & Why Backups Matter](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)  
 ⭐ [Creating a Backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)  
-[Preserving Print History](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Preserving Print History](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)
 
 **⭐ Tour #1: Fresh Installation (Recommended)**  
-[Step 1: Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)  
-[Step 2: Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)  
-[Q1 Pro: Flash Toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))  
-[Plus4: Flash Toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Step 1: Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Requirements)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Step 2: Installing FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%231:-Installing-FreeDi)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Q1 Pro: Flash Toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Q1-Pro))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Plus4: Flash Toolhead](https://github.com/Phil1988/FreeDi/wiki/Step-%232:-Flashing-the-toolhead-(Plus4))
 
 **Tour #2: Add to Existing System (Advanced)**  
-[Step 1: Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)  
-[Step 2: Adjust Config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)  
-[Step 3: Install FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Step 1: Requirements](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Requirements)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Step 2: Adjust Config](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Adjusting-the-printer-config)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Step 3: Install FreeDi](https://github.com/Phil1988/FreeDi/wiki/Tour-%232:-Installing-FreeDi)
 
 ---
 **🎯 CALIBRATION**
@@ -39,24 +39,17 @@
 **🖨️ SLICER SETUP**
 
 ⭐ [General Slicer Setup](https://github.com/Phil1988/FreeDi/wiki/Slicer-Setup)  
-[OrcaSlicer](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)  
-[QIDI Slicer](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[OrcaSlicer](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[QIDI Slicer](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
 
 ---
 **🔧 CONFIGURATION & UPDATES**
 
-[Beginner: Config Basics](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Beginner: Config Basics](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)  
 ⭐ [Configuration Files Overview](https://github.com/Phil1988/FreeDi/wiki/Configuration-Files)  
-[Advanced Configuration](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Advanced Configuration](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)  
 ⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)  
-[Mainsail Notifications](https://github.com/Phil1988/FreeDi/wiki/Stay-Informed)
-
----
-**🔌 HARDWARE REFERENCE**
-
-[Pinout Diagrams](https://github.com/Phil1988/FreeDi/wiki/Pinouts) *← NEU*  
-[Flash MCU via SD Card](https://github.com/Phil1988/FreeDi/wiki/Flash-MCU-SD-Card) *← NEU*  
-[Re-flash Display Firmware](https://github.com/Phil1988/FreeDi/wiki/Reflash-Display) *← NEU*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mainsail Notifications](https://github.com/Phil1988/FreeDi/wiki/Stay-Informed)
 
 ---
 **✨ POST-SETUP & ADDONS**
