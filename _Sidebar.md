@@ -10,7 +10,7 @@
 **⚙️ INSTALLATION**
 
 **Before You Start**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](https://github.com/Phil1988/FreeDi/wiki/Introduction)  
 ⭐ [Hardware Variations & Why Backups Matter](https://github.com/Phil1988/FreeDi/wiki/Important-note-about-backups)  
 ⭐ [Creating a Backup](https://github.com/Phil1988/FreeDi/wiki/Creating-a-backup)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Preserving Print History](https://github.com/Phil1988/FreeDi/wiki/Preserving-printing-history)
@@ -61,7 +61,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Time Lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Post Install & Config Section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (Outdated)
 
 ---
