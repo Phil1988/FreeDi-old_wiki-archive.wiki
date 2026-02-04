@@ -30,6 +30,7 @@ FreeDi is more than just a firmware update - it's a complete ecosystem that make
 
 Many users switch to FreeDi not just for the features, but because:
 - Full access to the Klipper ecosystem - use modern plugins like Cartographer, Beacon, Shake&Tune, Spoolman, and more without compatibility issues (stock systems run OS and Klipper versions up to 4 years old, making updates nearly impossible without expert knowledge)
+- More storage space for your prints - FreeDi provides ~2.6GB of free space on an 8GB eMMC compared to stock's ~500MB, eliminating the frustration of running out of room for your gcode files
 - Stock firmware cannot pass security tests required in professional or security-critical environments
 - The open Klipper foundation provides transparency and community support
 - System updates keep pace with the latest Klipper improvements
