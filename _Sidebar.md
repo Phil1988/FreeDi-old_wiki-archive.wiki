@@ -73,8 +73,8 @@
 ---
 **⚠️ ADVANCED / DANGER ZONE**
 
-[Flash EMMC via USB (No Reader)](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))  
-[Restore Stock Firmware (Plus4)](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Flash EMMC via USB (No Reader)](https://github.com/Phil1988/FreeDi/wiki/Flashing-EMMC-via-USB-Stick-(No-EMMC-Reader-Needed))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Restore Stock Firmware (Plus4)](https://github.com/Phil1988/FreeDi/wiki/Restoring-the-stock-firmware-%5BPlus4%5D)
 
 ---
 **📦 ARCHIVE (Old Versions)**
