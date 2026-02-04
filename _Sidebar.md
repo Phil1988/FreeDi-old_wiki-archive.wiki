@@ -1,5 +1,6 @@
 **📖 FREEDI WIKI**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🏠 Home](https://github.com/Phil1988/FreeDi/wiki)  
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⭐ <- indicates recommended pages
 
 ---
