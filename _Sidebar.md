@@ -3,8 +3,8 @@
 
 ---
 **🎬 VIDEO GUIDES**  
-[Video Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)  
-[X-Smart 3 Additional Guide](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Video Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[X-Smart 3 Additional Guide](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 
 ---
 **⚙️ INSTALLATION**
@@ -54,21 +54,21 @@
 ---
 **✨ POST-SETUP & ADDONS**
 
-[Enable WiFi](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)  
-[Expand Filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))  
-[Install Camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)  
-[Time Lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)  
-[Install Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)  
-[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Enable WiFi](https://github.com/Phil1988/FreeDi/wiki/Wifi-activation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Expand Filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Time Lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)
 
 ---
 **❓ SUPPORT**
 
-[FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)  
-[Community](https://github.com/Phil1988/FreeDi/wiki/Community)  
-[How to Report Bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)  
-[Menu Guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)  
-[Features Overview](https://github.com/Phil1988/FreeDi/wiki/Features)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FAQ](https://github.com/Phil1988/FreeDi/wiki/FAQ)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Community](https://github.com/Phil1988/FreeDi/wiki/Community)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How to Report Bugs](https://github.com/Phil1988/FreeDi/wiki/How-to-report-bugs)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Menu Guide](https://github.com/Phil1988/FreeDi/wiki/Menu-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Features Overview](https://github.com/Phil1988/FreeDi/wiki/Features)
 
 ---
 **⚠️ ADVANCED / DANGER ZONE**
