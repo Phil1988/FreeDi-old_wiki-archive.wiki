@@ -113,10 +113,17 @@ When finished, it will welcome you like: <br>
 
 ![image](https://github.com/user-attachments/assets/c32959e1-8512-4843-a1e1-f94870a55719)
 
-**Note: It can happen that the flash process gets stuck.** <br>
-If you dont see the uploaded bytes conting up for more then a few seconds, you can consider it as freezed.<br>
-This problem is known and is likely caused by a serial overload during the flash process. <br>
-In this case, please simply switch off the printer and switch it on again. (It sometimes can need multiple attempts).
+> [!NOTE]
+> **Note: It can happen that the flash process gets stuck.**<br>
+> If you dont see the uploaded bytes conting up for more then a few seconds, you can consider it as freezed.<br>
+> This problem is known and is likely caused by a serial overload during the flash process.<br>
+> In this case, please simply switch off the printer and switch it on again. (It sometimes can need multiple attempts)<br>
+
+> [!NOTE]
+> **After the display firmware is beeing installed, it can happen that the "boot bar" finishes, but nothing happens.**<br>
+> The screen might be in a "blocked status" after flashing it.  <br>
+> If that is the case, please power cycle.  
+
 
 ---
 
@@ -141,7 +148,6 @@ It will guide you through:
 > The Wizard has already guided **100+ printers** safely. <br>
 > If anything looks fishy (e.g., it claims you own a Q1 Pro but you’re staring at an X-Smart 3), **stop and ask the community**.<br>
 > The cause is a hardware malfunction and proceeding will not heal anything for you 😅
-> Flashing the wrong firmware is a pain to undo.
 
 
 ## The Final Piece – Let the Wizard Cast Its Last Spell ✨
@@ -165,6 +171,8 @@ You don't need a terminal or special skills, but please:
    then turning the printer off, removing the micro-SD card, <br>
    and confirming that *.bin has automatically been renamed to *.CUR. <br>
    Re-attach the rear cover and - finito!<br>
+
+
 
 ---
 
