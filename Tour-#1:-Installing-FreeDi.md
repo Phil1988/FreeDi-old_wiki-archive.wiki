@@ -120,7 +120,7 @@ When finished, it will welcome you like: <br>
 > In this case, please simply switch off the printer and switch it on again. (It sometimes can need multiple attempts)<br>
 
 > [!NOTE]
-> **After the display firmware is beeing installed, it can happen that the "boot bar" finishes, but nothing happens.**<br>
+> **After the display firmware is being installed, it can happen that the "boot bar" finishes, but nothing happens.**<br>
 > The screen might be in a "blocked status" after flashing it.  <br>
 > If that is the case, please power cycle.  
 
