@@ -36,7 +36,7 @@ The time has come to take the needed hardware:
 4. **Take your USB breakout cable and attach the male jumper connectors to the serial pins.**<br>
   The wire pinout will be like this:<br>
   ![image](https://github.com/user-attachments/assets/b9a85471-3ef4-422a-a7ed-3b46ed914e18) <br>
-  **Red -> 5V** (not mandatory but recommended) <br> 
+  **Red -> 5V** (dont use it, only needed in special cases) <br> 
   **Black -> GND** (not mandatory but recommended) <br>
   **Green -> D+** <br>
   **White -> D-** <br><br>
