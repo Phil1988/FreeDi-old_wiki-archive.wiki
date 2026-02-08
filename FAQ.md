@@ -1,44 +1,42 @@
 # FreeDi FAQ
 
-## Table of Contents
+## 📋 Table of Contents
 
 ### General Issues
-- [Screen update gets stuck during firmware update](#screen_stuck)
-- [I updated, but something isn't working any more](#update_issues)
-- [I have installed/updated something, and now FreeDi/the screen doesn't work](#broken_after_update)
-- [How do I reinstall FreeDi?](#reinstall)
+- [Screen update gets stuck during firmware update](#screen-update-gets-stuck-during-firmware-update)
+- [I updated, but something isn't working any more](#i-updated-but-something-isnt-working-any-more)
+- [I have installed/updated something, and now FreeDi/the screen doesn't work](#i-have-installedupdated-something-and-now-fredithe-screen-doesnt-work)
+- [How do I reinstall FreeDi?](#how-do-i-reinstall-fredi)
 
 ### Update Problems
-- [I think I can't update to the latest commit](#update_fetch)
-- [I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since](#software_conflicts)
+- [I think I can't update to the latest commit](#i-think-i-cant-update-to-the-latest-commit)
+- [I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since](#i-have-installed-additional-software-shaketune-spoolman-etc-and-fredi-doesnt-start-since)
 
 ### Hardware-Specific Issues
-- [My toolhead is only visible when in boot mode](#toolhead_boot_only)
+- [My toolhead is only visible when in boot mode](#my-toolhead-is-only-visible-when-in-boot-mode)
 
 ### Browser & Network Issues
-- [Safari shows "connecting to..." and gets stuck (macOS/iOS)](#safari_websocket)
-- [How to enable HTTPS to fix Safari connection issues](#https_setup)
+- [Safari shows "connecting to..." and gets stuck (macOS/iOS)](#safari-shows-connecting-to-and-gets-stuck-macosios)
 
 ### Reverting to Stock
-- [How to revert back to stock Qidi?](#revert_stock)
+- [How to revert back to stock Qidi?](#how-to-revert-back-to-stock-qidi)
 
 ---
 
 ## General Issues
 
-<details id="screen_stuck">
-  <summary>Screen update gets stuck during firmware update</summary>
-<br>
+### Screen update gets stuck during firmware update
+
 It can occasionally happen that the flash process gets stuck.<br>
 This problem is known and is caused by a serial overload during the flash process.<br>
 In this case, please simply switch off the printer and switch it on again.<br>
 FreeDi will detect the corrupted screen firmware and start to flash the firmware again.<br>
 Sometimes it needs several attempts.
-</details>
 
-<details id="update_issues">
-  <summary>I updated, but something isn't working any more</summary>
-<br>
+---
+
+### I updated, but something isn't working any more
+
 When I release a new version, you will find them at the [release section](https://github.com/Phil1988/FreeDi/releases).<br>
 Normally you will find important release information there such as update and install notes.<br>
 Sometimes there will be even `announcements` at the issues section that additionally will pop up on your Mainsail notification bell.<br>
@@ -46,13 +44,13 @@ Check this first before you update - that's why I use announcements :)
 <br><br>
 In any case: Check if the additional information/instructions I gave solves your problem.<br>
 If not, contact the community on discord or open an issue or a discussion here on git.
-</details>
 
-<details id="broken_after_update">
-  <summary>I have installed/updated something, and now FreeDi/the screen doesn't work</summary>
-<br>
-If you see a log/debug message saying:<br>
-<br>
+---
+
+### I have installed/updated something, and now FreeDi/the screen doesn't work
+
+If you see a log/debug message saying:
+<br><br>
 `Firmware update failed: SerialBase.read_until() got an unexpected keyword argument 'expected'`
 <br><br>
 It tells you that you installed an older version of pyserial.<br>
@@ -72,26 +70,22 @@ Everyone else can simply run the installation script to fix this:
 cd ~/FreeDi && ./install.sh
 ```
 
-</details>
+---
 
-<details id="reinstall">
-  <summary>How do I reinstall FreeDi?</summary>
-<br>
+### How do I reinstall FreeDi?
+
 Simply run this command, to delete, download and install FreeDi again:
 
 ```bash
 cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi && cd ~/FreeDi && ./install.sh
 ```
 
-</details>
-
 ---
 
 ## Update Problems
 
-<details id="update_fetch">
-  <summary>I think I can't update to the latest commit</summary>
-<br>
+### I think I can't update to the latest commit
+
 On some installations it can occasionally happen that your local git doesn't fetch the right tags or heads.<br>
 For v2.00 if you see this:
 <br><br>
@@ -129,11 +123,10 @@ git config --add remote.origin.fetch "+refs/tags/*:refs/tags/*"
 git fetch origin
 ```
 
-</details>
+---
 
-<details id="software_conflicts">
-  <summary>I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since</summary>
-<br>
+### I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since
+
 Some programs (especially shaketune) have been reported to cause problems.<br>
 The reason is that FreeDi starts after Moonraker has been started, but other software cause moonraker to have a slower start or make it get "ready" at a later point.<br>
 To overcome this, please increase the starting delay of FreeDi to make sure it starts when moonraker is really "ready".
@@ -151,15 +144,13 @@ ExecStartPre=/bin/sleep 15
 ```
 
 Exit (CTRL+X), save the changes and reboot.
-</details>
 
 ---
 
 ## Hardware-Specific Issues
 
-<details id="toolhead_boot_only">
-  <summary>My toolhead is only visible when in boot mode</summary>
-<br>
+### My toolhead is only visible when in boot mode
+
 This affects about 0.5% of users with a RP2040 toolhead MCU.<br>
 The standard clock seems to be too fast for them, that's why CLKDIV4 needed to be used on klipper v0.12 (on FreeDi v1.x).<br>
 For some reason this doesn't even work any more on klipper 0.13.0-154.<br>
@@ -256,15 +247,11 @@ sudo umount /flash_mount
 sudo umount /dev/sda1
 ```
 
-</details>
-
 ---
 
 ## Browser & Network Issues
 
-<details id="safari_websocket">
-  <summary>Safari shows "connecting to..." and gets stuck (macOS/iOS)</summary>
-<br>
+### Safari shows "connecting to..." and gets stuck (macOS/iOS)
 
 **Problem:**<br>
 Safari on macOS 26.3 (Tahoe) and iOS 26.2 has known bugs with HTTP WebSocket connections. Users see "connecting to XXX.XXX.XXX.XXX" and need to use Cmd+Option+R (force reload) every time to access Mainsail.
@@ -274,32 +261,33 @@ Safari on macOS 26.3 (Tahoe) and iOS 26.2 has known bugs with HTTP WebSocket con
 Safari sends incorrect CONNECT requests instead of proper WebSocket upgrade requests when using HTTP. HTTPS resolves this issue.
 <br><br>
 
-**Choose Your Solution:**
-
-### Quick Fix (HTTPS only - Port 443)
-✅ **Pros:** Simple one-file replacement, no browser warnings<br>
-❌ **Cons:** Only works on port 443, users must type `https://` manually, must update slicer connection settings
-<br><br>
-
-### Complete Solution (HTTP + HTTPS redirect)
-✅ **Pros:** Users can still type `http://` (auto-redirects to HTTPS), works on both ports 80 and 443, no slicer changes needed<br>
-❌ **Cons:** All browsers show a one-time security warning due to self-signed certificate (click "Advanced" → "Continue")
-<br><br>
-
 **Quick Workaround (not recommended):**<br>
 Continue using HTTP and press Cmd+Option+R every time you reload the page in Safari.
 <br><br>
 
 ---
 
-### Quick Fix: HTTPS Only (Port 443)
+#### Choose Your Solution:
 
-**Download the file:**<br>
-Download `mainsail` configuration file from the attached zip:
-[mainsail.zip](https://github.com/user-attachments/files/25160655/mainsail.zip)
+**Option 1: Quick Fix (HTTPS only - Port 443)**
+
+✅ **Pros:** Simple one-file replacement, no browser warnings<br>
+❌ **Cons:** Only works on port 443, users must type `https://` manually, must update slicer connection settings
 <br><br>
 
+**Option 2: Complete Solution (HTTP + HTTPS redirect) - Recommended**
 
+✅ **Pros:** Users can still type `http://` (auto-redirects to HTTPS), works on both ports 80 and 443, no slicer changes needed<br>
+❌ **Cons:** All browsers show a one-time security warning due to self-signed certificate (click "Advanced" → "Continue")
+<br><br>
+
+---
+
+#### Option 1: Quick Fix - HTTPS Only (Port 443)
+
+**Download the file:**<br>
+[mainsail.zip](https://github.com/user-attachments/files/25160655/mainsail.zip)
+<br><br>
 
 **Installation:**
 
@@ -330,11 +318,9 @@ sudo cp /etc/nginx/sites-available/mainsail.backup /etc/nginx/sites-available/ma
 sudo systemctl reload nginx
 ```
 
-</details>
+---
 
-<details id="https_setup">
-  <summary>Complete Solution: Enable HTTPS with HTTP redirect (Recommended)</summary>
-<br>
+#### Option 2: Complete Solution - Enable HTTPS with HTTP redirect (Recommended)
 
 This solution enables HTTPS with automatic HTTP-to-HTTPS redirect, so users can still type `http://XXX.XXX.XXX.XXX` and will be automatically redirected to the secure connection. No slicer configuration changes needed.
 <br><br>
@@ -349,11 +335,12 @@ The self-signed certificate warning is unavoidable without a trusted CA-signed c
 ---
 
 **Download the files:**<br>
-Download these three files from via the attached zip:
+[Safari_fix.zip](https://github.com/user-attachments/files/25160647/Safari_fix.zip)
+<br><br>
+Contains:
 - `mainsail` - nginx configuration
 - `nginx-selfsigned.crt` - SSL certificate (10 year validity)
 - `nginx-selfsigned.key` - SSL private key
-[Safari_fix.zip](https://github.com/user-attachments/files/25160647/Safari_fix.zip)
 <br><br>
 
 **Installation:**
@@ -396,16 +383,12 @@ sudo cp /etc/nginx/sites-available/mainsail.backup /etc/nginx/sites-available/ma
 sudo systemctl reload nginx
 ```
 
-</details>
-
-
 ---
 
 ## Reverting to Stock
 
-<details id="revert_stock">
-  <summary>How to revert back to stock Qidi?</summary>
-<br>
+### How to revert back to stock Qidi?
+
 You will need to flash 4 systems:<br>
 - the screen<br>
 - the toolhead<br>
@@ -430,7 +413,6 @@ Note the file name of the FreeDi screen firmware for your printer.<br>
 Rename the FreeDi screen firmware for your printer to something else.<br>
 Copy Qidi screen firmware to `~/FreeDi/screen_firmwares/`.<br>
 Rename it to the filename you noted before.
-
 <br><br>
 
 Stop the FreeDi service and start it manually to force it flashing the screen with the stock firmware:
@@ -443,14 +425,3 @@ cd ~/FreeDi/FreeDiLCD && sudo ~/klippy-env/bin/python3 start.py -debug -force_fl
 Flash toolhead with the QIDI firmware.<br>
 Flash mainboard MCU the QIDI firmware (using a microSD).<br>
 Flash the stock QIDI OS to your EMMC.
-
-</details>
-
-
-
-
-
-
-
-
-<script> // Auto-open details when clicking anchor links document.addEventListener('DOMContentLoaded', function() { // Handle clicks on anchor links document.querySelectorAll('a[href^="#"]').forEach(anchor => { anchor.addEventListener('click', function(e) { const targetId = this.getAttribute('href').substring(1); const targetElement = document.getElementById(targetId); if (targetElement) { // Find and open all parent details elements let parent = targetElement.parentElement; while (parent) { if (parent.tagName === 'DETAILS') { parent.open = true; } parent = parent.parentElement; } } }); }); // Also handle direct URL hash on page load if (window.location.hash) { const targetId = window.location.hash.substring(1); const targetElement = document.getElementById(targetId); if (targetElement) { let parent = targetElement.parentElement; while (parent) { if (parent.tagName === 'DETAILS') { parent.open = true; } parent = parent.parentElement; } // Scroll to element after opening setTimeout(() => targetElement.scrollIntoView(), 100); } } }); </script>
