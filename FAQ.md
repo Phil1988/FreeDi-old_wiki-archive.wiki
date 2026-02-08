@@ -359,6 +359,7 @@ sudo systemctl reload nginx
 ```
 
 <br>
+
 **Important:** Users must now access Mainsail via `https://XXX.XXX.XXX.XXX` instead of `http://XXX.XXX.XXX.XXX`. Update your slicer connection settings accordingly.
 <br><br>
 
@@ -424,6 +425,7 @@ sudo systemctl reload nginx
 ```
 
 <br>
+
 **Test in browser:**<br>
 Open `http://XXX.XXX.XXX.XXX` (your printer IP) in any browser. You'll be automatically redirected to `https://` and see a security warning on first visit. Click "Show Details" / "Advanced" → "Visit this website" / "Continue". The Safari WebSocket problem is now fixed!
 <br><br>
