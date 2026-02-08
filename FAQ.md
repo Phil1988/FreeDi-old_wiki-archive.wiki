@@ -445,3 +445,12 @@ Flash mainboard MCU the QIDI firmware (using a microSD).<br>
 Flash the stock QIDI OS to your EMMC.
 
 </details>
+
+
+
+
+
+
+
+
+<script> // Auto-open details when clicking anchor links document.addEventListener('DOMContentLoaded', function() { // Handle clicks on anchor links document.querySelectorAll('a[href^="#"]').forEach(anchor => { anchor.addEventListener('click', function(e) { const targetId = this.getAttribute('href').substring(1); const targetElement = document.getElementById(targetId); if (targetElement) { // Find and open all parent details elements let parent = targetElement.parentElement; while (parent) { if (parent.tagName === 'DETAILS') { parent.open = true; } parent = parent.parentElement; } } }); }); // Also handle direct URL hash on page load if (window.location.hash) { const targetId = window.location.hash.substring(1); const targetElement = document.getElementById(targetId); if (targetElement) { let parent = targetElement.parentElement; while (parent) { if (parent.tagName === 'DETAILS') { parent.open = true; } parent = parent.parentElement; } // Scroll to element after opening setTimeout(() => targetElement.scrollIntoView(), 100); } } }); </script>
