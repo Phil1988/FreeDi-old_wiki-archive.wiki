@@ -62,7 +62,7 @@ tar czf klipper-config-backup.tar.gz klipper_config
 
 You should now have:
 
-```
+```bash
 /home/mks/klipper-config-backup.tar.gz
 ```
 
@@ -81,16 +81,19 @@ Download the file using an SFTP client such as **WinSCP** from:
 
 Alternatively, download via command line:
 
-#### **Windows (PowerShell or CMD)**
+#### **Windows**
 
+Run these commands **on your Windows PC**, not while logged into the printer via SSH:
+
+Via CMD:
 ```powershell
-scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz %USERPROFILE%\Downloads\
+scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz %USERPROFILE%\\Downloads\\
 ```
 
 Or in PowerShell:
 
 ```powershell
-scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz $env:USERPROFILE\Downloads\
+scp mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz $env:USERPROFILE\\Downloads\\
 ```
 
 **Note for Windows users:**  
@@ -104,7 +107,9 @@ If `scp` is missing, install it via:
 scp mks@100.x.y.z:/home/mks/klipper-config-backup.tar.gz ~/Downloads/
 ```
 
-(Windows users: replace `~/Downloads/` with the Windows path above)
+(Windows users: replace `~/Downloads/` with the Windows path above.)
+
+<br>
 
 #### **If SCP hangs or stalls (legacy mode)**
 
@@ -113,6 +118,7 @@ scp -O mks@PRINTER_IP:/home/mks/klipper-config-backup.tar.gz ~/Downloads/
 ```
 
 (Windows users: adjust the path accordingly)
+
 
 #### **Mac/Linux**
 
@@ -128,14 +134,18 @@ No file is created on the printer — data streams directly to your PC.
 
 #### **Windows (PowerShell)**
 
+Run this **on your Windows PC**, while not ssh connected to the printer:
+
 ```powershell
-ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" | Set-Content -Path "$env:USERPROFILE\Downloads\klipper-config-backup.tar.gz" -Encoding Byte
+ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" | Set-Content -Path "$env:USERPROFILE\\Downloads\\klipper-config-backup.tar.gz" -Encoding Byte
 ```
 
 #### **Windows (CMD)**
 
+Run this **on your Windows PC**, while not ssh connected to the printer:
+
 ```cmd
-ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" > %USERPROFILE%\Downloads\klipper-config-backup.tar.gz
+ssh mks@PRINTER_IP "tar czf - -C ~ klipper_config" > %USERPROFILE%\\Downloads\\klipper-config-backup.tar.gz
 ```
 
 #### **Mac/Linux**
