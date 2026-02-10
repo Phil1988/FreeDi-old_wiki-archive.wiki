@@ -162,12 +162,13 @@ If you reflash or reinstall, use:
 
 #### **Windows**
 
+Via CMD:
 ```powershell
 scp %USERPROFILE%\Downloads\klipper-config-backup.tar.gz mks@PRINTER_IP:/home/mks/
 ssh mks@PRINTER_IP "tar xzf klipper-config-backup.tar.gz"
 ```
 
-Or:
+Or PowerShell:
 
 ```powershell
 scp $env:USERPROFILE\Downloads\klipper-config-backup.tar.gz mks@PRINTER_IP:/home/mks/
