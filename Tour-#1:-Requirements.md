@@ -41,6 +41,9 @@ This section provides the necessary hardware, software, and information to conve
    - **Storage:** Minimum 16MB; maximum 32GB.
    - **Note:** Larger microSD cards may work if you create a partition not exceeding 32GB.
 
+As its hard to source small storage microSD cards in 2026 for some areas, users have reported, that a [Samsung Evo select (2024) with 128GB](https://amzn.to/3Zspr1w) works flawless.
+
+
 **Attention**: If your microSD cards has a hidden partition, you must format it entirely.<br>
 On Windows, I recommend formatting using **SDFormatter **:<br>
 <br>
