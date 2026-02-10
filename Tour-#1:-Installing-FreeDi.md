@@ -25,7 +25,7 @@ Please grab a coffee and read it carefully 😉
 
 1. Go to the [releases section](https://github.com/Phil1988/FreeDi/releases) and download a full image.<br>
    The titles for those are declared with "(software and **image**)".<br>
-   By the time writing the latest release is [FreeDi v2.00 (software and image)](https://github.com/Phil1988/FreeDi/releases/tag/v2.00)<br>
+   An example name for a release with a full image attached is **"FreeDi v2.00 (software and image)"**<br>
    Scroll down to the **Assets** and download the ***.rar archive** (For example `FreeDi_v2.00_25.02_6.6.65.rar`)<br>
 
 2. Extract the *.rar archive.<br>
