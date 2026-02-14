@@ -19,7 +19,7 @@ Typical symptoms in **Mainsail** (Console / Klipper errors) are messages like **
 This can happen right after Klipper updates, even if your printer was perfectly fine before. 
 
 > [!IMPORTANT]
-> Don’t panic. These errors are usually fixable by updating the firmware on the listed MCU(s). 
+> Don’t panic. These errors are fixable by updating the firmware on the listed MCU(s). 
  
 > [!NOTE]
 > If you’re unsure whether it’s the mainboard or toolhead that needs an update: Mainsail usually tells you which MCU(s) should be updated.
