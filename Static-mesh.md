@@ -46,10 +46,10 @@ To create the mesh,
 <br><br>
 After klipper restarted, you should be able to see the created STATIC_MESH on the right side.
 You can visualise it using the "load mesh" icon:
-<img width="1248" height="433" alt="image" src="https://github.com/user-attachments/assets/fc9e786a-e1cb-4665-b40e-d4307eebe61e" />
+<img width="936" height="327" alt="image" src="https://github.com/user-attachments/assets/ecf74ad2-9989-4937-a42d-56a35f6a8e66" />
 
 If you did a very poor job like I did for the purpose of this guide, you will see something like this ;)
-<img width="1248" height="729" alt="image" src="https://github.com/user-attachments/assets/598190e0-9842-4766-8478-b6b5822ac74d" />
+<img width="797" height="474" alt="image" src="https://github.com/user-attachments/assets/5874b63e-ed82-4349-82bc-8724927ce65d" />
 
 
 
