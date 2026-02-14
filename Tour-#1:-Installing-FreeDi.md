@@ -124,6 +124,14 @@ When finished, it will welcome you like: <br>
 > The screen might be in a "blocked status" after flashing it.  <br>
 > If that is the case, please power cycle.  
 
+---
+
+# Before you continue
+
+It would be nice if you could consider giving this project a star on github.<br>
+Why? <br>
+Because it ****helps others to find this project more easily**** and doesnt cost you a penny 😉<br>
+<img width="966" height="366" alt="image" src="https://github.com/user-attachments/assets/7c89466b-d3f9-4b49-b161-a8fe38323098" />
 
 ---
 
