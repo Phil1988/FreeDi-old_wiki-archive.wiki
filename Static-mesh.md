@@ -14,6 +14,9 @@ This feature was requested as an option (see: https://github.com/Phil1988/FreeDi
 At the moment, using the static mesh is only possible from the printer display (LCD).  
 Steps: File Explorer → select print file → in the preview disable the KAMP toggle.
 
+<img width="421" height="253" alt="image" src="https://github.com/user-attachments/assets/6a8c0e20-646a-4214-8c14-8de4f5c80573" />
+
+
 
 ## Requirements & setup
 
