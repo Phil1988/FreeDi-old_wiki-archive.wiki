@@ -62,6 +62,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Expand Filesystem](https://github.com/Phil1988/FreeDi/wiki/Expanding-the-filesystem-(for-larger-storage-devices))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Camera](https://github.com/Phil1988/FreeDi/wiki/Installing-a-camera)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Time Lapse](https://github.com/Phil1988/FreeDi/wiki/Enabling-time-lapse)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Static mesh](https://github.com/Phil1988/FreeDi/wiki/Static-mesh)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install Cartographer](https://github.com/Phil1988/FreeDi/wiki/Cartographer)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Change System Time](https://github.com/Phil1988/FreeDi/wiki/Changing-the-system-time)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Post Install & Config Section](https://github.com/Phil1988/FreeDi/wiki/Post-install-and-config-section) (Outdated)
