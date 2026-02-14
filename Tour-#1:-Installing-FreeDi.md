@@ -195,7 +195,7 @@ please consider buying me a coffee to keep this project alive:<br>
 ---
 
 ## Next:
-I recommend doing the "First Steps" that you will find on the sidebar of this wiki. <br>
+I recommend doing the "CALIBRATION" that you will find on the sidebar of this wiki. <br>
 It shows you how you can level the bed, calibrate the z-offset and do all the important "one time only" tasks that you should do for the best print results and the best user experience.
 
 Happy printing 😊
