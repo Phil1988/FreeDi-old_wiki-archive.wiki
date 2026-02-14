@@ -351,4 +351,4 @@ sudo service klipper start
 - If you’re stuck in a loop after a major Klipper update: it’s usually because **one** MCU was updated but another one is still on an older firmware (mainboard + toolhead need to match the host expectations). 
 - If you want a sanity-check: compare your `make menuconfig` screen with the reference screenshots for your version and model, then rebuild and flash again.
 
-If something looks weird: grab a screenshot of the exact Mainsail error and ping me/community — we’ll get you back to printing.
+If something looks weird: grab a screenshot of the exact Mainsail error and ping me/community - we'll get you back to printing ☺️
