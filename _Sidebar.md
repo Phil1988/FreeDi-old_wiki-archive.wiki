@@ -52,7 +52,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Beginner: Config Basics](https://github.com/Phil1988/FreeDi/wiki/Configuration-Basics-for-Beginners)  
 ⭐ [Configuration Files Overview](https://github.com/Phil1988/FreeDi/wiki/Configuration-Files)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Advanced Configuration](https://github.com/Phil1988/FreeDi/wiki/Advanced-Configuration-Section)  
-⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi)  
+⭐ [Updating FreeDi](https://github.com/Phil1988/FreeDi/wiki/Updating-FreeDi) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Updating Klipper](https://github.com/Phil1988/FreeDi/wiki/Updating-klipper ) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mainsail Notifications](https://github.com/Phil1988/FreeDi/wiki/Stay-Informed)
 
 ---
