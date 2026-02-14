@@ -121,6 +121,11 @@ Remove the SD card afterwards and boot normally.
 If your microSD card is **already/still inserted in the mainboard**, you can flash over **SPI** using Klipper’s built-in script. <br>
 This is based on Klipper’s SD-card update workflow, using `flash-sdcard.sh`.
 
+Thanks to the awesome integration work by **[Ben](https://github.com/benlye)**: <br>
+- https://github.com/Klipper3d/klipper/pull/6979 <br>
+…and the follow-up work (which I integrated for older printers): <br>
+- https://github.com/Klipper3d/klipper/pull/7006
+
 **Important:** Use the script from your Klipper folder: `~/klipper/scripts/flash-sdcard.sh` (not a random copy).
 
 ###### X-Smart3 / X-Plus3 / X-Max3
