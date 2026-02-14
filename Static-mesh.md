@@ -1,6 +1,4 @@
-# Static Mesh (Bed Mesh) in Klipper
-
-Default in this project is **adaptive meshing** (KAMP-style): it creates a bed mesh only for the area that is actually used by the current print job, instead of probing the full bed.  
+Default in this project is **adaptive meshing** (KAMP-style): it creates a bed mesh only for the area that is actually used by the current print job, instead of probing the full bed.<br>  
 Klipper v0.13 also introduced a native adaptive approach comparable to KAMP (so “adaptive meshing” is no longer strictly an external add-on concept).
 
 > [!NOTE]
