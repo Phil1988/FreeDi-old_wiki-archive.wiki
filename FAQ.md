@@ -184,7 +184,6 @@ cd ~/klipper
 Check the current git status (branch, staged files, local changes):
 ```
 git status
-
 ```
 
 Show which remote repositories are configured and their URLs:
