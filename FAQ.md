@@ -9,7 +9,7 @@
 - [How do I reinstall FreeDi?](#how-do-i-reinstall-freedi)
 
 ### Update Problems
-- [I think I can't update to the latest commit](#i-think-i-cant-update-to-the-latest-commit)
+- [I think I can't update to the latest version of FreeDi](#i-think-i-cant-update-to-the-latest-version-of-freedi)
 - [I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since](#i-have-installed-additional-software-shaketune-spoolman-etc-and-freedi-doesnt-start-since)
 
 ### Hardware-Specific Issues
@@ -107,10 +107,10 @@ cd ~ && rm -rf FreeDi && git clone https://github.com/Phil1988/FreeDi ~/FreeDi &
 
 ## Update Problems
 
-### I think I can't update to the latest commit
+### I think I can't update to the latest version of FreeDi
 
 <details>
-<summary><strong>I think I can't update to the latest commit</strong></summary>
+<summary><strong>I think I can't update to the latest version of FreeDi</strong></summary>
 
 On some installations it can occasionally happen that your local git doesn't fetch the right tags or heads.<br>
 For v2.00 if you see this:
@@ -157,6 +157,92 @@ git fetch origin
 </details>
 
 ---
+
+### I think I can't update to the latest version of klipper
+
+<details>
+<summary><strong>I think I can't update to the latest version of klipper</strong></summary>
+
+
+In some conditions it can happen that Moonraker Update Manager (that guy that you see on the Mainsail Machine tab) cant find the latest klipper version for updating.
+
+There are 2 reasons:
+1. The Update Manager only lists "stable" updates. If you really want to go to the latest "edge"/developer versions you can use the installed KIAUH, but **I do not recommend it**, as it often includes bugs.
+2. Your local klipper git might be damaged (reasons can be various because git can be a rabbit hole).
+
+To check that, ssh into your printer.<br>
+The following commands help you to analyze the status.<br>
+There is one "fixing way" at the end that resets your klipper repo - but it may be better to check and understand what is causing this first.<br>
+For that please also get some help if you are not familiar with this.<br>
+
+Change to the klipper dir:
+```
+cd ~/klipper
+```
+
+Check the current git status (branch, staged files, local changes):
+```
+git status
+
+```
+
+Show which remote repositories are configured and their URLs:
+```
+git remote -v
+```
+
+Show a short history of the latest commits with branch and tag decorations:
+```
+git log --oneline --decorate -n 5
+```
+
+Show the current commit, nearest tag, and whether there are local modifications:
+```
+git describe --always --tags --long --dirty
+```
+
+Download new commits, branches, and tags from the remote named “origin” without merging them:
+```
+git fetch origin
+```
+
+List references (branches/tags) available on the remote “origin” to verify connectivity:
+```
+git ls-remote origin
+```
+
+
+### Fixing the local klipper repo
+
+Caution!<br>
+I do not recommend to do this blindly as it might be useful to understand first what is causing the issue on your local klipper repository.<br>
+By this your will reset your local klipper and overwrite it with the latest remote version (mainline klipper from its official repository):
+
+Switch the current branch to the main development branch:
+```
+git checkout master
+```
+
+Reset the current branch to exactly match the latest state of origin/master, discarding local changes:
+```
+git reset --hard origin/master
+```
+
+After doing so, your klipper should be clean and in sync with official klipper.<br>
+To make your machine fully functional, you might need some extra modules that klipper doesnt include.<br>
+As part of this project, I have created the necessary modules for the supported printer models.<br>
+The easiest way to install them is via the install script.<br>
+Start the install script and follow the instructions.<br>
+You will need to answer a few questions about your setup or enter the sudo password (default “makerbase”):
+```
+cd ~/FreeDi && ./install.sh
+```
+
+</details>
+
+---
+
+
 
 ### I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since
 
