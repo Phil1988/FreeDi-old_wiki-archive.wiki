@@ -10,6 +10,7 @@
 
 ### Update Problems
 - [I think I can't update to the latest version of FreeDi](#i-think-i-cant-update-to-the-latest-version-of-freedi)
+- [I think I can't update to the latest version of klipper](#i-think-i-cant-update-to-the-latest-version-of-klipper)
 - [I have installed additional software (shaketune, Spoolman, etc.) and FreeDi doesn't start since](#i-have-installed-additional-software-shaketune-spoolman-etc-and-freedi-doesnt-start-since)
 
 ### Hardware-Specific Issues
