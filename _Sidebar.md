@@ -5,6 +5,7 @@
 
 ---
 **🎬 VIDEO GUIDES**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[German install guide from Chris](https://youtu.be/qb3CeIC5T_w?si=KDIKY9T_KBoaV9Ol)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Video Installation Guide](https://github.com/Phil1988/FreeDi/wiki/Video-guide)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[X-Smart 3 Additional Guide](https://github.com/Phil1988/FreeDi/wiki/Additional-Video-Guide-for-the-X%E2%80%90Smart-3)
 
