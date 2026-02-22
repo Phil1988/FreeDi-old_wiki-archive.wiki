@@ -39,7 +39,7 @@ All slicers that I am aware of being supported (tell me if you find that unicorn
 Configuration guides are available for the most common slicers:
 
 **[OrcaSlicer]** – Recommended  
-Modern fork with excellent klipper support and fast feature integration.
+Modern fork with excellent klipper support and fast feature integration.  
 Link to setup guide: [OrcaSlicer setup](https://github.com/Phil1988/FreeDi/wiki/OrcaSlicer-Setup)
 
 **[PrusaSlicer]**  
@@ -47,7 +47,7 @@ Popular open-source slicer, stable and well-documented.
 
 **[QidiSlicer]**  
 The Slicer that QIDI provides for it's modells - based on PrusaSlicer.
-Since some breaking bugs in some releases and the slow fixing time, I do not recommend it.
+Since some breaking bugs in some releases and the slow fixing time, I do not recommend it.  
 Link to setup guide: [QIDI Slicer setup](https://github.com/Phil1988/FreeDi/wiki/QIDI-Slicer-Setup)
 
 **[QidiStudio]**  
