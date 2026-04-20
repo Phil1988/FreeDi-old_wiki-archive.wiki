@@ -423,9 +423,7 @@ gcode:
     M117 ENABLING the Smart Filament Sensor
     G92 E0
     SET_FILAMENT_SENSOR SENSOR=btt_encoder_sensor ENABLE=1 
-          # Put your motion encoder sensor's name after SENSOR=
-          SET_FILAMENT_SENSOR SENSOR=filament ENABLE=1 
-          # Put your filament sensor's name after SENSOR=
+    SET_FILAMENT_SENSOR SENSOR=filament ENABLE=1 
 
 [gcode_macro SFS_off] # Add "SFS_off" to PRINT_END, PAUSE and CANCEL_PRINT
 description: Disable Smart Filament Sensor 
@@ -433,9 +431,7 @@ gcode:
     M117 DISABLING the Smart Filament Sensor
     G92 E0
     SET_FILAMENT_SENSOR SENSOR=btt_encoder_sensor ENABLE=0 
-      # Put your motion encoder sensor's name after SENSOR=
-      SET_FILAMENT_SENSOR SENSOR=filament ENABLE=0 
-      # Put your filament sensor's name after SENSOR=
+    SET_FILAMENT_SENSOR SENSOR=filament ENABLE=0 
 ```
 That's it for **printer.cfg**. Save and reboot.
 <br>
