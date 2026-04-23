@@ -22,13 +22,23 @@ make clean
 make -j4
 ```
 
-Flashing katapult:
+Flashing katapult (with 500000 baud):
 ```
 sudo service klipper stop
 sudo apt install stlink-tools
 st-flash write out/katapult.bin 0x8000000
 or
 st-flash write ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-289/Toolhead_Plus4_katapult.bin 0x8000000
+```
+
+Later katapult was created with 250000 baud.
+Flashing katapult (with 250000 baud):
+```
+sudo service klipper stop
+sudo apt install stlink-tools
+st-flash write out/katapult.bin 0x8000000
+or
+st-flash write ~/FreeDi/mainboard_and_toolhead_firmwares/v0.13.0-154/Toolhead_Plus4_katapult.bin 0x8000000
 ```
 
 
@@ -55,6 +65,14 @@ Then:
 sudo service klipper stop
 python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/klipper/out/klipper.bin
 or
-python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/FreeDi/mainboard_and_toolhead_firmwares/v0.12.0-289/Toolhead_Plus4_klipper.bin
+python3 ~/katapult/scripts/flashtool.py -b 500000 -d /dev/ttyS2 -f ~/FreeDi/mainboard_and_toolhead_firmwares/v0.13.0-1549/Toolhead_Plus4_klipper.bin
 ```
 
+Since katapult was created with 250000 baud, this might be the correct way:
+Then:
+```
+sudo service klipper stop
+python3 ~/katapult/scripts/flashtool.py -b 250000 -d /dev/ttyS2 -f ~/klipper/out/klipper.bin
+or
+python3 ~/katapult/scripts/flashtool.py -b 250000 -d /dev/ttyS2 -f ~/FreeDi/mainboard_and_toolhead_firmwares/v0.13.0-154/Toolhead_Plus4_klipper.bin
+```
