@@ -11,10 +11,13 @@ This feature was requested as an option (see: https://github.com/Phil1988/FreeDi
 
 
 ## Usage (current state)
-At the moment, using the static mesh is only possible from the printer display (LCD).  
+Using the static mesh is possible from the printer display (LCD):
 Steps: File Explorer → select print file → in the preview disable the KAMP toggle.
 
 <img width="421" height="253" alt="image" src="https://github.com/user-attachments/assets/6a8c0e20-646a-4214-8c14-8de4f5c80573" />
+
+You can also start it by calling the `NEXT_PRINT_STATIC_MESH` macro.
+You can either call it via the mainsail console or include this `NEXT_PRINT_STATIC_MESH `macro in your slicers start gcode if you want to apply it automatically with a dedicated profile.
 
 
 
